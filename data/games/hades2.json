@@ -57,11 +57,11 @@
  "trophies": [
   {
    "id": "platinum",
-   "name": "Bogini koszmarów",
+   "name": "Bogini Koszmarów",
    "nameEn": "Goddess of Nightmares",
    "grade": "platinum",
    "cat": "story",
-   "desc": "Zdobądź wszystkie pozostałe trofea.",
+   "desc": "Zdobądź wszystkie trofea.",
    "guide": [
     "Platyna wpada automatycznie po zdobyciu pozostałych 49 trofeów. DLC nie jest potrzebne.",
     {
@@ -72,11 +72,11 @@
   },
   {
    "id": "witch-woods",
-   "name": "Wiedźma lasów",
+   "name": "Wiedźma z Kniei",
    "nameEn": "Witch of the Woods",
    "grade": "bronze",
    "cat": "story",
-   "desc": "Ukończ Erebus.",
+   "desc": "Ukończ Ereb.",
    "guide": [
     "Fabularne. Ukończ biom Erebus, pokonując bossa: Hekate (Hecate) — pierwszy boss podziemi."
    ],
@@ -84,11 +84,11 @@
   },
   {
    "id": "witch-depths",
-   "name": "Wiedźma głębin",
+   "name": "Wiedźma z Głębiny",
    "nameEn": "Witch of the Depths",
    "grade": "bronze",
    "cat": "story",
-   "desc": "Ukończ Oceanus.",
+   "desc": "Ukończ Okeanos.",
    "guide": [
     "Fabularne. Ukończ biom Oceanus, pokonując bossa: Scylla i Syreny."
    ],
@@ -96,11 +96,11 @@
   },
   {
    "id": "witch-plains",
-   "name": "Wiedźma równin",
+   "name": "Wiedźma z Równiny",
    "nameEn": "Witch of the Plains",
    "grade": "bronze",
    "cat": "story",
-   "desc": "Ukończ Pola Żałoby (Fields of Mourning).",
+   "desc": "Ukończ Pola Żałoby.",
    "guide": [
     "Fabularne. Ukończ biom Pola Żałoby (Fields of Mourning), pokonując bossa: Piekielny Cerber (Infernal Cerberus)."
    ],
@@ -108,11 +108,11 @@
   },
   {
    "id": "witch-abyss",
-   "name": "Wiedźma otchłani",
+   "name": "Wiedźma z Otchłani",
    "nameEn": "Witch of the Abyss",
    "grade": "silver",
    "cat": "story",
-   "desc": "Ukończ Tartar (Tartarus).",
+   "desc": "Ukończ Tartar.",
    "guide": [
     "Fabularne. Ukończ biom Tartar (Tartarus), pokonując bossa: Chronos — finałowy boss podziemi."
    ],
@@ -120,11 +120,11 @@
   },
   {
    "id": "witch-outskirts",
-   "name": "Wiedźma przedmieść",
+   "name": "Wiedźma z Przedmieścia",
    "nameEn": "Witch of the Outskirts",
    "grade": "bronze",
    "cat": "story",
-   "desc": "Ukończ Miasto Efyra (City of Ephyra).",
+   "desc": "Ukończ Efirę.",
    "guide": [
     "Fabularne. Ukończ biom Miasto Efyra (City of Ephyra), pokonując bossa: Polifem (Polyphemus) — pierwszy boss powierzchni.",
     {
@@ -160,11 +160,11 @@
   },
   {
    "id": "witch-waters",
-   "name": "Wiedźma wód",
+   "name": "Wiedźma z Morza",
    "nameEn": "Witch of the Waters",
    "grade": "bronze",
    "cat": "story",
-   "desc": "Ukończ Szczelina Tesalii (Rift of Thessaly).",
+   "desc": "Ukończ Uskok Tesalski.",
    "guide": [
     "Fabularne. Ukończ biom Szczelina Tesalii (Rift of Thessaly), pokonując bossa: Eris."
    ],
@@ -172,11 +172,11 @@
   },
   {
    "id": "witch-mountains",
-   "name": "Wiedźma gór",
+   "name": "Wiedźma z Góry",
    "nameEn": "Witch of the Mountains",
    "grade": "bronze",
    "cat": "story",
-   "desc": "Ukończ Olimp (Mount Olympus).",
+   "desc": "Ukończ Górę Olimp.",
    "guide": [
     "Fabularne. Ukończ biom Olimp (Mount Olympus), pokonując bossa: Prometeusz (Prometheus)."
    ],
@@ -184,11 +184,11 @@
   },
   {
    "id": "witch-clouds",
-   "name": "Wiedźma chmur",
+   "name": "Wiedźma z Chmury",
    "nameEn": "Witch of the Clouds",
    "grade": "silver",
    "cat": "story",
-   "desc": "Ukończ Szczyt (The Summit).",
+   "desc": "Ukończ Szczyt.",
    "guide": [
     "Fabularne. Ukończ biom Szczyt (The Summit), pokonując bossa: Tyfon (Typhon) — finałowy boss powierzchni."
    ],
@@ -196,11 +196,11 @@
   },
   {
    "id": "so-mote",
-   "name": "Niech się stanie",
+   "name": "Niech się Tak Stanie",
    "nameEn": "So Mote It Be",
    "grade": "bronze",
    "cat": "misc",
-   "desc": "Rzuć 50 zaklęć (Incantations) w kotle na Rozdrożach.",
+   "desc": "Wyrecytuj 50 inkantacji przy Kotle Rozdroży.",
    "guide": [
     "Wpadnie naturalnie — zaklęcia odblokowują postęp fabuły, nowe systemy i ulepszenia. Po każdym runie zaglądaj do kotła i rzucaj wszystko, na co cię stać.",
     {
@@ -218,11 +218,11 @@
   },
   {
    "id": "soak",
-   "name": "Kojąca kąpiel",
+   "name": "Kojąca Kąpiel",
    "nameEn": "Soothing Soak",
    "grade": "bronze",
    "cat": "side",
-   "desc": "Zabierz towarzysza do gorących źródeł.",
+   "desc": "Zabierz jednego ze swoich towarzyszy do gorącego źródła.",
    "guide": [
     "1) Odblokuj gorące źródła zaklęciem „Rite of Vapor Cleansing” (2× Moly, 2× Lotus, 2× Nightshade).",
     "2) Kup Sole do kąpieli (Bath Salts) u Wretched Brokera za 50 kości.",
@@ -247,11 +247,11 @@
   },
   {
    "id": "catch-night",
-   "name": "Nocny połów",
+   "name": "Nocny Połów",
    "nameEn": "Catch of the Night",
    "grade": "bronze",
    "cat": "side",
-   "desc": "Zabierz towarzysza na pomost rybacki.",
+   "desc": "Zabierz jednego ze swoich towarzyszy na pomost wędkarski.",
    "guide": [
     "1) Rzuć „Night's Craftwork” i wykuj Wędkę (Rod of Fishing) w Srebrnej Sadzawce: 2× Fate Fabric, 1× Bronze.",
     "2) Rzuć „Rite of River-Fording” (wymaga wędki i min. 12 nektarów podarowanych postaciom).",
@@ -281,11 +281,11 @@
   },
   {
    "id": "ambrosia",
-   "name": "Ambrozja dla dwojga",
+   "name": "Ambrozja dla Dwojga",
    "nameEn": "Ambrosia for Two",
    "grade": "bronze",
    "cat": "side",
-   "desc": "Zabierz towarzysza do tawerny.",
+   "desc": "Zabierz jednego ze swoich towarzyszy do tawerny.",
    "guide": [
     "1) Odbuduj tawernę zaklęciem „Rite of Socializing”: 2× Nectar, 2× Garlic (czosnek wyhoduj z ząbków wykopanych w Efyrze).",
     "2) Podaruj Ambrozję postaci z wysoką więzią. Ambrozję kupisz u Brokera raz na noc, dostaniesz jedną za rytuał i za proroctwa.",
@@ -305,11 +305,11 @@
   },
   {
    "id": "close-comrades",
-   "name": "Bliscy towarzysze",
+   "name": "Bliscy Kompani",
    "nameEn": "Close Comrades",
    "grade": "bronze",
    "cat": "side",
-   "desc": "Zawiąż więź z 10 towarzyszami.",
+   "desc": "Stwórz więź z 10 towarzyszami.",
    "guide": [
     "Wypełnij całe serce postaci w Księdze Cieni (odblokujesz ją po 3 zwycięstwach nad Hekate; paski więzi pokaże zaklęcie „Empath's Intuition”).",
     "Serce rośnie od prezentów (1 na postać na noc): Nektar, Ambrozja, Twin Lures, Bath Salts, oraz od wspólnych aktywności (źródła, łowienie, tawerna).",
@@ -332,7 +332,7 @@
    "nameEn": "Hand of the Fates",
    "grade": "bronze",
    "cat": "misc",
-   "desc": "Wypełnij 60 pomniejszych proroctw.",
+   "desc": "Wypełnij 60 pomniejszych przepowiedni.",
    "guide": [
     "Pomniejsze proroctwa to wyzwania na Liście Przeznaczeń (Fated List). Odblokuje ją zaklęcie „Fated Intervention” — duży zwój na Rozdrożach.",
     "Sprawdzaj listę przed każdym runem i odbieraj wypełnione proroctwa (trzeba je „oddać” przy zwoju)."
@@ -353,11 +353,11 @@
   },
   {
    "id": "mind-magick",
-   "name": "Umysł do magii",
+   "name": "Talent Magiczny",
    "nameEn": "Mind for Magick",
    "grade": "bronze",
    "cat": "misc",
-   "desc": "Zdobądź 30 Chwytu (Grasp) przy Ołtarzu Popiołów.",
+   "desc": "Podnieś poziom opanowania przy Ołtarzu Popiołów do 30.",
    "guide": [
     "Chwyt to limit punktów na karty Arkanów. Startujesz z 10, maksimum to 30. Podnosisz go za Psyche przy Ołtarzu Popiołów.",
     "Psyche: u Brokera, z nagród za pokoje i od zagubionych cieni — zbierasz je Tablicą Pokoju (Tablet of Peace, z „Night's Craftwork”, wykuwana w Srebrnej Sadzawce)."
@@ -373,11 +373,11 @@
   },
   {
    "id": "breadth",
-   "name": "Rozległa wiedza",
+   "name": "Rozległa Wiedza",
    "nameEn": "Breadth of Knowledge",
    "grade": "bronze",
    "cat": "collect",
-   "desc": "Wypełnij proroctwo „Breadth of Knowledge” — odblokuj wszystkie 25 kart Arkanów.",
+   "desc": "Wypełnij proroctwo „Rozległa Wiedza”.",
    "guide": [
     "Karty odblokowujesz przy Ołtarzu Popiołów za Popioły (Ashes). Odblokowanie karty odsłania sąsiednie. Kilka kart wymaga dodatkowego surowca (Cinder, Pearl, Moon Dust itp.).",
     "Popioły: nagrody za pokoje, Broker, Charon i Studnie Charona (losowo), Próby Chaosu."
@@ -393,11 +393,11 @@
   },
   {
    "id": "insight",
-   "name": "Niewzruszona wiedza",
+   "name": "Wielkie Olśnienie",
    "nameEn": "Unassailable Insight",
    "grade": "bronze",
    "cat": "collect",
-   "desc": "W pełni ulepsz wszystkie Arkana.",
+   "desc": "Ulepsz w pełni wszystkie Arkana.",
    "guide": [
     "Najpierw „Breadth of Knowledge”. Potem odblokuj ulepszanie kart zaklęciem „Consecration of Ashes”. Hekate da je po walce, gdy spełnisz warunki:",
     "• 5 zwycięstw nad Hekate • min. 20 Chwytu • min. 10 odblokowanych kart • dostępny Broker (Summoning of Mercantile Fortune).",
@@ -419,11 +419,11 @@
   },
   {
    "id": "arms-night",
-   "name": "Oręż Nocy",
+   "name": "Broń Nocy",
    "nameEn": "The Arms of Night",
    "grade": "bronze",
    "cat": "collect",
-   "desc": "Wypełnij proroctwo „The Arms of Night” — odblokuj wszystkie 6 broni.",
+   "desc": "Wypełnij proroctwo „Broń Nocy”.",
    "guide": [
     "Bronie wykuwasz w Srebrnej Sadzawce. Kilof (Crescent Pick) odblokuj jak najwcześniej — potrzebny do wydobycia rud.",
     {
@@ -467,11 +467,11 @@
   },
   {
    "id": "sentinel",
-   "name": "Niewidzialny strażnik",
+   "name": "Niewidzialna Strażniczka",
    "nameEn": "The Unseen Sentinel",
    "grade": "silver",
    "cat": "collect",
-   "desc": "Wypełnij proroctwo „The Unseen Sentinel” — odblokuj wszystkie 24 aspekty broni.",
+   "desc": "Wypełnij proroctwo „Niewidzialna Strażniczka”.",
    "guide": [
     "Wymaga wszystkich broni. Potem zaklęcie „Aspects of Night and Darkness” (5 zwycięstw nad Hekate, 4 wykute bronie, rozmowa z Hekate).",
     "Każda broń ma 4 aspekty. Pierwsze 3 kupujesz w Srebrnej Sadzawce za surowce. Czwarty jest ukryty:",
@@ -522,11 +522,11 @@
   },
   {
    "id": "confidant",
-   "name": "Zaufany chowaniec",
+   "name": "Zwierzęcy Powiernik",
    "nameEn": "Familiar Confidant",
    "grade": "bronze",
    "cat": "side",
-   "desc": "Wypełnij proroctwo „Familiar Confidant”.",
+   "desc": "Wypełnij proroctwo „Zwierzęcy Powiernik”.",
    "guide": [
     "Porozmawiaj z Frinosem (ropucha tuż za miejscem, w którym się odradzasz) 6 razy. Można raz na noc, więc zajmie to 6 runów — odwróć się od razu po powrocie na Rozdroża."
    ],
@@ -541,11 +541,11 @@
   },
   {
    "id": "whisperer",
-   "name": "Zaklinaczka zwierząt",
+   "name": "Zaklinaczka Chowańców",
    "nameEn": "Animal Whisperer",
    "grade": "bronze",
    "cat": "collect",
-   "desc": "Zwerbuj wszystkich chowańców.",
+   "desc": "Zwerbuj wszystkie zwierzęce chowańce.",
    "guide": [
     "Najpierw zaklęcie „Faith of Familiar Spirits”: 5 zwycięstw nad Hekate, 1× kopanie Srebrną Łopatą, 2× kopanie kilofem, 2× Tablica Pokoju na cieniach, rozmowa z Hekate o chowańcach.",
     "Dostaniesz 3× Witch's Delight. Przy pierwszym spotkaniu zwierzęcia możesz tylko z nim porozmawiać, przy drugim — podarować Witch's Delight i zwerbować."
@@ -581,11 +581,11 @@
   },
   {
    "id": "beast-master",
-   "name": "Pani zwierząt",
+   "name": "Władczyni Bestii",
    "nameEn": "Beast Master",
    "grade": "bronze",
    "cat": "collect",
-   "desc": "W pełni ulepsz wszystkich chowańców.",
+   "desc": "Ulepsz w pełni wszystkie zwierzęce chowańce.",
    "guide": [
     "Po zwerbowaniu 3 chowańców rzuć „Bravery of Familiar Spirits”. Potem ulepszasz ich między runami (interakcja z chowańcem). Każdy ma 3 rangi."
    ],
@@ -615,11 +615,11 @@
   },
   {
    "id": "giving-back",
-   "name": "Coś w zamian",
+   "name": "Dla Dobra Sprawy",
    "nameEn": "Giving Back",
    "grade": "bronze",
    "cat": "misc",
-   "desc": "Zdobądź 10 000 Kudosów.",
+   "desc": "Zdobądź 10 000 kudosów.",
    "guide": [
     "Kudosy dostajesz u Wretched Brokera za oddawane surowce (zakładka z zaklęcia „Earthly Fortune”). Wydajesz je na dekoracje Rozdroży u Dory.",
     {
@@ -637,11 +637,11 @@
   },
   {
    "id": "sentimental",
-   "name": "Wartość sentymentalna",
+   "name": "Wartość Sentymentalna",
    "nameEn": "Sentimental Value",
    "grade": "silver",
    "cat": "collect",
-   "desc": "Zbierz wszystkie pamiątki (Keepsakes).",
+   "desc": "Zbierz wszystkie Upominki.",
    "guide": [
     "33 pamiątki. Większość dostaniesz, dając postaci Nektar pierwszy raz (przy darze boga pojawia się opcja „Gift”). Nektar: nagrody za pokoje i u Brokera (po „Kinship Fortune”, 1 na noc — kupuj co noc).",
     {
@@ -819,7 +819,7 @@
   },
   {
    "id": "infinite",
-   "name": "Nieskończone możliwości",
+   "name": "Nieskończone Możliwości",
    "nameEn": "Infinite Possibility",
    "grade": "bronze",
    "cat": "activity",
@@ -844,11 +844,11 @@
   },
   {
    "id": "improbable",
-   "name": "Nieprawdopodobne wyniki",
+   "name": "Teoria Chaosu",
    "nameEn": "Improbable Outcomes",
    "grade": "bronze",
    "cat": "activity",
-   "desc": "Wypełnij proroctwo „Improbable Outcomes”.",
+   "desc": "Wypełnij proroctwo „Teoria Chaosu”.",
    "guide": [
     "Ukończ DWIE z czterech ukrytych prób z losowym wyposażeniem pod rząd, bez śmierci pomiędzy (np. Chaos Below, potem od razu Chaos Above).",
     {
@@ -909,11 +909,11 @@
   },
   {
    "id": "chaos-hell",
-   "name": "Chaos w piekle",
+   "name": "Chaos w Piekle",
    "nameEn": "Chaos in Hell",
    "grade": "bronze",
    "cat": "activity",
-   "desc": "Ukończ próbę „Great Chaos Below”.",
+   "desc": "Ukończ próbę „Wielki Chaos pod Ziemią”.",
    "guide": [
     "Odblokowuje się razem z próbami z „Improbable Outcomes”. Losuje wyposażenie i dodaje 20 losowego Strachu (Fear).",
     {
@@ -924,11 +924,11 @@
   },
   {
    "id": "natural-talent",
-   "name": "Wrodzony talent",
+   "name": "Naturalny Talent",
    "nameEn": "Natural Talent",
    "grade": "bronze",
    "cat": "misc",
-   "desc": "Wypełnij proroctwo „Natural Talent”.",
+   "desc": "Wypełnij proroctwo „Naturalny Talent”.",
    "guide": [
     "Pokonaj Hekate bez żadnej aktywnej karty Arkanów (Chwyt 00/XX przy Ołtarzu) — albo ukończ Próbę Pokory (Trial of Humility).",
     {
@@ -939,11 +939,11 @@
   },
   {
    "id": "unfinished",
-   "name": "Niedokończone sprawy",
+   "name": "Niedokończone Sprawy",
    "nameEn": "Unfinished Business",
    "grade": "bronze",
    "cat": "side",
-   "desc": "Wypełnij proroctwo „Unfinished Business”.",
+   "desc": "Wypełnij proroctwo „Niedokończone Sprawy”.",
    "guide": [
     "Dostępne dopiero po prawdziwym zakończeniu."
    ],
@@ -971,11 +971,11 @@
   },
   {
    "id": "haunted",
-   "name": "Nawiedzona przeszłością",
+   "name": "Duchy Przeszłości",
    "nameEn": "Haunted by the Past",
    "grade": "bronze",
    "cat": "side",
-   "desc": "Wypełnij proroctwo „Haunted by the Past”.",
+   "desc": "Wypełnij proroctwo „Duchy Przeszłości”.",
    "guide": [
     "Wymaksuj więź z Dorą (prezenty, rozmowy, wspólne aktywności). W międzyczasie pokonaj Prometeusza 3 razy i po każdym razie porozmawiaj z Dorą.",
     "Dostaniesz zaklęcie „Return of Latent Memories”. Po jego rzuceniu Dora zniknie — zrób run, po powrocie będzie z powrotem. Rozmawiaj z nią po runach, aż proroctwo się wypełni."
@@ -1002,11 +1002,11 @@
   },
   {
    "id": "sleepers",
-   "name": "Najtwardszy sen",
+   "name": "Najgłębszy Sen",
    "nameEn": "Soundest of Sleepers",
    "grade": "bronze",
    "cat": "side",
-   "desc": "Wypełnij proroctwo „Soundest of Sleepers” — obudź Hypnosa.",
+   "desc": "Wypełnij proroctwo „Najgłębszy Sen”.",
    "guide": [
     "Hypnos śpi na Rozdrożach, ale przyjmuje prezenty i mruczy przez sen wskazówki. Rozmawiaj z nim po każdym runie."
    ],
@@ -1044,11 +1044,11 @@
   },
   {
    "id": "silk",
-   "name": "Jedwab i złośliwość",
+   "name": "Jedwab i Jadowitość",
    "nameEn": "Silk and Spitefulness",
    "grade": "bronze",
    "cat": "side",
-   "desc": "Wypełnij proroctwo „Silk and Spitefulness”.",
+   "desc": "Wypełnij proroctwo „Jedwab i Jadowitość”.",
    "guide": [
     "Długi grind rozmów z Arachne, Hekate i Ateną — rozmawiaj z nimi przy każdej okazji i podnoś więzi."
    ],
@@ -1086,11 +1086,11 @@
   },
   {
    "id": "voice-vanity",
-   "name": "Głos i próżność",
+   "name": "Głos i Próżność",
    "nameEn": "Voice and Vanity",
    "grade": "bronze",
    "cat": "side",
-   "desc": "Wypełnij proroctwo „Voice and Vanity”.",
+   "desc": "Wypełnij proroctwo „Głos i Próżność”.",
    "guide": [
     "Pogódź Narcyza (Oceanus) i Echo (Pola Żałoby) — rozmawiaj z nimi i dawaj prezenty."
    ],
@@ -1116,11 +1116,11 @@
   },
   {
    "id": "denizens",
-   "name": "Mieszkańcy głębin",
+   "name": "Mieszkańcy Głębin",
    "nameEn": "Denizens of the Depths",
    "grade": "bronze",
    "cat": "collect",
-   "desc": "Wypełnij proroctwo „Denizens of the Depths” — złów 20 różnych ryb.",
+   "desc": "Wypełnij proroctwo „Mieszkańcy Głębin”.",
    "guide": [
     "Potrzebujesz wędki (Night's Craftwork → 2 Fate Fabric + 1 Bronze). Łów w błyszczących miejscach na wodzie; im szybciej zatniesz, tym rzadsza ryba.",
     "Proroctwo pojawi się, gdy podniesiesz więź z Posejdonem — łów dalej i podnoś więź.",
@@ -1151,11 +1151,11 @@
   },
   {
    "id": "unrivaled",
-   "name": "Bezkonkurencyjna",
+   "name": "Niezrównane Umiejętności",
    "nameEn": "Unrivaled Prowess",
    "grade": "silver",
    "cat": "activity",
-   "desc": "Wypełnij proroctwo „Unrivaled Prowess”.",
+   "desc": "Wypełnij proroctwo „Niezrównane Umiejętności”.",
    "guide": [
     "Wymaga Przysięgi Niewidzialnego (Oath of the Unseen — po pierwszym zwycięstwie nad Chronosem) i Ślubu Rywali (Vow of Rivals — pojawi się po pokonaniu Hekate z dowolnym Strachem).",
     "Wymagania z kolejnych zaklęć się sumują — zwykle masz je już spełnione."
@@ -1201,7 +1201,7 @@
    "nameEn": "Sword of the Night",
    "grade": "gold",
    "cat": "activity",
-   "desc": "Wypełnij proroctwo „Sword of the Night” — pokonaj Tyfona każdą bronią.",
+   "desc": "Wypełnij proroctwo „Miecz Nocy”",
    "guide": [
     "Pokonaj Tyfona (Szczyt, powierzchnia) każdą z 6 broni. Aspekt nie ma znaczenia."
    ],
@@ -1235,11 +1235,11 @@
   },
   {
    "id": "arcana-ages",
-   "name": "Arkana wieków",
+   "name": "Arkana Wieków",
    "nameEn": "Arcana of the Ages",
    "grade": "silver",
    "cat": "activity",
-   "desc": "Wypełnij proroctwo „Arcana of the Ages” — pokonaj Chronosa z każdą kartą Arkanów.",
+   "desc": "Wypełnij proroctwo „Arkana Wieków”.",
    "guide": [
     "Wszystkich nie da się założyć naraz, więc rozłóż to na kilka runów — każdy run kończony na Chronosie z innym zestawem kart."
    ],
@@ -1254,11 +1254,11 @@
   },
   {
    "id": "dark-gifts",
-   "name": "Mroczne dary",
+   "name": "Nosicielka Mrocznych Darów",
    "nameEn": "Bearing Dark Gifts",
    "grade": "silver",
    "cat": "activity",
-   "desc": "Wypełnij proroctwo „Bearing Dark Gifts” — wygraj run każdym aspektem.",
+   "desc": "Wypełnij proroctwo „Nosicielka Mrocznych Darów”.",
    "guide": [
     "Po „The Arms of Night” i „The Unseen Sentinel” ukończ run (podziemia LUB powierzchnia) każdym z 24 aspektów. Zmieniaj aspekt przed każdym runem — zrobisz to przy okazji innych trofeów."
    ],
@@ -1273,11 +1273,11 @@
   },
   {
    "id": "born-to-win",
-   "name": "Urodzona do wygrywania",
+   "name": "Urodzony Zwycięzca",
    "nameEn": "Born to Win",
    "grade": "bronze",
    "cat": "side",
-   "desc": "Wypełnij proroctwo „Born to Win”.",
+   "desc": "Wypełnij proroctwo „Urodzony Zwycięzca”.",
    "guide": [
     "Zadanie od Chaosu."
    ],
@@ -1303,11 +1303,11 @@
   },
   {
    "id": "fair-fight",
-   "name": "Uczciwa walka",
+   "name": "Uczciwa Walka",
    "nameEn": "Fair Fight",
    "grade": "bronze",
    "cat": "activity",
-   "desc": "Zdobądź 1000 złota w rywalizacji z Nemesis.",
+   "desc": "Zdobądź 1000 szt. złota, współzawodnicząc z Nemezis.",
    "guide": [
     "Nemesis losowo pojawia się w pokojach podziemi i czasem wyzywa cię na pojedynek: kto zabije więcej wrogów w pokoju (wynik w lewym górnym rogu). Wygrana daje złoto — zbierz łącznie 1000."
    ],
@@ -1322,11 +1322,11 @@
   },
   {
    "id": "unfamiliar",
-   "name": "Niezwykłe formy",
+   "name": "Przebieranki Chowańców",
    "nameEn": "Unfamiliar Forms",
    "grade": "bronze",
    "cat": "collect",
-   "desc": "Zmień wygląd każdego chowańca.",
+   "desc": "Zmień wygląd wszystkich chowańców.",
    "guide": [
     "Wymaga wszystkich chowańców w pełni ulepszonych. Porozmawiaj z Kirke na powierzchni (miej przy sobie Witch's Delight) — da zaklęcie „Alteration of Familiar Forms”. Rzuć je i zmień wygląd każdego chowańca."
    ],
@@ -1361,11 +1361,11 @@
   },
   {
    "id": "sheep",
-   "name": "Owcza skóra",
+   "name": "W Owczej Skórze",
    "nameEn": "Sheep's Clothing",
    "grade": "bronze",
    "cat": "misc",
-   "desc": "Zabij Siostrę Umarłych pod wpływem Klątwy Zmierzchu.",
+   "desc": "Zgładź siostrę umarłych, będąc pod wpływem Klątwy Zmierzchu.",
    "guide": [
     "W walce z Hekate rzuca na ciebie Klątwę Zmierzchu, zmieniając cię w owcę. Zabij wtedy jedną z małych Sióstr Umarłych.",
     {
@@ -1376,11 +1376,11 @@
   },
   {
    "id": "band",
-   "name": "Rozbicie zespołu",
+   "name": "Kryzys w Zespole",
    "nameEn": "Breaking Up the Band",
    "grade": "bronze",
    "cat": "misc",
-   "desc": "Użyj Nocnego Rozkwitu, by wskrzesić Syrenę.",
+   "desc": "Użyj Kwiatu Nocy, aby wskrzesić syrenę.",
    "guide": [
     "Przed Oceanusem weź od Selene Hex „Night Bloom” (wskrzesza ostatnio zabitego wroga jako sojusznika). W walce ze Scyllą zabij perkusistkę lub gitarzystkę (nie skup się na Scylli) i od razu użyj Hexa.",
     {
@@ -1391,11 +1391,11 @@
   },
   {
    "id": "dressed",
-   "name": "Ubrana na śmierć",
+   "name": "Strój w Sam Raz na Pogrzeb",
    "nameEn": "Dressed to Kill",
    "grade": "bronze",
    "cat": "misc",
-   "desc": "Dotrzyj do finałowej konfrontacji w stroju od Arachne.",
+   "desc": "Rozpocznij ostatnią walkę w stroju od Arachne.",
    "guide": [
     "Arachne (Erebus) daje stroje z pancerzem. Strój znika, gdy pancerz spadnie do zera — musisz dotrzeć do Chronosa z nienaruszonym strojem (nie trzeba go pokonać).",
     {
@@ -1406,11 +1406,11 @@
   },
   {
    "id": "champion",
-   "name": "Oto Czempionka Nocy",
+   "name": "Oto Wojowniczka Nocy",
    "nameEn": "Behold Night's Champion",
    "grade": "silver",
    "cat": "activity",
-   "desc": "Zdobądź pierwszy Dar Zasłony.",
+   "desc": "Zdobądź pierwszy Podarunek zza Zasłony.",
    "guide": [
     "Po pierwszym zwycięstwie nad Chronosem pojawi się Przysięga Niewidzialnego (Oath of the Unseen) — dodaje Strach (utrudnienia)."
    ],
@@ -1428,11 +1428,11 @@
   },
   {
    "id": "executioner",
-   "name": "Litość, Kat Nocy",
+   "name": "Zmiłuj się, o Ręko Nocy",
    "nameEn": "Mercy, Night's Executioner",
    "grade": "silver",
    "cat": "activity",
-   "desc": "Zdobądź drugi Dar Zasłony.",
+   "desc": "Zdobądź drugi Podarunek zza Zasłony.",
    "guide": [
     "Jak wyżej, ale z wyższym Strachem."
    ],
@@ -1450,11 +1450,11 @@
   },
   {
    "id": "elysian",
-   "name": "Chwała Elizjum",
+   "name": "Elizejska Chwała",
    "nameEn": "Elysian Glory",
    "grade": "silver",
    "cat": "activity",
-   "desc": "Zwycięż w Turnieju Czempionów.",
+   "desc": "Wygraj pojedynek czempionów.",
    "guide": [
     "Dopiero w epilogu. Charon losowo sprzedaje w sklepie Infernal Contract — kupno przenosi cię do Elizjum na walkę z Zagreusem. Wygraj.",
     {
@@ -1469,7 +1469,7 @@
    "nameEn": "Death to Chronos",
    "grade": "gold",
    "cat": "story",
-   "desc": "Wypełnij życiowe zadanie Księżniczki Podziemi (prawdziwe zakończenie).",
+   "desc": "Ukończ zadanie powierzone księżniczce umarłych.",
    "guide": [
     "Prawdziwe zakończenie — kroki poniżej."
    ],
@@ -1499,11 +1499,11 @@
   },
   {
    "id": "golden-age",
-   "name": "Złoty wiek",
+   "name": "Złoty Wiek",
    "nameEn": "Golden Age",
    "grade": "silver",
    "cat": "story",
-   "desc": "Dotrzyj do epilogu historii.",
+   "desc": "Dotrzyj do epilogu.",
    "guide": [
     "Po prawdziwym zakończeniu historia przechodzi do nowego celu — łańcuch proroctw o Mojrach. Dużo RNG: rozmawiaj ze wszystkimi i podnoś więzi."
    ],

@@ -340,9 +340,8 @@ function filteredTrophies(g) {
       return ui.filter === 'all' || (ui.filter === 'done' ? d : !d);
     })
     .sort((a, b) => {
+      // PSN order (as in the data file), platinum always first.
       if (a.grade === 'platinum') return -1; if (b.grade === 'platinum') return 1;
-      const ma = a.missable ? 0 : 1, mb = b.missable ? 0 : 1;
-      if (ma !== mb) return ma - mb;
       return 0;
     });
 }

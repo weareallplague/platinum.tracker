@@ -3,7 +3,7 @@
  "title": "Grand Theft Auto VI",
  "short": "GTA VI",
  "platform": "PS5",
- "cover": "covers/gta6-v2.jpg",
+ "cover": "covers/gta6-v3.jpg",
  "theme": {
   "a": "#ff4f9a",
   "b": "#ff9d3c",
@@ -61,7 +61,7 @@
    "nameEn": "Vice Got a Price!",
    "grade": "platinum",
    "cat": "story",
-   "desc": "Gratulacje! Jesteś legendą Leonidy. Zdobądź wszystkie pozostałe trofea.",
+   "desc": "Gratulacje! Jesteś legendą Leonidy!",
    "guide": [
     "Platyna przyznawana automatycznie po zdobyciu pozostałych 54 trofeów. Nie wymaga GTA Online ani DLC.",
     {
@@ -71,12 +71,171 @@
    "icon": "icons/gta6/0.png"
   },
   {
+   "id": "story-1",
+   "name": "Raj na ziemi",
+   "nameEn": "Just Like Paradise",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "story",
+   "desc": "Ukończ „Łowienie okazji”.",
+   "guide": [
+    "Jedna z pierwszych misji rozdziału 1. Nie do przegapienia."
+   ],
+   "icon": "icons/gta6/1.png"
+  },
+  {
+   "id": "story-2",
+   "name": "Raj utracony",
+   "nameEn": "Paradise Lost",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "story",
+   "desc": "Ukończ rozdział 1.",
+   "guide": [
+    "Fabularne. Według jednego źródła wpada po pierwszej misji rozdziału 2 („What's in the Bag?”)."
+   ],
+   "icon": "icons/gta6/2.png"
+  },
+  {
+   "id": "story-3",
+   "name": "C**e, dupa, hajs z towaru",
+   "nameEn": "T**s Ass Drug Money",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "story",
+   "desc": "Ukończ rozdział 2.",
+   "guide": [
+    "Fabularne, nie do przegapienia."
+   ],
+   "icon": "icons/gta6/3.png"
+  },
+  {
+   "id": "story-4",
+   "name": "Vice City, skarbie!",
+   "nameEn": "Vice City, Baby!",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "story",
+   "desc": "Ukończ rozdział 3.",
+   "guide": [
+    "Fabularne, nie do przegapienia."
+   ],
+   "icon": "icons/gta6/4.png"
+  },
+  {
+   "id": "story-5",
+   "name": "Na szczycie świata",
+   "nameEn": "Top Of The World, Ma",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "story",
+   "desc": "Ukończ rozdział 4.",
+   "guide": [
+    "Fabularne, nie do przegapienia."
+   ],
+   "icon": "icons/gta6/5.png"
+  },
+  {
+   "id": "get-off",
+   "name": "Trzeba wiedzieć, kiedy odpuścić",
+   "nameEn": "You Gotta Know When to Get Off",
+   "grade": "gold",
+   "hidden": true,
+   "cat": "story",
+   "desc": "Ukończ ostatnią misję.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Wpada po ostatniej misji rozdziału 5.",
+    {
+     "tip": "Przed finałem zrób ręczny zapis — po napisach i tak wrócisz do wolnej gry, ale zapis to dobre zabezpieczenie."
+    }
+   ],
+   "icon": "icons/gta6/6.png"
+  },
+  {
+   "id": "trust",
+   "name": "Zaufanie",
+   "nameEn": "Trust",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "story",
+   "desc": "Ukończ „Wypad na śniadanie”.",
+   "guide": [
+    "Fabularne (rozdział 2)."
+   ],
+   "icon": "icons/gta6/7.png"
+  },
+  {
+   "id": "break-bank",
+   "name": "Rozbić bank",
+   "nameEn": "Break the Bank",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "story",
+   "desc": "Ukończ „Napad na kartel”.",
+   "guide": [
+    "Fabularne (rozdział 3)."
+   ],
+   "icon": "icons/gta6/8.png"
+  },
+  {
+   "id": "family",
+   "name": "Sprawy rodzinne",
+   "nameEn": "Family Matters",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "story",
+   "desc": "Ukończ „Dziecinną zabawę”.",
+   "guide": [
+    "Fabularne (rozdział 4)."
+   ],
+   "icon": "icons/gta6/9.png"
+  },
+  {
+   "id": "dwnfall",
+   "name": "DWNPLASK",
+   "nameEn": "DWNFALL",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "story",
+   "desc": "Ukończ „Gwiazdy wieczoru”.",
+   "guide": [
+    "Fabularne (rozdział 4)."
+   ],
+   "icon": "icons/gta6/10.png"
+  },
+  {
+   "id": "hijacked",
+   "name": "Porwanie siłowe",
+   "nameEn": "Hi-Jacked",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "story",
+   "desc": "Ukończ „Nalot na LMVC”.",
+   "guide": [
+    "Fabularne (rozdział 4)."
+   ],
+   "icon": "icons/gta6/11.png"
+  },
+  {
+   "id": "snow-storm",
+   "name": "Burza śnieżna",
+   "nameEn": "Snow Storm",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "story",
+   "desc": "Ukończ „Operację Dzika Chwała”.",
+   "guide": [
+    "Fabularne (rozdział 5)."
+   ],
+   "icon": "icons/gta6/12.png"
+  },
+  {
    "id": "long-road",
    "name": "Długa droga",
    "nameEn": "A Long Road",
    "grade": "gold",
    "cat": "collect",
-   "desc": "Osiągnij 100% ukończenia gry.",
+   "desc": "Uzyskaj 100% ukończenia gry.",
    "guide": [
     "Lista wymagań 100% odblokowuje się dopiero po fabule (Postęp → Statystyki → 100% ukończenia), ale postęp z fabuły liczy się od początku. Nic nie jest przegapialne — wszystko zrobisz po napisach.",
     "Wymagania są łagodne (to ok. 60% „prawdziwego” ukończenia gry). Wszystkiego trzeba zrobić tylko w przypadku: operacji gangów, napadów na banki, Payday Loans, skarbców, odkryć podwodnych, strzelnic, wyścigów dronów i talii Breta. Reszta jest częściowa.",
@@ -311,28 +470,12 @@
    "icon": "icons/gta6/13.png"
   },
   {
-   "id": "get-off",
-   "name": "Trzeba wiedzieć, kiedy wysiąść",
-   "nameEn": "You Gotta Know When to Get Off",
-   "grade": "gold",
-   "hidden": true,
-   "cat": "story",
-   "desc": "Ukończ ostatnią misję fabularną.",
-   "guide": [
-    "Fabularne, nie do przegapienia. Wpada po ostatniej misji rozdziału 5.",
-    {
-     "tip": "Przed finałem zrób ręczny zapis — po napisach i tak wrócisz do wolnej gry, ale zapis to dobre zabezpieczenie."
-    }
-   ],
-   "icon": "icons/gta6/6.png"
-  },
-  {
    "id": "cunning-stunts",
-   "name": "Sprytne akrobacje",
+   "name": "Karkołomne wyczyny",
    "nameEn": "Cunning Stunts",
    "grade": "silver",
    "cat": "activity",
-   "desc": "Wykonaj 250 akrobacji.",
+   "desc": "Ukończ 250 akrobacji.",
    "guide": [
     "W grze jest 397 akrobacji w czterech rodzajach: 130 skoków kaskaderskich (Stunt Jumps), 202 przeloty pod mostami (Under the Bridges), 40 przelotów „na nóż” (Knife Flights) i 25 skoków spadochronowych (Base Jumps). Do trofeum potrzeba dowolnych 250, do 100% — 300.",
     {
@@ -382,12 +525,71 @@
    "icon": "icons/gta6/14.png"
   },
   {
+   "id": "master-none",
+   "name": "Wszechstronność",
+   "nameEn": "Master of None",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Spróbuj każdego rodzaju aktywności.",
+   "guide": [
+    "Wystarczy SPRÓBOWAĆ każdej z 9 aktywności raz — nie trzeba wygrywać. Lista nie jest pokazana w trofeum; postęp sprawdzisz w Postęp → Aktywności.",
+    {
+     "tip": "Koszykówka: wystarczy raz trafić do kosza. Akrobacje: jedna dowolna akrobacja. Wyścigi: zwykły wyścig, Race Challenge lub dron Top Fun."
+    },
+    {
+     "warn": "Jedno źródło twierdzi, że wędkarstwo nie liczy się do tego trofeum — zrób je i tak, potrzebujesz go do „Baited My Tackle”."
+    }
+   ],
+   "steps": [
+    {
+     "id": "fishing",
+     "t": "Wędkarstwo"
+    },
+    {
+     "id": "hunting",
+     "t": "Polowanie"
+    },
+    {
+     "id": "golf",
+     "t": "Golf"
+    },
+    {
+     "id": "range",
+     "t": "Strzelnica"
+    },
+    {
+     "id": "pool",
+     "t": "Bilard"
+    },
+    {
+     "id": "basketball",
+     "t": "Koszykówka",
+     "d": "Wystarczy jeden celny rzut."
+    },
+    {
+     "id": "arcade",
+     "t": "Gry wideo (automaty)"
+    },
+    {
+     "id": "racing",
+     "t": "Wyścig",
+     "d": "Zwykły, Race Challenge albo dron Top Fun."
+    },
+    {
+     "id": "stunt",
+     "t": "Akrobacja",
+     "d": "Dowolna jedna."
+    }
+   ],
+   "icon": "icons/gta6/15.png"
+  },
+  {
    "id": "shootist",
-   "name": "Strzelec wyborowy",
+   "name": "Strzelec konkursowy",
    "nameEn": "The Shootist",
    "grade": "silver",
    "cat": "activity",
-   "desc": "Zdobądź złote medale we wszystkich wyzwaniach na strzelnicach.",
+   "desc": "Zdobądź złoty medal we wszystkich wyzwaniach na strzelnicy.",
    "guide": [
     "Są dwie strzelnice, łącznie 12 torów i 42 złote medale. Przy każdej kupujesz u sprzedawcy Waiver Pass za $5; wypożyczenie broni kosztuje $10.",
     {
@@ -482,98 +684,244 @@
    "icon": "icons/gta6/16.png"
   },
   {
-   "id": "max-withdrawal",
-   "name": "Maksymalna wypłata",
-   "nameEn": "Maximum Withdrawal",
-   "grade": "silver",
-   "cat": "crime",
-   "need": 5,
-   "desc": "Obrabuj 5 skarbców bankowych i ucieknij.",
+   "id": "top-fun",
+   "name": "Top Fun",
+   "nameEn": "Top Fun",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Wygraj wyścig dronów Top Fun w każdym z miejsc.",
    "guide": [
-    "W grze jest 8 dużych skarbców — wystarczy dowolne 5. Małe banki (zwykłe Bank Jobs) się NIE liczą. Po każdym skoku musisz zgubić pościg.",
+    "14 lokalizacji × 3 wyścigi = 42. Do trofeum wystarczy pobić czas „par” w JEDNYM wyścigu w każdej lokalizacji (zaznaczaj lokalizacje poniżej). Do 100% trzeba ukończyć wszystkie 42.",
+    "Pobicie czasu w wyścigach 1 i 2 odblokowuje wyścig 3. W trzecim nie musisz bić czasu — wystarczy dojechać do mety. Razem do 100% bijesz więc par w 28 wyścigach.",
+    "Lokalizacje oznaczają się niebieską ikoną w promieniu ~100 m. Filtr: Mapa → Aktywności (hantla) → Top Fun Drones; postęp: Postęp → Aktywności → Top Fun Drones.",
     {
-     "h": "Wymagania"
-    },
-    "1) Dye Pack Jammer — zdobywasz w misji fabularnej „Credit Check” (rozdział 3).\n2) Opcjonalna misja „That's Where The Money Is…” od Yasmaniego (rozdział 4) — odblokowuje skarbce.",
-    "Skarbiec otwiera się tylko w czasie dostawy gotówki furgonetką opancerzoną — obserwuj bank i wchodź, gdy przyjedzie transport.",
-    {
-     "tip": "Najlepiej płacą Lombank Downtown i Lombank Ocean Beach ($135–205 tys.). Przy okazji zbierasz oznaczone banknoty do trofeum „Dime on the Dollar”."
+     "tip": "Trzymaj lewą gałkę cały czas do przodu (pełna prędkość) i po prostu nie uderzaj w przeszkody. Do każdej lokalizacji dojedziesz taksówką (szybka podróż) — oprócz Dalton Island, na którą trzeba łodzią lub samolotem."
     },
     {
-     "warn": "Źródła mieszają dwa oddziały na Ocean Beach — nazwy sprawdź na mapie w grze."
+     "h": "Wszystkie trasy i czasy par (kolejność z południa na północ)"
+    },
+    "Hamlet: 1) Deep Roots — 1:31 · 2) Power Station South — 1:26 · 3) Power Station North — 2:04",
+    "Watson Bay: 1) Leonida RC Raceway — 1:27 · 2) Watson Bay — 1:34 · 3) Marshland Animal Park — 1:17",
+    "Capri: 1) Capri Train Station — 1:50 · 2) Ravella Drive — 1:51 · 3) Capri Lake — 2:01",
+    "Buckskin Swamp: 1) Kowaachobee Village — 1:24 · 2) Swampy Sal's Safari Park — 1:40 · 3) Camp Moonflower — 1:48",
+    "Balsero: 1) Navitrak — 1:29 · 2) Apollo Aggregates — 1:27 · 3) Tisha-Wocka Flea Market — 1:08",
+    "Downtown (Vice City): 1) Future Leonida Art Museum — 1:47 · 2) Shoreline Market — 2:01 · 3) Wildland Zoo — 1:30",
+    "Dalton Island: 1) Avarice Petroleum — 1:53 · 2) The Jamaica — 1:16 · 3) Ivory Towers — 1:42",
+    "Vice Beach: 1) Leaf Links — 1:30 · 2) Vice Regal Hotel — 1:41 · 3) St. Vitus Medical Center — 2:00",
+    "Waning Sands: 1) Hot Skidz — 1:39 · 2) Thundergolf — 1:57 · 3) Evergreen Mall — 1:52",
+    "Ambrosia: 1) Captain O'Malley Marina — 2:03 · 2) Allied Crystal — 2:02 · 3) Waste Transfer Services — 1:55",
+    "Port Gellhorn: 1) Manifest Canyon — 1:28 · 2) Red Apple Orchard — 1:12 · 3) Port Gellhorn — 1:39",
+    "Draper Island: 1) Draper Island Terminal — 1:49 · 2) Draper Refinery East — 1:44 · 3) Draper Refinery West — 1:51",
+    "Moreau Sawmill: 1) Abandoned Mining Pit — 1:03 · 2) Adler Creek — 1:21 · 3) Macalister Gold Mine — 0:59",
+    "Millport: 1) Millport — 1:31 · 2) Rushwood Logging — 2:08 · 3) Tallaloko Lakeside Resort — 2:05"
+   ],
+   "steps": [
+    {
+     "id": "hamlet",
+     "t": "Hamlet",
+     "d": "1) Deep Roots — 1:31 · 2) Power Station South — 1:26 · 3) Power Station North — 2:04"
+    },
+    {
+     "id": "watson",
+     "t": "Watson Bay",
+     "d": "1) Leonida RC Raceway — 1:27 · 2) Watson Bay — 1:34 · 3) Marshland Animal Park — 1:17"
+    },
+    {
+     "id": "capri",
+     "t": "Capri",
+     "d": "1) Capri Train Station — 1:50 · 2) Ravella Drive — 1:51 · 3) Capri Lake — 2:01"
+    },
+    {
+     "id": "buckskin",
+     "t": "Buckskin Swamp",
+     "d": "1) Kowaachobee Village — 1:24 · 2) Swampy Sal's Safari Park — 1:40 · 3) Camp Moonflower — 1:48"
+    },
+    {
+     "id": "balsero",
+     "t": "Balsero",
+     "d": "1) Navitrak — 1:29 · 2) Apollo Aggregates — 1:27 · 3) Tisha-Wocka Flea Market — 1:08"
+    },
+    {
+     "id": "downtown",
+     "t": "Downtown (Vice City)",
+     "d": "1) Future Leonida Art Museum — 1:47 · 2) Shoreline Market — 2:01 · 3) Wildland Zoo — 1:30"
+    },
+    {
+     "id": "dalton",
+     "t": "Dalton Island",
+     "d": "1) Avarice Petroleum — 1:53 · 2) The Jamaica — 1:16 · 3) Ivory Towers — 1:42"
+    },
+    {
+     "id": "vicebeach",
+     "t": "Vice Beach",
+     "d": "1) Leaf Links — 1:30 · 2) Vice Regal Hotel — 1:41 · 3) St. Vitus Medical Center — 2:00"
+    },
+    {
+     "id": "waning",
+     "t": "Waning Sands",
+     "d": "1) Hot Skidz — 1:39 · 2) Thundergolf — 1:57 · 3) Evergreen Mall — 1:52"
+    },
+    {
+     "id": "ambrosia",
+     "t": "Ambrosia",
+     "d": "1) Captain O'Malley Marina — 2:03 · 2) Allied Crystal — 2:02 · 3) Waste Transfer Services — 1:55"
+    },
+    {
+     "id": "gellhorn",
+     "t": "Port Gellhorn",
+     "d": "1) Manifest Canyon — 1:28 · 2) Red Apple Orchard — 1:12 · 3) Port Gellhorn — 1:39"
+    },
+    {
+     "id": "draper",
+     "t": "Draper Island",
+     "d": "1) Draper Island Terminal — 1:49 · 2) Draper Refinery East — 1:44 · 3) Draper Refinery West — 1:51"
+    },
+    {
+     "id": "moreau",
+     "t": "Moreau Sawmill",
+     "d": "1) Abandoned Mining Pit — 1:03 · 2) Adler Creek — 1:21 · 3) Macalister Gold Mine — 0:59"
+    },
+    {
+     "id": "millport",
+     "t": "Millport",
+     "d": "1) Millport — 1:31 · 2) Rushwood Logging — 2:08 · 3) Tallaloko Lakeside Resort — 2:05"
+    }
+   ],
+   "icon": "icons/gta6/17.png"
+  },
+  {
+   "id": "earn-cash",
+   "name": "Zgarniaj kasę, nie pochwały",
+   "nameEn": "Earn Cash, Not Kudos",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Wygraj 20 różnych wyścigów.",
+   "guide": [
+    "W grze jest ok. 40 unikalnych wyścigów. Wygranie tego samego wyścigu dwa razy liczy się jako jeden. Do 100% potrzeba 30 wygranych.",
+    {
+     "tip": "Kup lub ukradnij najszybsze auto w danej klasie i zapisz je w garażu. Wyścigi uliczne odblokowują się z postępem fabuły."
     }
    ],
    "steps": [
     {
-     "id": "jammer",
-     "g": "Przygotowanie",
-     "t": "Zdobądź Dye Pack Jammer (misja „Credit Check”, rozdz. 3)",
-     "x": true
-    },
-    {
-     "id": "unlock",
-     "g": "Przygotowanie",
-     "t": "Ukończ „That's Where The Money Is…” (Yasmani, rozdz. 4)",
-     "x": true
-    },
-    {
-     "id": "lom-dt",
-     "g": "Skarbce (dowolne 5 z 8)",
-     "t": "Lombank Downtown",
-     "d": "$135 000–205 000"
-    },
-    {
-     "id": "lom-ob",
-     "g": "Skarbce (dowolne 5 z 8)",
-     "t": "Lombank Ocean Beach",
-     "d": "$135 000–205 000 — najlepiej płatny oddział na Ocean Beach"
-    },
-    {
-     "id": "flc-vcia",
-     "g": "Skarbce (dowolne 5 z 8)",
-     "t": "Fleeca VCIA (lotnisko)",
-     "d": "$100 000–150 000"
-    },
-    {
-     "id": "flc-dt",
-     "g": "Skarbce (dowolne 5 z 8)",
-     "t": "Fleeca Downtown",
-     "d": "$100 000–150 000"
-    },
-    {
-     "id": "shore-ob",
-     "g": "Skarbce (dowolne 5 z 8)",
-     "t": "Shorefront Ocean Beach",
-     "d": "$95 000–140 000"
-    },
-    {
-     "id": "flc-ob",
-     "g": "Skarbce (dowolne 5 z 8)",
-     "t": "Fleeca Ocean Beach",
-     "d": "$75 000–135 000"
-    },
-    {
-     "id": "lom-ob2",
-     "g": "Skarbce (dowolne 5 z 8)",
-     "t": "Lombank Ocean Beach (drugi oddział)",
-     "d": "$75 000–135 000"
-    },
-    {
-     "id": "flc-teq",
-     "g": "Skarbce (dowolne 5 z 8)",
-     "t": "Fleeca Tequesta",
-     "d": "$65 000–110 000 (jedno źródło umieszcza go na Gloriana Key)"
+     "id": "count",
+     "t": "Wygrane różne wyścigi",
+     "n": 20
     }
    ],
-   "icon": "icons/gta6/39.png"
+   "icon": "icons/gta6/18.png"
+  },
+  {
+   "id": "baited",
+   "name": "Zanętę na zachętę",
+   "nameEn": "Baited My Tackle",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Pokonaj Cala w wyzwaniu wędkarskim.",
+   "guide": [
+    "Cal mieszka w Gambit Bay. Po spotkaniu proponuje rywalizację wędkarską — wygraj ją.",
+    {
+     "tip": "Ulepsz wędkę i przynęty przed wyzwaniem; łów w miejscach, gdzie widać ławice ryb na wodzie."
+    }
+   ],
+   "icon": "icons/gta6/19.png"
+  },
+  {
+   "id": "stick-fiddler",
+   "name": "Szarpanie drążka",
+   "nameEn": "Stick Fiddler",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Ukończ grę na automacie do gier.",
+   "guide": [
+    "Znajdź automat (bary, salony gier, kryjówki) i przejdź jedną grę do końca.",
+    {
+     "tip": "Liczy się ukończenie, nie wynik. W grze są 4 grywalne gry wideo — wybierz najkrótszą."
+    }
+   ],
+   "icon": "icons/gta6/20.png"
+  },
+  {
+   "id": "andy",
+   "name": "Droga do resocjalizacji",
+   "nameEn": "Road to Rehabilitation",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "side",
+   "desc": "Ukończ ostatnią misję dla Andy.",
+   "guide": [
+    "Wątek Andy'ego — dostępny tylko dla Lucii. Ukończ wszystkie jego misje."
+   ],
+   "icon": "icons/gta6/21.png"
+  },
+  {
+   "id": "kenton",
+   "name": "To nie był żaden wypadek",
+   "nameEn": "This Was No Boat Accident",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "side",
+   "desc": "Ukończ ostatnią misję dla Kentona.",
+   "guide": [
+    "Nurkowanie dla Kentona odblokowuje się po misji „Island Dreams” (rozdział 1). Fioletowe ikony skrzyń na mapie to miejsca nurkowe wokół Leonida Keys. Płyniesz łodzią Kentona, szukasz relikwii wykrywaczem metalu i sprzedajesz je Kentonowi w Key Lento (~$200/szt.). Razem 41 relikwii w 7 zestawach.",
+    "Po wyczyszczeniu co najmniej 3 miejsc nurkowych odblokuje się finałowa misja „Maritime Disputes” — wejście na wrogi statek w Gambit Bay, nurkowanie do zatopionego samolotu po skrzynie i ratowanie Kentona. Jej ukończenie daje trofeum.",
+    {
+     "tip": "Ostatnie dwa miejsca (np. Bobcat Dive Site) otwierają się po „Maritime Disputes” — potrzebne tylko do 100% (5 z 7 zestawów)."
+    },
+    {
+     "warn": "Jedno źródło twierdzi, że trzeba wyczyścić wszystkie 7 wraków przed finałem — jeśli misja się nie pojawi, rób kolejne."
+    }
+   ],
+   "steps": [
+    {
+     "id": "unlock",
+     "t": "Ukończ „Island Dreams” (rozdz. 1)",
+     "x": true
+    },
+    {
+     "id": "laxa",
+     "t": "Wrak: Nuestra Señora de la Ética Laxa",
+     "d": "Na płd.-wsch. od Key Lento."
+    },
+    {
+     "id": "noche",
+     "t": "Wrak: Nuestra Señora de la Noche",
+     "d": "Na płd.-wsch. od Key Lento."
+    },
+    {
+     "id": "third",
+     "t": "Trzecie miejsce nurkowe (dowolne)"
+    },
+    {
+     "id": "final",
+     "t": "Misja „Maritime Disputes”"
+    }
+   ],
+   "doneBy": [
+    "final"
+   ],
+   "icon": "icons/gta6/22.png"
+  },
+  {
+   "id": "billy",
+   "name": "Samotny jeździec",
+   "nameEn": "The Lone Rider",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "side",
+   "desc": "Ukończ ostatnią misję dla Billy’ego.",
+   "guide": [
+    "Billy — Thrillbilly Mud Club w północnym Kelly County. Ukończ cały jego wątek."
+   ],
+   "icon": "icons/gta6/23.png"
   },
   {
    "id": "strangers",
-   "name": "Dziwacy i nieznajomi",
+   "name": "Nieznajomi i dziwacy",
    "nameEn": "Strangers & Freaks",
    "grade": "silver",
    "cat": "side",
-   "desc": "Ukończ 8 wątków zadań dla nieznajomych.",
+   "desc": "Ukończ 8 ciągów misji dla nieznajomych w stanie Leonida.",
    "guide": [
     "Liczą się tylko konkretne wątki „Strangers & Freaks”. NIE liczą się: Moses, Tyrone, Yasmani, Andy, Billy, Eddie itp. Licznik zobaczysz w liście trofeów (tracker). Wszystkie da się zrobić po fabule.",
     {
@@ -625,80 +973,30 @@
    "icon": "icons/gta6/24.png"
   },
   {
-   "id": "deck",
-   "name": "Nie ruszaj mojej talii",
-   "nameEn": "Don't Touch My Deck",
-   "grade": "silver",
-   "cat": "collect",
-   "need": 3,
-   "desc": "Skompletuj 3 zestawy kart kolekcjonerskich.",
+   "id": "randy",
+   "name": "Popyt i podaż",
+   "nameEn": "Supply & Demand",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "side",
+   "desc": "Ukończ ostatnią misję dla Randy’ego.",
    "guide": [
-    "W grze jest 18 zestawów i 480 kart. Do trofeum wystarczą DOWOLNE 3 zestawy (do 100% — 15).",
-    {
-     "h": "Najkrótsza droga (54 karty)"
-    },
-    "Backyard Wrestling (12 kart) + Delights Dancers (18 kart) + dowolny zestaw 24-kartowy (np. Vice City Narcos, America's Next Top Hooker lub Vice City Flamingos).",
-    {
-     "tip": "W Delights Dancers łatwo przeoczyć karty Vicki i Victora Maravilli. Ukończenie Vice City Flamingos odblokowuje kod „Bubblegum”."
-    },
-    "Przykładowe miejsce: karta Demario Richardson Gold — Port Gellhorn, zaplecze Buck's Jewelry and Pawn (za roletą).",
-    {
-     "warn": "Liczba kart w zestawach różni się między źródłami — licznik zestawu sprawdź w menu kolekcji."
-    }
+    "Ukończ cały wątek Randy'ego — ikona pojawia się na mapie w trakcie fabuły."
    ],
-   "steps": [
-    {
-     "id": "wrestling",
-     "t": "Backyard Wrestling",
-     "n": 12
-    },
-    {
-     "id": "dancers",
-     "t": "Delights Dancers",
-     "n": 18,
-     "d": "Nie pomiń kart Vicki i Victora Maravilli."
-    },
-    {
-     "id": "narcos",
-     "t": "Vice City Narcos",
-     "n": 24
-    },
-    {
-     "id": "hooker",
-     "t": "America's Next Top Hooker",
-     "n": 24
-    },
-    {
-     "id": "flamingos",
-     "t": "Vice City Flamingos",
-     "n": 24,
-     "d": "Nagroda: kod Bubblegum."
-    }
-   ],
-   "icon": "icons/gta6/29.png"
+   "icon": "icons/gta6/25.png"
   },
   {
-   "id": "wainker",
-   "name": "Ty WAiNKerze!",
-   "nameEn": "You WAiNKer!",
-   "grade": "silver",
-   "cat": "collect",
-   "desc": "Użyj WAiNK w 100 lokacjach.",
+   "id": "tyrone",
+   "name": "To se wypierz!",
+   "nameEn": "Spin On This!",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "side",
+   "desc": "Ukończ ostatnią misję dla Tyrone’a.",
    "guide": [
-    "WAiNK to aplikacja w telefonie postaci do skanowania. Lokacji do zeskanowania jest ok. 108–112, potrzeba 100 (tyle samo do 100%).",
-    "Przykład: latarnia St Lucia, na północ od Little Hardin Island.",
-    {
-     "tip": "Skanuj wszystko, co ma ikonę aparatu na mapie, gdy jesteś w okolicy — nie odkładaj tego na koniec. Ten sam WAiNK skanuje też pojazdy (Whip It Good) i plakaty zadań."
-    }
+    "Wątek Tyrone'a — dostępny tylko dla Jasona. Ukończ wszystkie jego misje."
    ],
-   "steps": [
-    {
-     "id": "count",
-     "t": "Zeskanowane lokacje",
-     "n": 100
-    }
-   ],
-   "icon": "icons/gta6/30.png"
+   "icon": "icons/gta6/26.png"
   },
   {
    "id": "pma",
@@ -706,7 +1004,7 @@
    "nameEn": "Positive Mental Attitude",
    "grade": "bronze",
    "cat": "activity",
-   "desc": "Medytuj we wszystkich wyznaczonych miejscach.",
+   "desc": "Medytuj w każdym miejscu w Leonidzie.",
    "guide": [
     "18 medytacji w 10 miejscach. Miejsca 2–9 zaliczasz osobno Jasonem i Lucią (+2 za każde miejsce), a finałowe „Ascent” jest jedno. Postęp sprawdzisz w Postęp → Kolekcje → Eksploracja → Medytacje, a na mapie: Eksploracja (lupa) → Meditate Around Leonida.",
     "Miejsca oznaczają się fioletową ikoną, gdy jesteś w pobliżu. Obiema postaciami grasz po misji „Coffee Break” (rozdz. 2).",
@@ -832,191 +1130,96 @@
    "icon": "icons/gta6/27.png"
   },
   {
-   "id": "top-fun",
-   "name": "Najlepsza zabawa",
-   "nameEn": "Top Fun",
+   "id": "fair-game",
+   "name": "Zwierzyna łowna",
+   "nameEn": "Fair Game",
    "grade": "bronze",
-   "cat": "activity",
-   "desc": "Wygraj wyścig dronów Top Fun w każdej lokalizacji.",
+   "hidden": true,
+   "cat": "side",
+   "desc": "Upoluj unikatowe zwierzę dla Breta.",
    "guide": [
-    "14 lokalizacji × 3 wyścigi = 42. Do trofeum wystarczy pobić czas „par” w JEDNYM wyścigu w każdej lokalizacji (zaznaczaj lokalizacje poniżej). Do 100% trzeba ukończyć wszystkie 42.",
-    "Pobicie czasu w wyścigach 1 i 2 odblokowuje wyścig 3. W trzecim nie musisz bić czasu — wystarczy dojechać do mety. Razem do 100% bijesz więc par w 28 wyścigach.",
-    "Lokalizacje oznaczają się niebieską ikoną w promieniu ~100 m. Filtr: Mapa → Aktywności (hantla) → Top Fun Drones; postęp: Postęp → Aktywności → Top Fun Drones.",
+    "Wątek Breta Vogela (siedziba Killtelligence na zachód od Lake Tallaloko, na płn.-wsch. od Mount Kalaga NP). Graj Jasonem — upoluj dla niego unikalne zwierzę.",
     {
-     "tip": "Trzymaj lewą gałkę cały czas do przodu (pełna prędkość) i po prostu nie uderzaj w przeszkody. Do każdej lokalizacji dojedziesz taksówką (szybka podróż) — oprócz Dalton Island, na którą trzeba łodzią lub samolotem."
-    },
-    {
-     "h": "Wszystkie trasy i czasy par (kolejność z południa na północ)"
-    },
-    "Hamlet: 1) Deep Roots — 1:31 · 2) Power Station South — 1:26 · 3) Power Station North — 2:04",
-    "Watson Bay: 1) Leonida RC Raceway — 1:27 · 2) Watson Bay — 1:34 · 3) Marshland Animal Park — 1:17",
-    "Capri: 1) Capri Train Station — 1:50 · 2) Ravella Drive — 1:51 · 3) Capri Lake — 2:01",
-    "Buckskin Swamp: 1) Kowaachobee Village — 1:24 · 2) Swampy Sal's Safari Park — 1:40 · 3) Camp Moonflower — 1:48",
-    "Balsero: 1) Navitrak — 1:29 · 2) Apollo Aggregates — 1:27 · 3) Tisha-Wocka Flea Market — 1:08",
-    "Downtown (Vice City): 1) Future Leonida Art Museum — 1:47 · 2) Shoreline Market — 2:01 · 3) Wildland Zoo — 1:30",
-    "Dalton Island: 1) Avarice Petroleum — 1:53 · 2) The Jamaica — 1:16 · 3) Ivory Towers — 1:42",
-    "Vice Beach: 1) Leaf Links — 1:30 · 2) Vice Regal Hotel — 1:41 · 3) St. Vitus Medical Center — 2:00",
-    "Waning Sands: 1) Hot Skidz — 1:39 · 2) Thundergolf — 1:57 · 3) Evergreen Mall — 1:52",
-    "Ambrosia: 1) Captain O'Malley Marina — 2:03 · 2) Allied Crystal — 2:02 · 3) Waste Transfer Services — 1:55",
-    "Port Gellhorn: 1) Manifest Canyon — 1:28 · 2) Red Apple Orchard — 1:12 · 3) Port Gellhorn — 1:39",
-    "Draper Island: 1) Draper Island Terminal — 1:49 · 2) Draper Refinery East — 1:44 · 3) Draper Refinery West — 1:51",
-    "Moreau Sawmill: 1) Abandoned Mining Pit — 1:03 · 2) Adler Creek — 1:21 · 3) Macalister Gold Mine — 0:59",
-    "Millport: 1) Millport — 1:31 · 2) Rushwood Logging — 2:08 · 3) Tallaloko Lakeside Resort — 2:05"
-   ],
-   "steps": [
-    {
-     "id": "hamlet",
-     "t": "Hamlet",
-     "d": "1) Deep Roots — 1:31 · 2) Power Station South — 1:26 · 3) Power Station North — 2:04"
-    },
-    {
-     "id": "watson",
-     "t": "Watson Bay",
-     "d": "1) Leonida RC Raceway — 1:27 · 2) Watson Bay — 1:34 · 3) Marshland Animal Park — 1:17"
-    },
-    {
-     "id": "capri",
-     "t": "Capri",
-     "d": "1) Capri Train Station — 1:50 · 2) Ravella Drive — 1:51 · 3) Capri Lake — 2:01"
-    },
-    {
-     "id": "buckskin",
-     "t": "Buckskin Swamp",
-     "d": "1) Kowaachobee Village — 1:24 · 2) Swampy Sal's Safari Park — 1:40 · 3) Camp Moonflower — 1:48"
-    },
-    {
-     "id": "balsero",
-     "t": "Balsero",
-     "d": "1) Navitrak — 1:29 · 2) Apollo Aggregates — 1:27 · 3) Tisha-Wocka Flea Market — 1:08"
-    },
-    {
-     "id": "downtown",
-     "t": "Downtown (Vice City)",
-     "d": "1) Future Leonida Art Museum — 1:47 · 2) Shoreline Market — 2:01 · 3) Wildland Zoo — 1:30"
-    },
-    {
-     "id": "dalton",
-     "t": "Dalton Island",
-     "d": "1) Avarice Petroleum — 1:53 · 2) The Jamaica — 1:16 · 3) Ivory Towers — 1:42"
-    },
-    {
-     "id": "vicebeach",
-     "t": "Vice Beach",
-     "d": "1) Leaf Links — 1:30 · 2) Vice Regal Hotel — 1:41 · 3) St. Vitus Medical Center — 2:00"
-    },
-    {
-     "id": "waning",
-     "t": "Waning Sands",
-     "d": "1) Hot Skidz — 1:39 · 2) Thundergolf — 1:57 · 3) Evergreen Mall — 1:52"
-    },
-    {
-     "id": "ambrosia",
-     "t": "Ambrosia",
-     "d": "1) Captain O'Malley Marina — 2:03 · 2) Allied Crystal — 2:02 · 3) Waste Transfer Services — 1:55"
-    },
-    {
-     "id": "gellhorn",
-     "t": "Port Gellhorn",
-     "d": "1) Manifest Canyon — 1:28 · 2) Red Apple Orchard — 1:12 · 3) Port Gellhorn — 1:39"
-    },
-    {
-     "id": "draper",
-     "t": "Draper Island",
-     "d": "1) Draper Island Terminal — 1:49 · 2) Draper Refinery East — 1:44 · 3) Draper Refinery West — 1:51"
-    },
-    {
-     "id": "moreau",
-     "t": "Moreau Sawmill",
-     "d": "1) Abandoned Mining Pit — 1:03 · 2) Adler Creek — 1:21 · 3) Macalister Gold Mine — 0:59"
-    },
-    {
-     "id": "millport",
-     "t": "Millport",
-     "d": "1) Millport — 1:31 · 2) Rushwood Logging — 2:08 · 3) Tallaloko Lakeside Resort — 2:05"
+     "tip": "Polowanie liczy się też do Master of None. Używaj lornetki, by przy okazji badać gatunki do 100%."
     }
    ],
-   "icon": "icons/gta6/17.png"
+   "icon": "icons/gta6/28.png"
   },
   {
-   "id": "master-none",
-   "name": "Do wszystkiego i do niczego",
-   "nameEn": "Master of None",
-   "grade": "bronze",
-   "cat": "activity",
-   "desc": "Spróbuj każdego rodzaju aktywności.",
+   "id": "deck",
+   "name": "Wara od mojej talii",
+   "nameEn": "Don't Touch My Deck",
+   "grade": "silver",
+   "cat": "collect",
+   "need": 3,
+   "desc": "Ukończ 3 komplety kart kolekcjonerskich.",
    "guide": [
-    "Wystarczy SPRÓBOWAĆ każdej z 9 aktywności raz — nie trzeba wygrywać. Lista nie jest pokazana w trofeum; postęp sprawdzisz w Postęp → Aktywności.",
+    "W grze jest 18 zestawów i 480 kart. Do trofeum wystarczą DOWOLNE 3 zestawy (do 100% — 15).",
     {
-     "tip": "Koszykówka: wystarczy raz trafić do kosza. Akrobacje: jedna dowolna akrobacja. Wyścigi: zwykły wyścig, Race Challenge lub dron Top Fun."
+     "h": "Najkrótsza droga (54 karty)"
     },
+    "Backyard Wrestling (12 kart) + Delights Dancers (18 kart) + dowolny zestaw 24-kartowy (np. Vice City Narcos, America's Next Top Hooker lub Vice City Flamingos).",
     {
-     "warn": "Jedno źródło twierdzi, że wędkarstwo nie liczy się do tego trofeum — zrób je i tak, potrzebujesz go do „Baited My Tackle”."
+     "tip": "W Delights Dancers łatwo przeoczyć karty Vicki i Victora Maravilli. Ukończenie Vice City Flamingos odblokowuje kod „Bubblegum”."
+    },
+    "Przykładowe miejsce: karta Demario Richardson Gold — Port Gellhorn, zaplecze Buck's Jewelry and Pawn (za roletą).",
+    {
+     "warn": "Liczba kart w zestawach różni się między źródłami — licznik zestawu sprawdź w menu kolekcji."
     }
    ],
    "steps": [
     {
-     "id": "fishing",
-     "t": "Wędkarstwo"
+     "id": "wrestling",
+     "t": "Backyard Wrestling",
+     "n": 12
     },
     {
-     "id": "hunting",
-     "t": "Polowanie"
+     "id": "dancers",
+     "t": "Delights Dancers",
+     "n": 18,
+     "d": "Nie pomiń kart Vicki i Victora Maravilli."
     },
     {
-     "id": "golf",
-     "t": "Golf"
+     "id": "narcos",
+     "t": "Vice City Narcos",
+     "n": 24
     },
     {
-     "id": "range",
-     "t": "Strzelnica"
+     "id": "hooker",
+     "t": "America's Next Top Hooker",
+     "n": 24
     },
     {
-     "id": "pool",
-     "t": "Bilard"
-    },
-    {
-     "id": "basketball",
-     "t": "Koszykówka",
-     "d": "Wystarczy jeden celny rzut."
-    },
-    {
-     "id": "arcade",
-     "t": "Gry wideo (automaty)"
-    },
-    {
-     "id": "racing",
-     "t": "Wyścig",
-     "d": "Zwykły, Race Challenge albo dron Top Fun."
-    },
-    {
-     "id": "stunt",
-     "t": "Akrobacja",
-     "d": "Dowolna jedna."
+     "id": "flamingos",
+     "t": "Vice City Flamingos",
+     "n": 24,
+     "d": "Nagroda: kod Bubblegum."
     }
    ],
-   "icon": "icons/gta6/15.png"
+   "icon": "icons/gta6/29.png"
   },
   {
-   "id": "earn-cash",
-   "name": "Zarabiaj kasę, nie lajki",
-   "nameEn": "Earn Cash, Not Kudos",
-   "grade": "bronze",
-   "cat": "activity",
-   "desc": "Wygraj 20 różnych wyścigów.",
+   "id": "wainker",
+   "name": "Cuda WiANKi",
+   "nameEn": "You WAiNKer!",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Użyj aplikacji WAiNK IT w 100 miejscach.",
    "guide": [
-    "W grze jest ok. 40 unikalnych wyścigów. Wygranie tego samego wyścigu dwa razy liczy się jako jeden. Do 100% potrzeba 30 wygranych.",
+    "WAiNK to aplikacja w telefonie postaci do skanowania. Lokacji do zeskanowania jest ok. 108–112, potrzeba 100 (tyle samo do 100%).",
+    "Przykład: latarnia St Lucia, na północ od Little Hardin Island.",
     {
-     "tip": "Kup lub ukradnij najszybsze auto w danej klasie i zapisz je w garażu. Wyścigi uliczne odblokowują się z postępem fabuły."
+     "tip": "Skanuj wszystko, co ma ikonę aparatu na mapie, gdy jesteś w okolicy — nie odkładaj tego na koniec. Ten sam WAiNK skanuje też pojazdy (Whip It Good) i plakaty zadań."
     }
    ],
    "steps": [
     {
      "id": "count",
-     "t": "Wygrane różne wyścigi",
-     "n": 20
+     "t": "Zeskanowane lokacje",
+     "n": 100
     }
    ],
-   "icon": "icons/gta6/18.png"
+   "icon": "icons/gta6/30.png"
   },
   {
    "id": "one-last",
@@ -1041,12 +1244,305 @@
    "icon": "icons/gta6/31.png"
   },
   {
+   "id": "hot-together",
+   "name": "Popularna para",
+   "nameEn": "Hot Together",
+   "grade": "bronze",
+   "cat": "crime",
+   "desc": "Zgub 4-gwiazdkowy pościg z partnerem i utrać rozpoznawalność.",
+   "guide": [
+    "Dostępne po misji „Coffee Break” w rozdziale 2, gdy Jason i Lucia działają razem.",
+    "Zadzwoń do partnera, by do ciebie dołączył, nabij 4 gwiazdki i ucieknij. Liczy się dopiero po wyjechaniu z czerwonej strefy i całkowitym zgubieniu pościgu.",
+    {
+     "tip": "Przygotuj szybkie auto w pobliżu i zacznij w okolicy z tunelami lub kanałami — łatwiej zniknąć z pola widzenia."
+    }
+   ],
+   "steps": [
+    {
+     "id": "unlock",
+     "t": "Ukończ misję „Coffee Break” (rozdz. 2)",
+     "x": true
+    },
+    {
+     "id": "partner",
+     "t": "Zadzwoń do partnera i jedźcie razem"
+    },
+    {
+     "id": "stars",
+     "t": "Nabij 4 gwiazdki"
+    },
+    {
+     "id": "escape",
+     "t": "Zgub pościg razem z partnerem"
+    }
+   ],
+   "icon": "icons/gta6/32.png"
+  },
+  {
+   "id": "retail",
+   "name": "Terapia zakupowa",
+   "nameEn": "Retail Therapy",
+   "grade": "bronze",
+   "cat": "crime",
+   "desc": "Napadnij na 3 sklepy z rzędu z partnerem, nie tracąc poziomu poszukiwania.",
+   "guide": [
+    "Z partnerem w drużynie napadnij na sklep, a potem — wciąż z aktywnymi gwiazdkami — od razu na drugi i trzeci. Jeśli list gończy zniknie w międzyczasie, licznik się zeruje.",
+    {
+     "tip": "Wybierz trzy sklepy blisko siebie (najlepiej w jednej dzielnicy) i zaplanuj trasę przed pierwszym napadem. Te napady liczą się też do 50 „Stick Ups” do 100%."
+    }
+   ],
+   "steps": [
+    {
+     "id": "s1",
+     "t": "Sklep 1"
+    },
+    {
+     "id": "s2",
+     "t": "Sklep 2 (bez gubienia gwiazdek)"
+    },
+    {
+     "id": "s3",
+     "t": "Sklep 3 (bez gubienia gwiazdek)"
+    }
+   ],
+   "icon": "icons/gta6/33.png"
+  },
+  {
+   "id": "whip",
+   "name": "Fura pojazdów",
+   "nameEn": "Whip It Good",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Odkryj 100 pojazdów.",
+   "guide": [
+    "Pojazd „odkrywasz” skanując go aplikacją WAiNK — nie musisz go kraść ani prowadzić. Do 100% potrzeba 200.",
+    {
+     "tip": "Stań przy ruchliwej drodze (autostrada, centrum Vice City) i skanuj ruch uliczny. Różne regiony mają różne pojazdy — wieś, port, lotnisko, wybrzeże."
+    }
+   ],
+   "steps": [
+    {
+     "id": "count",
+     "t": "Odkryte pojazdy",
+     "n": 100
+    }
+   ],
+   "icon": "icons/gta6/34.png"
+  },
+  {
+   "id": "gunslinger",
+   "name": "Rewolwerowiec",
+   "nameEn": "Gunslinger",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zabij 5 wrogów podczas jednego użycia skupienia bojowego.",
+   "guide": [
+    "Combat Focus aktywujesz, wciskając oba analogi (L3+R3) podczas celowania. Musisz zabić 5 wrogów, zanim efekt się skończy.",
+    {
+     "tip": "Najpierw naładuj pasek Focus do pełna. Najlepiej z karabinem szturmowym na grupie strażników gangu (np. w trakcie Illegal Operation) — trafiaj w głowy."
+    }
+   ],
+   "icon": "icons/gta6/35.png"
+  },
+  {
+   "id": "catch-me",
+   "name": "Złap mnie, jeśli potrafisz",
+   "nameEn": "Catch Me If You Can",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "misc",
+   "desc": "Wykonaj nieplanowany odlot z LMVC.",
+   "guide": [
+    "Musisz ukraść DUŻY samolot pasażerski podpięty do rękawa (boarding bridge) na lotnisku VCIA (Vice City International Airport). Samoloty zaparkowane gdzie indziej się nie liczą.",
+    "Działają samoloty przy bramkach E3 i E4. Wystartuj i odleć co najmniej 1 km od lotniska."
+   ],
+   "steps": [
+    {
+     "id": "gate",
+     "t": "Wejdź do samolotu przy bramce E3/E4"
+    },
+    {
+     "id": "takeoff",
+     "t": "Wystartuj"
+    },
+    {
+     "id": "1km",
+     "t": "Odleć ponad 1 km od lotniska"
+    }
+   ],
+   "icon": "icons/gta6/36.png"
+  },
+  {
+   "id": "tank",
+   "name": "Jedzie mi tu czołg",
+   "nameEn": "Challenging Tank",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "misc",
+   "desc": "Trochę gorąco w tych Rhino.",
+   "guide": [
+    "Ukradnij czołg Rhino z Mile Zero Air Station — wyspa na płd.-zach. Mariana County.",
+    {
+     "tip": "Jeśli trofeum nie wpadnie po wejściu do czołgu — powalcz nim chwilę (zniszcz kilku przeciwników/pojazdy)."
+    }
+   ],
+   "steps": [
+    {
+     "id": "steal",
+     "t": "Wejdź do Rhino w Mile Zero Air Station"
+    },
+    {
+     "id": "fight",
+     "t": "Jeśli trzeba — walcz czołgiem do skutku"
+    }
+   ],
+   "icon": "icons/gta6/37.png"
+  },
+  {
+   "id": "sneakthief",
+   "name": "Przyczajka",
+   "nameEn": "Sneakthief",
+   "grade": "bronze",
+   "cat": "crime",
+   "desc": "Okradnij sklep jubilerski, unikając wykrycia.",
+   "guide": [
+    "Wejdź do jubilera i ukradnij biżuterię tak, by nie podnieść alarmu i nie zostać zauważonym.",
+    {
+     "tip": "Przyjdź w porze, gdy w środku jest mało klientów, obserwuj ścieżki ochroniarza i kradnij, gdy stoi tyłem. Jeśli coś pójdzie nie tak — wczytaj zapis i spróbuj w innym sklepie."
+    }
+   ],
+   "icon": "icons/gta6/38.png"
+  },
+  {
+   "id": "max-withdrawal",
+   "name": "Zerowanie konta",
+   "nameEn": "Maximum Withdrawal",
+   "grade": "silver",
+   "cat": "crime",
+   "need": 5,
+   "desc": "Okradnij 5 bankowych skarbców i ucieknij.",
+   "guide": [
+    "W grze jest 8 dużych skarbców — wystarczy dowolne 5. Małe banki (zwykłe Bank Jobs) się NIE liczą. Po każdym skoku musisz zgubić pościg.",
+    {
+     "h": "Wymagania"
+    },
+    "1) Dye Pack Jammer — zdobywasz w misji fabularnej „Credit Check” (rozdział 3).\n2) Opcjonalna misja „That's Where The Money Is…” od Yasmaniego (rozdział 4) — odblokowuje skarbce.",
+    "Skarbiec otwiera się tylko w czasie dostawy gotówki furgonetką opancerzoną — obserwuj bank i wchodź, gdy przyjedzie transport.",
+    {
+     "tip": "Najlepiej płacą Lombank Downtown i Lombank Ocean Beach ($135–205 tys.). Przy okazji zbierasz oznaczone banknoty do trofeum „Dime on the Dollar”."
+    },
+    {
+     "warn": "Źródła mieszają dwa oddziały na Ocean Beach — nazwy sprawdź na mapie w grze."
+    }
+   ],
+   "steps": [
+    {
+     "id": "jammer",
+     "g": "Przygotowanie",
+     "t": "Zdobądź Dye Pack Jammer (misja „Credit Check”, rozdz. 3)",
+     "x": true
+    },
+    {
+     "id": "unlock",
+     "g": "Przygotowanie",
+     "t": "Ukończ „That's Where The Money Is…” (Yasmani, rozdz. 4)",
+     "x": true
+    },
+    {
+     "id": "lom-dt",
+     "g": "Skarbce (dowolne 5 z 8)",
+     "t": "Lombank Downtown",
+     "d": "$135 000–205 000"
+    },
+    {
+     "id": "lom-ob",
+     "g": "Skarbce (dowolne 5 z 8)",
+     "t": "Lombank Ocean Beach",
+     "d": "$135 000–205 000 — najlepiej płatny oddział na Ocean Beach"
+    },
+    {
+     "id": "flc-vcia",
+     "g": "Skarbce (dowolne 5 z 8)",
+     "t": "Fleeca VCIA (lotnisko)",
+     "d": "$100 000–150 000"
+    },
+    {
+     "id": "flc-dt",
+     "g": "Skarbce (dowolne 5 z 8)",
+     "t": "Fleeca Downtown",
+     "d": "$100 000–150 000"
+    },
+    {
+     "id": "shore-ob",
+     "g": "Skarbce (dowolne 5 z 8)",
+     "t": "Shorefront Ocean Beach",
+     "d": "$95 000–140 000"
+    },
+    {
+     "id": "flc-ob",
+     "g": "Skarbce (dowolne 5 z 8)",
+     "t": "Fleeca Ocean Beach",
+     "d": "$75 000–135 000"
+    },
+    {
+     "id": "lom-ob2",
+     "g": "Skarbce (dowolne 5 z 8)",
+     "t": "Lombank Ocean Beach (drugi oddział)",
+     "d": "$75 000–135 000"
+    },
+    {
+     "id": "flc-teq",
+     "g": "Skarbce (dowolne 5 z 8)",
+     "t": "Fleeca Tequesta",
+     "d": "$65 000–110 000 (jedno źródło umieszcza go na Gloriana Key)"
+    }
+   ],
+   "icon": "icons/gta6/39.png"
+  },
+  {
+   "id": "blitz",
+   "name": "Klasyczna szybka robota",
+   "nameEn": "A Classic Blitz Play",
+   "grade": "bronze",
+   "cat": "crime",
+   "desc": "Okradnij opancerzoną furgonetkę i ucieknij.",
+   "guide": [
+    "Odblokowuje się w rozdziale 4 misją opcjonalną „That's Where The Money Is…” (Wait at the Cafe) — oznacza się automatycznie. Ta sama misja odblokowuje skarbce banków.",
+    "Napad na skarbiec dużego banku liczy się automatycznie jako napad na furgonetkę: jedź za furgonetką do banku, poczekaj, aż ochroniarz zaniesie gotówkę do skarbca, wejdź, zgarnij wszystko i ucieknij z czerwonego okręgu (albo wjedź do Pay 'n' Spray).",
+    "Wszystkie 8 dużych banków i tak trzeba obrobić do 100%, więc trofeum wpadnie po drodze.",
+    {
+     "h": "Wcześniejsza metoda"
+    },
+    "Opancerzone furgonetki jeżdżą po Vice City w pobliżu banków. Zablokuj jej drogę, przyklej bombę przylepną na tylne drzwi i ją zdetonuj. Bomby przylepne kupisz na zapleczu u Yasmaniego po wykonaniu jego zleceń (Yasmani odblokowuje się w rozdz. 3 — „Yasmani's Jewelry Jobs”).",
+    {
+     "warn": "Trofeum wpada dopiero po ucieczce z czerwonego okręgu „heat”, nie w momencie zabrania pieniędzy."
+    }
+   ],
+   "steps": [
+    {
+     "id": "unlock",
+     "t": "Rozdz. 4 — „That's Where The Money Is…”",
+     "x": true,
+     "o": true
+    },
+    {
+     "id": "rob",
+     "t": "Obrabuj furgonetkę lub skarbiec dużego banku"
+    },
+    {
+     "id": "escape",
+     "t": "Ucieknij z czerwonego okręgu"
+    }
+   ],
+   "icon": "icons/gta6/40.png"
+  },
+  {
    "id": "goodtime",
-   "name": "Stan dobrej zabawy",
+   "name": "Stan Dobrej Zabawy",
    "nameEn": "The Goodtime State",
    "grade": "bronze",
    "cat": "collect",
-   "desc": "Odkryj całą Leonidę.",
+   "desc": "Zwiedź całą Leonidę.",
    "guide": [
     "Musisz odsłonić całą mapę (zero czarnej mgły).",
     {
@@ -1082,133 +1578,12 @@
    "icon": "icons/gta6/41.png"
   },
   {
-   "id": "hot-together",
-   "name": "Gorąco we dwoje",
-   "nameEn": "Hot Together",
-   "grade": "bronze",
-   "cat": "crime",
-   "desc": "Zgub 4-gwiazdkowy list gończy razem z partnerem.",
-   "guide": [
-    "Dostępne po misji „Coffee Break” w rozdziale 2, gdy Jason i Lucia działają razem.",
-    "Zadzwoń do partnera, by do ciebie dołączył, nabij 4 gwiazdki i ucieknij. Liczy się dopiero po wyjechaniu z czerwonej strefy i całkowitym zgubieniu pościgu.",
-    {
-     "tip": "Przygotuj szybkie auto w pobliżu i zacznij w okolicy z tunelami lub kanałami — łatwiej zniknąć z pola widzenia."
-    }
-   ],
-   "steps": [
-    {
-     "id": "unlock",
-     "t": "Ukończ misję „Coffee Break” (rozdz. 2)",
-     "x": true
-    },
-    {
-     "id": "partner",
-     "t": "Zadzwoń do partnera i jedźcie razem"
-    },
-    {
-     "id": "stars",
-     "t": "Nabij 4 gwiazdki"
-    },
-    {
-     "id": "escape",
-     "t": "Zgub pościg razem z partnerem"
-    }
-   ],
-   "icon": "icons/gta6/32.png"
-  },
-  {
-   "id": "retail",
-   "name": "Terapia zakupowa",
-   "nameEn": "Retail Therapy",
-   "grade": "bronze",
-   "cat": "crime",
-   "desc": "Obrabuj 3 sklepy pod rząd z partnerem, nie gubiąc listu gończego.",
-   "guide": [
-    "Z partnerem w drużynie napadnij na sklep, a potem — wciąż z aktywnymi gwiazdkami — od razu na drugi i trzeci. Jeśli list gończy zniknie w międzyczasie, licznik się zeruje.",
-    {
-     "tip": "Wybierz trzy sklepy blisko siebie (najlepiej w jednej dzielnicy) i zaplanuj trasę przed pierwszym napadem. Te napady liczą się też do 50 „Stick Ups” do 100%."
-    }
-   ],
-   "steps": [
-    {
-     "id": "s1",
-     "t": "Sklep 1"
-    },
-    {
-     "id": "s2",
-     "t": "Sklep 2 (bez gubienia gwiazdek)"
-    },
-    {
-     "id": "s3",
-     "t": "Sklep 3 (bez gubienia gwiazdek)"
-    }
-   ],
-   "icon": "icons/gta6/33.png"
-  },
-  {
-   "id": "little-boxes",
-   "name": "Małe pudełka",
-   "nameEn": "Little Boxes",
-   "grade": "bronze",
-   "cat": "misc",
-   "desc": "Kup wszystkie garaże.",
-   "guide": [
-    "8 garaży do kupienia, łącznie ok. $160 000. Dostępne po misji „Daily Driver” (rozdział 2). Każdy mieści jeden pojazd.",
-    {
-     "warn": "Garaże fabularne (Port Gellhorn Station, Thompson Court, NE 15th Street, Pegassi Residences) oraz bonusowe z edycji/preorderu NIE liczą się. Ceny różnią się w źródłach (jedno podaje łącznie $200 000 bez rabatu BuckMe Gold) — sprawdź w aplikacji w grze."
-    }
-   ],
-   "steps": [
-    {
-     "id": "mitchell",
-     "t": "Mitchell Auto Center (Kelly County)",
-     "d": "~$4 000"
-    },
-    {
-     "id": "persistence",
-     "t": "Persistence Road Garage (Belville)",
-     "d": "~$7 600"
-    },
-    {
-     "id": "7th",
-     "t": "7th Avenue Garage (Salton, Vice City)",
-     "d": "~$12 000"
-    },
-    {
-     "id": "storenbolt",
-     "t": "Store n' Bolt (Ambrosia)",
-     "d": "~$16 800"
-    },
-    {
-     "id": "wyatt",
-     "t": "Wyatt Motors (Allied Crystal, Ambrosia)",
-     "d": "~$21 600"
-    },
-    {
-     "id": "velarota",
-     "t": "Vela Rota Driver Garage (Capri)",
-     "d": "~$24 000"
-    },
-    {
-     "id": "bonita",
-     "t": "Bonita Court Garage (Vice Beach)",
-     "d": "~$34 000"
-    },
-    {
-     "id": "atlantic",
-     "t": "Atlantic Court Garage (Ocean Beach)",
-     "d": "~$40 000"
-    }
-   ],
-   "icon": "icons/gta6/53.png"
-  },
-  {
    "id": "pest-control",
-   "name": "Dezynsekcja",
+   "name": "Zwalczanie szkodników",
    "nameEn": "Pest Control",
    "grade": "bronze",
    "cat": "crime",
-   "desc": "Obrabuj nielegalną operację każdego gangu.",
+   "desc": "Okradnij miejsce nielegalnej działalności każdego z gangów.",
    "guide": [
     "Wystarczy JEDNA operacja (Illegal Operation) każdej z 9 grup. Wszystkie 39 operacji są potrzebne do 100%.",
     "Lista operacji: Mapa → Napady → Illegal Operations; postęp: Postęp → Gangi.",
@@ -1269,27 +1644,237 @@
    "icon": "icons/gta6/42.png"
   },
   {
-   "id": "sneakthief",
-   "name": "Cichy złodziej",
-   "nameEn": "Sneakthief",
+   "id": "beginning",
+   "name": "Początek…",
+   "nameEn": "In The Beginning…",
    "grade": "bronze",
-   "cat": "crime",
-   "desc": "Obrabuj sklep jubilerski, nie dając się wykryć.",
+   "hidden": true,
+   "cat": "misc",
+   "desc": "Popijaj koktajl, podziwiając Ocean Beach.",
    "guide": [
-    "Wejdź do jubilera i ukradnij biżuterię tak, by nie podnieść alarmu i nie zostać zauważonym.",
+    "Idź do Ocean View Rooftop Bar (dach, Ocean Beach), kup Apple Martini i wypij je, stojąc przy barze. Trofeum wpada od razu."
+   ],
+   "icon": "icons/gta6/43.png"
+  },
+  {
+   "id": "capital",
+   "name": "Klasyczne przestępstwo",
+   "nameEn": "Capital Offense",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "misc",
+   "desc": "Wyjedź z salonu samochodowego jak za dawnych lat.",
+   "guide": [
+    "Musisz ukraść KONKRETNE auto: niebieskie „Banshee” stojące w salonie samochodowym na południu Vice City i wyjechać nim prosto przez witrynę salonu.",
+    "Auto da się ukraść dopiero po zdobyciu klonera kluczy (Key Cloner) w rozdziale 3 — misja główna „Clonin' Keys, Makin' Gs” (kradzież Zorrusso dla Randy'ego).",
+    "Podejdź do Banshee, zhakuj je klonerem, ruszaj do przodu i jedź prosto przez szybę.",
     {
-     "tip": "Przyjdź w porze, gdy w środku jest mało klientów, obserwuj ścieżki ochroniarza i kradnij, gdy stoi tyłem. Jeśli coś pójdzie nie tak — wczytaj zapis i spróbuj w innym sklepie."
+     "tip": "Trofeum wpada z lekkim opóźnieniem — dopiero gdy odjedziesz kawałek dalej ulicą. Nie zatrzymuj się zaraz za szybą."
+    },
+    {
+     "warn": "Działa WYŁĄCZNIE z tym niebieskim Banshee (easter egg z GTA III) — żadne inne auto z salonu się nie liczy."
     }
    ],
-   "icon": "icons/gta6/38.png"
+   "steps": [
+    {
+     "id": "cloner",
+     "t": "Zdobądź klonera kluczy",
+     "d": "Rozdz. 3 — „Clonin' Keys, Makin' Gs”.",
+     "x": true
+    },
+    {
+     "id": "steal",
+     "t": "Zhakuj niebieskie Banshee w salonie (płd. Vice City)"
+    },
+    {
+     "id": "smash",
+     "t": "Przejedź przez witrynę i odjedź dalej ulicą"
+    }
+   ],
+   "icon": "icons/gta6/44.png"
+  },
+  {
+   "id": "bowling",
+   "name": "Chodźmy na kręgle",
+   "nameEn": "Let's Go Bowling",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "crime",
+   "desc": "Udaj się do kręgielni Kolta i Spółki.",
+   "guide": [
+    "Ukradnij wszystkie 3 kluczowe łupy w Kingpin Bowling — jednej z nielegalnych operacji gangów w Port Gellhorn. Trafiasz tam w rozdziale 2 w misji opcjonalnej „Hit Kingpin Bowling” (oznacza się automatycznie).",
+    {
+     "h": "3 łupy"
+    },
+    "1) Luksusowy zegarek — w biurze w płd.-wsch. części budynku (złota ikona).",
+    "2) Unikatowa strzelba „Gutterball Moreland 850” — na stole w płn.-wsch. rogu (złota ikona).",
+    "3) Sejf w biurze w płn.-wsch. korytarzu — kod 0300 albo wysadź go bombą przylepną.",
+    {
+     "tip": "Trofeum wpada dopiero po zgubieniu policji, nie przy podniesieniu trzeciego łupu. Zabijanie wrogów nie jest potrzebne."
+    },
+    "Nie musisz zabrać wszystkiego za jednym razem. Jeśli w misji wziąłeś np. 2 łupy, wróć, gdy ikona napadu się odnowi (trwa to długo), i zabierz resztę — trofeum nie jest przegapialne."
+   ],
+   "steps": [
+    {
+     "id": "watch",
+     "t": "Luksusowy zegarek",
+     "d": "Biuro płd.-wsch."
+    },
+    {
+     "id": "shotgun",
+     "t": "Strzelba Gutterball Moreland 850",
+     "d": "Stół w płn.-wsch. rogu"
+    },
+    {
+     "id": "safe",
+     "t": "Sejf (kod 0300)",
+     "d": "Biuro w płn.-wsch. korytarzu"
+    },
+    {
+     "id": "escape",
+     "t": "Zgub policję"
+    }
+   ],
+   "icon": "icons/gta6/45.png"
+  },
+  {
+   "id": "personal-best",
+   "name": "Rekord osobisty",
+   "nameEn": "Personal Best",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "activity",
+   "desc": "Masywna współpraca.",
+   "guide": [
+    "Oboje — Jason i Lucia — muszą jednocześnie mieć maksymalną siłę (poziom 4).",
+    {
+     "tip": "Ćwiczcie razem w siłowni — partner trenuje obok ciebie i postęp leci dwa razy szybciej."
+    }
+   ],
+   "steps": [
+    {
+     "id": "jason",
+     "t": "Jason — siła poziom 4"
+    },
+    {
+     "id": "lucia",
+     "t": "Lucia — siła poziom 4"
+    }
+   ],
+   "icon": "icons/gta6/46.png"
+  },
+  {
+   "id": "actions",
+   "name": "Czyny, nie słowa",
+   "nameEn": "Actions Speak Louder",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "crime",
+   "desc": "Dokonano wyborów (lepszych lub gorszych).",
+   "guide": [
+    "Każde przestępstwo zmieniające Criminal Profile się liczy. Włącz powiadomienia profilu kryminalnego w Ustawienia → UI, by śledzić licznik.",
+    {
+     "tip": "Wpadnie naturalnie przy robieniu 100% (banki, sklepy, operacje)."
+    },
+    {
+     "warn": "Nie pchaj profilu w stronę „Irredeemable” — według jednego źródła jest on permanentny."
+    }
+   ],
+   "steps": [
+    {
+     "id": "count",
+     "t": "Działania (licznik)",
+     "n": 500
+    }
+   ],
+   "icon": "icons/gta6/47.png"
+  },
+  {
+   "id": "bad-luck",
+   "name": "Bo miałam pecha",
+   "nameEn": "Bad Luck, I Guess",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "crime",
+   "desc": "Do dwóch razy sztuka.",
+   "guide": [
+    "Powtórka napadu z prologu. Najwcześniej po misji „Credit Check (Meet Raul's Crew)” w rozdz. 3 (odblokowuje napady na Payday Loans i Dye Pack Jammer).",
+    "Idź do Payday Loans w Little Cuba (Vice City) SAMA jako Lucia, bez Jasona. Wyceluj w kasjera, zlikwiduj ochronę, wyważ drzwi i wyczyść wszystkie 3 szuflady z gotówką.",
+    "Uciekaj PIESZO — poza obszar poszukiwań policji i odpowiednio daleko. Trofeum wpada z opóźnieniem.",
+    {
+     "warn": "Nie liczy się, jeśli odjedziesz jakimkolwiek pojazdem."
+    }
+   ],
+   "steps": [
+    {
+     "id": "unlock",
+     "t": "Rozdz. 3 — „Credit Check”",
+     "x": true,
+     "o": true
+    },
+    {
+     "id": "drawers",
+     "t": "Obrabuj 3 szuflady (sama Lucia)"
+    },
+    {
+     "id": "foot",
+     "t": "Ucieknij pieszo poza obszar poszukiwań"
+    }
+   ],
+   "icon": "icons/gta6/48.png"
+  },
+  {
+   "id": "ufo",
+   "name": "Prawda gdzieś tam jest",
+   "nameEn": "The Truth Is Out There",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "misc",
+   "desc": "Co się właśnie stało?",
+   "guide": [
+    "Easter egg z UFO na drodze na płn.-zach. od Starlet Motel (Kelly County) — w nocy po 2:00, w pojedynkę. Pojawia się losowo.",
+    "Jeśli na poboczu stoi auto z migającymi światłami — zdarzenie jest aktywne. Jeśli go nie ma, odjedź i wróć.",
+    "Obok auta idź ścieżką do lasu — zobaczysz UFO (jasne niebieskie światło). Podejdź, UFO wypuści porwaną kobietę. Porozmawiaj z nią, zaproponuj pomoc i odprowadź ją do jej auta przy drodze — wtedy wpada trofeum."
+   ],
+   "steps": [
+    {
+     "id": "night",
+     "t": "Po 2:00 w nocy, sam, droga na płn.-zach. od Starlet Motel"
+    },
+    {
+     "id": "woman",
+     "t": "Za migającym autem — ścieżka do lasu, UFO wypuszcza kobietę"
+    },
+    {
+     "id": "abduct",
+     "t": "Odprowadź ją do auta"
+    }
+   ],
+   "icon": "icons/gta6/49.png"
+  },
+  {
+   "id": "ten-pin",
+   "name": "Kręgle",
+   "nameEn": "Ten Pin",
+   "grade": "bronze",
+   "hidden": true,
+   "cat": "misc",
+   "desc": "Zbij przechodniów, jadąc pojazdem.",
+   "guide": [
+    "Jadąc DOWOLNYM jednośladem, kopnij (□) 10 przechodniów w ciągu 60 sekund.",
+    {
+     "tip": "Rób to w zatłoczonych miejscach — Ocean Beach albo deptaki w Vice City. Jedź powoli wzdłuż chodnika i kopnij każdego mijanego pieszego."
+    }
+   ],
+   "icon": "icons/gta6/50.png"
   },
   {
    "id": "dime",
-   "name": "Dziesięć centów za dolara",
+   "name": "Ułamek zysków",
    "nameEn": "Dime on the Dollar",
    "grade": "bronze",
    "cat": "crime",
-   "desc": "Wypierz $250 000 oznaczonych banknotów.",
+   "desc": "Zdobądź 250 000 $, piorąc znakowane banknoty przez swoje kontakty.",
    "guide": [
     "Po zdobyciu Dye Pack Jammera (misja „Credit Check”, rozdz. 3) oznaczone banknoty z banków wymieniasz u pasera / kontaktów. Liczy się suma narastająco.",
     {
@@ -1330,11 +1915,11 @@
   },
   {
    "id": "treat",
-   "name": "Rozpieść się",
+   "name": "Trzeba sobie dogadzać",
    "nameEn": "Treat Yo Self",
    "grade": "bronze",
    "cat": "misc",
-   "desc": "Wydaj łącznie $100 000 w sklepach.",
+   "desc": "Wydaj łącznie 100 000 $ w sklepach.",
    "guide": [
     "Liczą się zakupy we wszystkich sklepach (ubrania, broń, tatuaże, fryzjer itp.), sumowane narastająco.",
     {
@@ -1365,30 +1950,65 @@
    "icon": "icons/gta6/52.png"
   },
   {
-   "id": "whip",
-   "name": "Bryka jak trzeba",
-   "nameEn": "Whip It Good",
+   "id": "little-boxes",
+   "name": "Pudełeczka",
+   "nameEn": "Little Boxes",
    "grade": "bronze",
-   "cat": "collect",
-   "desc": "Odkryj 100 pojazdów.",
+   "cat": "misc",
+   "desc": "Kup wszystkie garaże.",
    "guide": [
-    "Pojazd „odkrywasz” skanując go aplikacją WAiNK — nie musisz go kraść ani prowadzić. Do 100% potrzeba 200.",
+    "8 garaży do kupienia, łącznie ok. $160 000. Dostępne po misji „Daily Driver” (rozdział 2). Każdy mieści jeden pojazd.",
     {
-     "tip": "Stań przy ruchliwej drodze (autostrada, centrum Vice City) i skanuj ruch uliczny. Różne regiony mają różne pojazdy — wieś, port, lotnisko, wybrzeże."
+     "warn": "Garaże fabularne (Port Gellhorn Station, Thompson Court, NE 15th Street, Pegassi Residences) oraz bonusowe z edycji/preorderu NIE liczą się. Ceny różnią się w źródłach (jedno podaje łącznie $200 000 bez rabatu BuckMe Gold) — sprawdź w aplikacji w grze."
     }
    ],
    "steps": [
     {
-     "id": "count",
-     "t": "Odkryte pojazdy",
-     "n": 100
+     "id": "mitchell",
+     "t": "Mitchell Auto Center (Kelly County)",
+     "d": "~$4 000"
+    },
+    {
+     "id": "persistence",
+     "t": "Persistence Road Garage (Belville)",
+     "d": "~$7 600"
+    },
+    {
+     "id": "7th",
+     "t": "7th Avenue Garage (Salton, Vice City)",
+     "d": "~$12 000"
+    },
+    {
+     "id": "storenbolt",
+     "t": "Store n' Bolt (Ambrosia)",
+     "d": "~$16 800"
+    },
+    {
+     "id": "wyatt",
+     "t": "Wyatt Motors (Allied Crystal, Ambrosia)",
+     "d": "~$21 600"
+    },
+    {
+     "id": "velarota",
+     "t": "Vela Rota Driver Garage (Capri)",
+     "d": "~$24 000"
+    },
+    {
+     "id": "bonita",
+     "t": "Bonita Court Garage (Vice Beach)",
+     "d": "~$34 000"
+    },
+    {
+     "id": "atlantic",
+     "t": "Atlantic Court Garage (Ocean Beach)",
+     "d": "~$40 000"
     }
    ],
-   "icon": "icons/gta6/34.png"
+   "icon": "icons/gta6/53.png"
   },
   {
    "id": "on-the-spot",
-   "name": "Na miejscu",
+   "name": "Pod ręką",
    "nameEn": "On the Spot",
    "grade": "bronze",
    "cat": "misc",
@@ -1407,626 +2027,6 @@
     }
    ],
    "icon": "icons/gta6/54.png"
-  },
-  {
-   "id": "gunslinger",
-   "name": "Rewolwerowiec",
-   "nameEn": "Gunslinger",
-   "grade": "bronze",
-   "cat": "misc",
-   "desc": "Wyeliminuj 5 przeciwników podczas jednego użycia Combat Focus.",
-   "guide": [
-    "Combat Focus aktywujesz, wciskając oba analogi (L3+R3) podczas celowania. Musisz zabić 5 wrogów, zanim efekt się skończy.",
-    {
-     "tip": "Najpierw naładuj pasek Focus do pełna. Najlepiej z karabinem szturmowym na grupie strażników gangu (np. w trakcie Illegal Operation) — trafiaj w głowy."
-    }
-   ],
-   "icon": "icons/gta6/35.png"
-  },
-  {
-   "id": "blitz",
-   "name": "Klasyczny blitz",
-   "nameEn": "A Classic Blitz Play",
-   "grade": "bronze",
-   "cat": "crime",
-   "desc": "Obrabuj furgonetkę opancerzoną i ucieknij.",
-   "guide": [
-    "Odblokowuje się w rozdziale 4 misją opcjonalną „That's Where The Money Is…” (Wait at the Cafe) — oznacza się automatycznie. Ta sama misja odblokowuje skarbce banków.",
-    "Napad na skarbiec dużego banku liczy się automatycznie jako napad na furgonetkę: jedź za furgonetką do banku, poczekaj, aż ochroniarz zaniesie gotówkę do skarbca, wejdź, zgarnij wszystko i ucieknij z czerwonego okręgu (albo wjedź do Pay 'n' Spray).",
-    "Wszystkie 8 dużych banków i tak trzeba obrobić do 100%, więc trofeum wpadnie po drodze.",
-    {
-     "h": "Wcześniejsza metoda"
-    },
-    "Opancerzone furgonetki jeżdżą po Vice City w pobliżu banków. Zablokuj jej drogę, przyklej bombę przylepną na tylne drzwi i ją zdetonuj. Bomby przylepne kupisz na zapleczu u Yasmaniego po wykonaniu jego zleceń (Yasmani odblokowuje się w rozdz. 3 — „Yasmani's Jewelry Jobs”).",
-    {
-     "warn": "Trofeum wpada dopiero po ucieczce z czerwonego okręgu „heat”, nie w momencie zabrania pieniędzy."
-    }
-   ],
-   "steps": [
-    {
-     "id": "unlock",
-     "t": "Rozdz. 4 — „That's Where The Money Is…”",
-     "x": true,
-     "o": true
-    },
-    {
-     "id": "rob",
-     "t": "Obrabuj furgonetkę lub skarbiec dużego banku"
-    },
-    {
-     "id": "escape",
-     "t": "Ucieknij z czerwonego okręgu"
-    }
-   ],
-   "icon": "icons/gta6/40.png"
-  },
-  {
-   "id": "baited",
-   "name": "Złapał haczyk",
-   "nameEn": "Baited My Tackle",
-   "grade": "bronze",
-   "cat": "side",
-   "desc": "Pokonaj Cala w wyzwaniu wędkarskim.",
-   "guide": [
-    "Cal mieszka w Gambit Bay. Po spotkaniu proponuje rywalizację wędkarską — wygraj ją.",
-    {
-     "tip": "Ulepsz wędkę i przynęty przed wyzwaniem; łów w miejscach, gdzie widać ławice ryb na wodzie."
-    }
-   ],
-   "icon": "icons/gta6/19.png"
-  },
-  {
-   "id": "stick-fiddler",
-   "name": "Mistrz drążka",
-   "nameEn": "Stick Fiddler",
-   "grade": "bronze",
-   "cat": "activity",
-   "desc": "Ukończ grę na automacie.",
-   "guide": [
-    "Znajdź automat (bary, salony gier, kryjówki) i przejdź jedną grę do końca.",
-    {
-     "tip": "Liczy się ukończenie, nie wynik. W grze są 4 grywalne gry wideo — wybierz najkrótszą."
-    }
-   ],
-   "icon": "icons/gta6/20.png"
-  },
-  {
-   "id": "personal-best",
-   "name": "Rekord życiowy",
-   "nameEn": "Personal Best",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "activity",
-   "desc": "Partnerstwo o masowym uroku. (Maksymalna siła Jasona i Lucii)",
-   "guide": [
-    "Oboje — Jason i Lucia — muszą jednocześnie mieć maksymalną siłę (poziom 4).",
-    {
-     "tip": "Ćwiczcie razem w siłowni — partner trenuje obok ciebie i postęp leci dwa razy szybciej."
-    }
-   ],
-   "steps": [
-    {
-     "id": "jason",
-     "t": "Jason — siła poziom 4"
-    },
-    {
-     "id": "lucia",
-     "t": "Lucia — siła poziom 4"
-    }
-   ],
-   "icon": "icons/gta6/46.png"
-  },
-  {
-   "id": "fair-game",
-   "name": "Uczciwa zwierzyna",
-   "nameEn": "Fair Game",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "side",
-   "desc": "Upoluj unikalne zwierzę dla Breta.",
-   "guide": [
-    "Wątek Breta Vogela (siedziba Killtelligence na zachód od Lake Tallaloko, na płn.-wsch. od Mount Kalaga NP). Graj Jasonem — upoluj dla niego unikalne zwierzę.",
-    {
-     "tip": "Polowanie liczy się też do Master of None. Używaj lornetki, by przy okazji badać gatunki do 100%."
-    }
-   ],
-   "icon": "icons/gta6/28.png"
-  },
-  {
-   "id": "andy",
-   "name": "Droga do resocjalizacji",
-   "nameEn": "Road to Rehabilitation",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "side",
-   "desc": "Ukończ ostatnią misję dla Andy'ego.",
-   "guide": [
-    "Wątek Andy'ego — dostępny tylko dla Lucii. Ukończ wszystkie jego misje."
-   ],
-   "icon": "icons/gta6/21.png"
-  },
-  {
-   "id": "kenton",
-   "name": "To nie był wypadek łodzi",
-   "nameEn": "This Was No Boat Accident",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "side",
-   "desc": "Ukończ ostatnią misję dla Kentona.",
-   "guide": [
-    "Nurkowanie dla Kentona odblokowuje się po misji „Island Dreams” (rozdział 1). Fioletowe ikony skrzyń na mapie to miejsca nurkowe wokół Leonida Keys. Płyniesz łodzią Kentona, szukasz relikwii wykrywaczem metalu i sprzedajesz je Kentonowi w Key Lento (~$200/szt.). Razem 41 relikwii w 7 zestawach.",
-    "Po wyczyszczeniu co najmniej 3 miejsc nurkowych odblokuje się finałowa misja „Maritime Disputes” — wejście na wrogi statek w Gambit Bay, nurkowanie do zatopionego samolotu po skrzynie i ratowanie Kentona. Jej ukończenie daje trofeum.",
-    {
-     "tip": "Ostatnie dwa miejsca (np. Bobcat Dive Site) otwierają się po „Maritime Disputes” — potrzebne tylko do 100% (5 z 7 zestawów)."
-    },
-    {
-     "warn": "Jedno źródło twierdzi, że trzeba wyczyścić wszystkie 7 wraków przed finałem — jeśli misja się nie pojawi, rób kolejne."
-    }
-   ],
-   "steps": [
-    {
-     "id": "unlock",
-     "t": "Ukończ „Island Dreams” (rozdz. 1)",
-     "x": true
-    },
-    {
-     "id": "laxa",
-     "t": "Wrak: Nuestra Señora de la Ética Laxa",
-     "d": "Na płd.-wsch. od Key Lento."
-    },
-    {
-     "id": "noche",
-     "t": "Wrak: Nuestra Señora de la Noche",
-     "d": "Na płd.-wsch. od Key Lento."
-    },
-    {
-     "id": "third",
-     "t": "Trzecie miejsce nurkowe (dowolne)"
-    },
-    {
-     "id": "final",
-     "t": "Misja „Maritime Disputes”"
-    }
-   ],
-   "doneBy": [
-    "final"
-   ],
-   "icon": "icons/gta6/22.png"
-  },
-  {
-   "id": "billy",
-   "name": "Samotny jeździec",
-   "nameEn": "The Lone Rider",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "side",
-   "desc": "Ukończ ostatnią misję dla Billy'ego.",
-   "guide": [
-    "Billy — Thrillbilly Mud Club w północnym Kelly County. Ukończ cały jego wątek."
-   ],
-   "icon": "icons/gta6/23.png"
-  },
-  {
-   "id": "randy",
-   "name": "Podaż i popyt",
-   "nameEn": "Supply & Demand",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "side",
-   "desc": "Ukończ ostatnią misję dla Randy'ego.",
-   "guide": [
-    "Ukończ cały wątek Randy'ego — ikona pojawia się na mapie w trakcie fabuły."
-   ],
-   "icon": "icons/gta6/25.png"
-  },
-  {
-   "id": "tyrone",
-   "name": "Zakręć tym!",
-   "nameEn": "Spin On This!",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "side",
-   "desc": "Ukończ ostatnią misję dla Tyrone'a.",
-   "guide": [
-    "Wątek Tyrone'a — dostępny tylko dla Jasona. Ukończ wszystkie jego misje."
-   ],
-   "icon": "icons/gta6/26.png"
-  },
-  {
-   "id": "catch-me",
-   "name": "Złap mnie, jeśli potrafisz",
-   "nameEn": "Catch Me If You Can",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "misc",
-   "desc": "Odleć z VCIA w nieplanowany sposób.",
-   "guide": [
-    "Musisz ukraść DUŻY samolot pasażerski podpięty do rękawa (boarding bridge) na lotnisku VCIA (Vice City International Airport). Samoloty zaparkowane gdzie indziej się nie liczą.",
-    "Działają samoloty przy bramkach E3 i E4. Wystartuj i odleć co najmniej 1 km od lotniska."
-   ],
-   "steps": [
-    {
-     "id": "gate",
-     "t": "Wejdź do samolotu przy bramce E3/E4"
-    },
-    {
-     "id": "takeoff",
-     "t": "Wystartuj"
-    },
-    {
-     "id": "1km",
-     "t": "Odleć ponad 1 km od lotniska"
-    }
-   ],
-   "icon": "icons/gta6/36.png"
-  },
-  {
-   "id": "tank",
-   "name": "Czołgowe wyzwanie",
-   "nameEn": "Challenging Tank",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "misc",
-   "desc": "Trochę gorąco w tych Rhino.",
-   "guide": [
-    "Ukradnij czołg Rhino z Mile Zero Air Station — wyspa na płd.-zach. Mariana County.",
-    {
-     "tip": "Jeśli trofeum nie wpadnie po wejściu do czołgu — powalcz nim chwilę (zniszcz kilku przeciwników/pojazdy)."
-    }
-   ],
-   "steps": [
-    {
-     "id": "steal",
-     "t": "Wejdź do Rhino w Mile Zero Air Station"
-    },
-    {
-     "id": "fight",
-     "t": "Jeśli trzeba — walcz czołgiem do skutku"
-    }
-   ],
-   "icon": "icons/gta6/37.png"
-  },
-  {
-   "id": "ufo",
-   "name": "Prawda jest gdzieś tam",
-   "nameEn": "The Truth Is Out There",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "misc",
-   "desc": "Daj się porwać UFO.",
-   "guide": [
-    "Easter egg z UFO na drodze na płn.-zach. od Starlet Motel (Kelly County) — w nocy po 2:00, w pojedynkę. Pojawia się losowo.",
-    "Jeśli na poboczu stoi auto z migającymi światłami — zdarzenie jest aktywne. Jeśli go nie ma, odjedź i wróć.",
-    "Obok auta idź ścieżką do lasu — zobaczysz UFO (jasne niebieskie światło). Podejdź, UFO wypuści porwaną kobietę. Porozmawiaj z nią, zaproponuj pomoc i odprowadź ją do jej auta przy drodze — wtedy wpada trofeum."
-   ],
-   "steps": [
-    {
-     "id": "night",
-     "t": "Po 2:00 w nocy, sam, droga na płn.-zach. od Starlet Motel"
-    },
-    {
-     "id": "woman",
-     "t": "Za migającym autem — ścieżka do lasu, UFO wypuszcza kobietę"
-    },
-    {
-     "id": "abduct",
-     "t": "Odprowadź ją do auta"
-    }
-   ],
-   "icon": "icons/gta6/49.png"
-  },
-  {
-   "id": "beginning",
-   "name": "Na początku…",
-   "nameEn": "In The Beginning…",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "misc",
-   "desc": "Wypij koktajl z widokiem na Ocean Beach.",
-   "guide": [
-    "Idź do Ocean View Rooftop Bar (dach, Ocean Beach), kup Apple Martini i wypij je, stojąc przy barze. Trofeum wpada od razu."
-   ],
-   "icon": "icons/gta6/43.png"
-  },
-  {
-   "id": "actions",
-   "name": "Czyny mówią głośniej",
-   "nameEn": "Actions Speak Louder",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "crime",
-   "desc": "Wykonaj 500 działań wpływających na profil kryminalny.",
-   "guide": [
-    "Każde przestępstwo zmieniające Criminal Profile się liczy. Włącz powiadomienia profilu kryminalnego w Ustawienia → UI, by śledzić licznik.",
-    {
-     "tip": "Wpadnie naturalnie przy robieniu 100% (banki, sklepy, operacje)."
-    },
-    {
-     "warn": "Nie pchaj profilu w stronę „Irredeemable” — według jednego źródła jest on permanentny."
-    }
-   ],
-   "steps": [
-    {
-     "id": "count",
-     "t": "Działania (licznik)",
-     "n": 500
-    }
-   ],
-   "icon": "icons/gta6/47.png"
-  },
-  {
-   "id": "bad-luck",
-   "name": "No cóż, pech",
-   "nameEn": "Bad Luck, I Guess",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "crime",
-   "desc": "Nawiązanie do napadu na Payday Loans z prologu.",
-   "guide": [
-    "Powtórka napadu z prologu. Najwcześniej po misji „Credit Check (Meet Raul's Crew)” w rozdz. 3 (odblokowuje napady na Payday Loans i Dye Pack Jammer).",
-    "Idź do Payday Loans w Little Cuba (Vice City) SAMA jako Lucia, bez Jasona. Wyceluj w kasjera, zlikwiduj ochronę, wyważ drzwi i wyczyść wszystkie 3 szuflady z gotówką.",
-    "Uciekaj PIESZO — poza obszar poszukiwań policji i odpowiednio daleko. Trofeum wpada z opóźnieniem.",
-    {
-     "warn": "Nie liczy się, jeśli odjedziesz jakimkolwiek pojazdem."
-    }
-   ],
-   "steps": [
-    {
-     "id": "unlock",
-     "t": "Rozdz. 3 — „Credit Check”",
-     "x": true,
-     "o": true
-    },
-    {
-     "id": "drawers",
-     "t": "Obrabuj 3 szuflady (sama Lucia)"
-    },
-    {
-     "id": "foot",
-     "t": "Ucieknij pieszo poza obszar poszukiwań"
-    }
-   ],
-   "icon": "icons/gta6/48.png"
-  },
-  {
-   "id": "story-1",
-   "name": "Jak w raju",
-   "nameEn": "Just Like Paradise",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "story",
-   "desc": "Ukończ misję „Gone Fishing”.",
-   "guide": [
-    "Jedna z pierwszych misji rozdziału 1. Nie do przegapienia."
-   ],
-   "icon": "icons/gta6/1.png"
-  },
-  {
-   "id": "story-2",
-   "name": "Raj utracony",
-   "nameEn": "Paradise Lost",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "story",
-   "desc": "Ukończ rozdział 1.",
-   "guide": [
-    "Fabularne. Według jednego źródła wpada po pierwszej misji rozdziału 2 („What's in the Bag?”)."
-   ],
-   "icon": "icons/gta6/2.png"
-  },
-  {
-   "id": "story-3",
-   "name": "Cycki, tyłki i narkokasa",
-   "nameEn": "T**s, Ass & Drug Money",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "story",
-   "desc": "Ukończ rozdział 2.",
-   "guide": [
-    "Fabularne, nie do przegapienia."
-   ],
-   "icon": "icons/gta6/3.png"
-  },
-  {
-   "id": "trust",
-   "name": "Zaufanie",
-   "nameEn": "Trust",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "story",
-   "desc": "Ukończ misję „Breakfast Run”.",
-   "guide": [
-    "Fabularne (rozdział 2)."
-   ],
-   "icon": "icons/gta6/7.png"
-  },
-  {
-   "id": "story-4",
-   "name": "Vice City, kochanie!",
-   "nameEn": "Vice City, Baby!",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "story",
-   "desc": "Ukończ rozdział 3.",
-   "guide": [
-    "Fabularne, nie do przegapienia."
-   ],
-   "icon": "icons/gta6/4.png"
-  },
-  {
-   "id": "break-bank",
-   "name": "Rozbić bank",
-   "nameEn": "Break the Bank",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "story",
-   "desc": "Ukończ „The Cartel Heist”.",
-   "guide": [
-    "Fabularne (rozdział 3)."
-   ],
-   "icon": "icons/gta6/8.png"
-  },
-  {
-   "id": "story-5",
-   "name": "Szczyt świata, mamo",
-   "nameEn": "Top of the World, Ma",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "story",
-   "desc": "Ukończ rozdział 4.",
-   "guide": [
-    "Fabularne, nie do przegapienia."
-   ],
-   "icon": "icons/gta6/5.png"
-  },
-  {
-   "id": "family",
-   "name": "Sprawy rodzinne",
-   "nameEn": "Family Matters",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "story",
-   "desc": "Ukończ misję „Child's Play”.",
-   "guide": [
-    "Fabularne (rozdział 4)."
-   ],
-   "icon": "icons/gta6/9.png"
-  },
-  {
-   "id": "dwnfall",
-   "name": "UPADEK",
-   "nameEn": "DWNFALL",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "story",
-   "desc": "Ukończ misję „Headliners”.",
-   "guide": [
-    "Fabularne (rozdział 4)."
-   ],
-   "icon": "icons/gta6/10.png"
-  },
-  {
-   "id": "hijacked",
-   "name": "Porwani",
-   "nameEn": "Hi-Jacked",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "story",
-   "desc": "Ukończ misję „VCIA Takedown”.",
-   "guide": [
-    "Fabularne (rozdział 4)."
-   ],
-   "icon": "icons/gta6/11.png"
-  },
-  {
-   "id": "snow-storm",
-   "name": "Śnieżyca",
-   "nameEn": "Snow Storm",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "story",
-   "desc": "Ukończ misję „Operation Savage Glory”.",
-   "guide": [
-    "Fabularne (rozdział 5)."
-   ],
-   "icon": "icons/gta6/12.png"
-  },
-  {
-   "id": "capital",
-   "name": "Przestępstwo stołeczne",
-   "nameEn": "Capital Offense",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "misc",
-   "desc": "Wyjedź z salonu samochodowego przez szybę — w klasycznym stylu.",
-   "guide": [
-    "Musisz ukraść KONKRETNE auto: niebieskie „Banshee” stojące w salonie samochodowym na południu Vice City i wyjechać nim prosto przez witrynę salonu.",
-    "Auto da się ukraść dopiero po zdobyciu klonera kluczy (Key Cloner) w rozdziale 3 — misja główna „Clonin' Keys, Makin' Gs” (kradzież Zorrusso dla Randy'ego).",
-    "Podejdź do Banshee, zhakuj je klonerem, ruszaj do przodu i jedź prosto przez szybę.",
-    {
-     "tip": "Trofeum wpada z lekkim opóźnieniem — dopiero gdy odjedziesz kawałek dalej ulicą. Nie zatrzymuj się zaraz za szybą."
-    },
-    {
-     "warn": "Działa WYŁĄCZNIE z tym niebieskim Banshee (easter egg z GTA III) — żadne inne auto z salonu się nie liczy."
-    }
-   ],
-   "steps": [
-    {
-     "id": "cloner",
-     "t": "Zdobądź klonera kluczy",
-     "d": "Rozdz. 3 — „Clonin' Keys, Makin' Gs”.",
-     "x": true
-    },
-    {
-     "id": "steal",
-     "t": "Zhakuj niebieskie Banshee w salonie (płd. Vice City)"
-    },
-    {
-     "id": "smash",
-     "t": "Przejedź przez witrynę i odjedź dalej ulicą"
-    }
-   ],
-   "icon": "icons/gta6/44.png"
-  },
-  {
-   "id": "bowling",
-   "name": "Idziemy na kręgle",
-   "nameEn": "Let's Go Bowling",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "crime",
-   "desc": "Doprowadź sprawę do końca w kręgielni Kolt & Associates.",
-   "guide": [
-    "Ukradnij wszystkie 3 kluczowe łupy w Kingpin Bowling — jednej z nielegalnych operacji gangów w Port Gellhorn. Trafiasz tam w rozdziale 2 w misji opcjonalnej „Hit Kingpin Bowling” (oznacza się automatycznie).",
-    {
-     "h": "3 łupy"
-    },
-    "1) Luksusowy zegarek — w biurze w płd.-wsch. części budynku (złota ikona).",
-    "2) Unikatowa strzelba „Gutterball Moreland 850” — na stole w płn.-wsch. rogu (złota ikona).",
-    "3) Sejf w biurze w płn.-wsch. korytarzu — kod 0300 albo wysadź go bombą przylepną.",
-    {
-     "tip": "Trofeum wpada dopiero po zgubieniu policji, nie przy podniesieniu trzeciego łupu. Zabijanie wrogów nie jest potrzebne."
-    },
-    "Nie musisz zabrać wszystkiego za jednym razem. Jeśli w misji wziąłeś np. 2 łupy, wróć, gdy ikona napadu się odnowi (trwa to długo), i zabierz resztę — trofeum nie jest przegapialne."
-   ],
-   "steps": [
-    {
-     "id": "watch",
-     "t": "Luksusowy zegarek",
-     "d": "Biuro płd.-wsch."
-    },
-    {
-     "id": "shotgun",
-     "t": "Strzelba Gutterball Moreland 850",
-     "d": "Stół w płn.-wsch. rogu"
-    },
-    {
-     "id": "safe",
-     "t": "Sejf (kod 0300)",
-     "d": "Biuro w płn.-wsch. korytarzu"
-    },
-    {
-     "id": "escape",
-     "t": "Zgub policję"
-    }
-   ],
-   "icon": "icons/gta6/45.png"
-  },
-  {
-   "id": "ten-pin",
-   "name": "Dziesięć kręgli",
-   "nameEn": "Ten Pin",
-   "grade": "bronze",
-   "hidden": true,
-   "cat": "misc",
-   "desc": "Powal ich kopniakiem w przejeździe.",
-   "guide": [
-    "Jadąc DOWOLNYM jednośladem, kopnij (□) 10 przechodniów w ciągu 60 sekund.",
-    {
-     "tip": "Rób to w zatłoczonych miejscach — Ocean Beach albo deptaki w Vice City. Jedź powoli wzdłuż chodnika i kopnij każdego mijanego pieszego."
-    }
-   ],
-   "icon": "icons/gta6/50.png"
   }
  ]
 }
