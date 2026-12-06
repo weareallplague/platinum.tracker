@@ -1,6 +1,6 @@
 /* Service worker: app shell cache-first, game data network-first (so new guides show up quickly). */
-const CACHE = 'platyna-v2';
-const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/grades/platinum.png', 'icons/grades/gold.png', 'icons/grades/silver.png', 'icons/grades/bronze.png'];
+const CACHE = 'platyna-v3';
+const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/grades/platinum-hd.png', 'icons/grades/gold-hd.png', 'icons/grades/silver-hd.png', 'icons/grades/bronze-hd.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

@@ -1,6 +1,6 @@
 {
-  "name": "Platyna — tracker trofeów",
-  "short_name": "Platyna",
+  "name": "Platracker — tracker trofeów",
+  "short_name": "Platracker",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

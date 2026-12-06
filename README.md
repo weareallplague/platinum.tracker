@@ -1,4 +1,4 @@
-# 🏆 Platyna — tracker trofeów PS5
+# 🏆 Platracker — tracker trofeów PS5
 
 Prywatna aplikacja (PWA) do śledzenia drogi do platyny: lista trofeów z poradnikami, checklisty kroków, ogólny postęp, synchronizacja między iPhone'em i iPadem.
 
@@ -24,7 +24,7 @@ Prywatna aplikacja (PWA) do śledzenia drogi do platyny: lista trofeów z poradn
    - *Kto ma dostęp*: **Każdy**
    - **Wdróż** → zaakceptuj uprawnienia (Google ostrzeże, że aplikacja nie jest zweryfikowana — to Twój własny skrypt: *Zaawansowane → Przejdź do…*).
 6. Skopiuj **URL aplikacji internetowej** (kończy się na `/exec`).
-7. W aplikacji Platyna: ⚙️ **Ustawienia** → wklej URL i token → **Zapisz i synchronizuj**. Zrób to na każdym urządzeniu.
+7. W aplikacji Platracker: ⚙️ **Ustawienia** → wklej URL i token → **Zapisz i synchronizuj**. Zrób to na każdym urządzeniu.
 
 > Token chroni Twój postęp — bez niego nikt nie odczyta ani nie zmieni danych, nawet znając URL.
 > Zmiana kodu skryptu wymaga **nowej wersji wdrożenia** (Wdróż → Zarządzaj wdrożeniami → edytuj → Nowa wersja).

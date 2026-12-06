@@ -1,0 +1,1561 @@
+{
+ "id": "hades2",
+ "title": "Hades II",
+ "short": "Hades II",
+ "platform": "PS5",
+ "cover": "covers/hades2.jpg",
+ "theme": {
+  "a": "#7dffb0",
+  "b": "#b58cff",
+  "c": "#3fd6c6"
+ },
+ "meta": [
+  {
+   "k": "Trofea",
+   "v": "50"
+  },
+  {
+   "k": "Czas",
+   "v": "65–85 h"
+  },
+  {
+   "k": "Trudność",
+   "v": "7/10"
+  },
+  {
+   "k": "Przegapialne",
+   "v": "0"
+  },
+  {
+   "k": "Online",
+   "v": "Nie"
+  }
+ ],
+ "note": "Poradnik oparty na Dayngls' Game Guides (Hades II Trophy Guide & Roadmap), listy trofeów PSN i oficjalnych ikon osiągnięć. Tryb Boga (God Mode) NIE blokuje trofeów — śmiało go włącz.",
+ "roadmap": [
+  {
+   "title": "Zasady na każdy run",
+   "body": "Nic nie jest przegapialne, ale lista jest grindowa i oparta na RNG. Po każdym runie na Rozdrożach: porozmawiaj z każdym, kto ma wykrzyknik, daj prezent każdemu, komu możesz (1 na postać na noc), kup prezenty u Wretched Brokera, rzuć dostępne zaklęcia w kotle, odbierz proroctwa z Listy Przeznaczeń i zasadź nasiona w ogrodzie (rosną tylko podczas runów). Nigdy nie marnuj nocy."
+  },
+  {
+   "title": "Etap 1 · Podziemia i narzędzia",
+   "body": "Jak najszybciej odblokuj narzędzia w Srebrnej Sadzawce (kilof, łopata, wędka, Tablica Pokoju) i zbieraj surowce na każdym runie. Wykuwaj kolejne bronie, odblokowuj karty Arkanów i podnoś Chwyt. Przejdź podziemia do Chronosa. Tryb Boga można włączyć bez konsekwencji."
+  },
+  {
+   "title": "Etap 2 · Powierzchnia",
+   "body": "Hermes → zaklęcie od Hekate → przejście na powierzchnię → klątwa → zaklęcie od Morosa. Przejdź Efyrę, Tesalię, Olimp i Szczyt (Tyfon). Przy okazji: chowańce, aspekty broni, wspólne aktywności (źródła, pomost, tawerna), Próby Chaosu."
+  },
+  {
+   "title": "Etap 3 · Prawdziwe zakończenie i epilog",
+   "body": "Pokonuj Chronosa do pojawienia się Gigarosa → Disintegration of Monstrosity → Tyfon i Entropia → Dissolution of Time → Chronos. W epilogu: łańcuch proroctw o Mojrach (Golden Age), Zagreus w Elizjum, ostatnie 3 pamiątki, wątki Odyseusza i Hypnosa."
+  },
+  {
+   "title": "Etap 4 · Wyzwania i sprzątanie",
+   "body": "Strach na Przysiędze Niewidzialnego (6/8 i 12/16), Ślub Rywali I–IV, Tyfon każdą bronią, Chronos z każdą kartą, run każdym aspektem, ukryte Próby Chaosu (dwie pod rząd + Great Chaos Below). Na koniec oddaj zbędne surowce Brokerowi na 10 000 Kudosów."
+  }
+ ],
+ "trophies": [
+  {
+   "id": "platinum",
+   "name": "Bogini koszmarów",
+   "nameEn": "Goddess of Nightmares",
+   "grade": "platinum",
+   "cat": "story",
+   "desc": "Zdobądź wszystkie pozostałe trofea.",
+   "guide": [
+    "Platyna wpada automatycznie po zdobyciu pozostałych 49 trofeów. DLC nie jest potrzebne.",
+    {
+     "tip": "Tracker odhaczy ją sam, gdy zaznaczysz wszystkie pozostałe trofea."
+    }
+   ],
+   "icon": "icons/hades2/49.jpg"
+  },
+  {
+   "id": "witch-woods",
+   "name": "Wiedźma lasów",
+   "nameEn": "Witch of the Woods",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ Erebus.",
+   "guide": [
+    "Fabularne. Ukończ biom Erebus, pokonując bossa: Hekate (Hecate) — pierwszy boss podziemi."
+   ],
+   "icon": "icons/hades2/0.jpg"
+  },
+  {
+   "id": "witch-depths",
+   "name": "Wiedźma głębin",
+   "nameEn": "Witch of the Depths",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ Oceanus.",
+   "guide": [
+    "Fabularne. Ukończ biom Oceanus, pokonując bossa: Scylla i Syreny."
+   ],
+   "icon": "icons/hades2/1.jpg"
+  },
+  {
+   "id": "witch-plains",
+   "name": "Wiedźma równin",
+   "nameEn": "Witch of the Plains",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ Pola Żałoby (Fields of Mourning).",
+   "guide": [
+    "Fabularne. Ukończ biom Pola Żałoby (Fields of Mourning), pokonując bossa: Piekielny Cerber (Infernal Cerberus)."
+   ],
+   "icon": "icons/hades2/2.jpg"
+  },
+  {
+   "id": "witch-abyss",
+   "name": "Wiedźma otchłani",
+   "nameEn": "Witch of the Abyss",
+   "grade": "silver",
+   "cat": "story",
+   "desc": "Ukończ Tartar (Tartarus).",
+   "guide": [
+    "Fabularne. Ukończ biom Tartar (Tartarus), pokonując bossa: Chronos — finałowy boss podziemi."
+   ],
+   "icon": "icons/hades2/3.jpg"
+  },
+  {
+   "id": "witch-outskirts",
+   "name": "Wiedźma przedmieść",
+   "nameEn": "Witch of the Outskirts",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ Miasto Efyra (City of Ephyra).",
+   "guide": [
+    "Fabularne. Ukończ biom Miasto Efyra (City of Ephyra), pokonując bossa: Polifem (Polyphemus) — pierwszy boss powierzchni.",
+    {
+     "h": "Jak dostać się na powierzchnię"
+    },
+    "1) Rób runy i rozmawiaj z Hermesem, aż powie, że Olimp jest atakowany (jego pojawienie się jest losowe).",
+    "2) Porozmawiaj z Hekate w trakcie runu (przed walką) — da zaklęcie „Permeation of Witching-Wards”. Do jego rzucenia potrzebujesz Shadow Extraction (kocioł → zakładka Alchemia).",
+    "3) Rzuć zaklęcie w kotle na Rozdrożach — otworzy się przejście na powierzchnię. Klątwa szybko cię tam zabije; po śmierci Moros da zaklęcie „Unraveling a Fateful Bond”.",
+    "4) Rzuć „Unraveling a Fateful Bond”, żeby zdjąć klątwę i przetrwać na powierzchni.",
+    {
+     "tip": "Do zaklęć potrzebny jest też Thalamus: przejdź przez Bramę Chaosu w podziemiach, porozmawiaj z Chaosem, dostaniesz Origin Seed — posadź go na Rozdrożach."
+    }
+   ],
+   "steps": [
+    {
+     "id": "hermes",
+     "t": "Hermes mówi o ataku na Olimp"
+    },
+    {
+     "id": "ward",
+     "t": "Rzuć Permeation of Witching-Wards"
+    },
+    {
+     "id": "curse",
+     "t": "Rzuć Unraveling a Fateful Bond"
+    },
+    {
+     "id": "boss",
+     "t": "Pokonaj Polifema"
+    }
+   ],
+   "icon": "icons/hades2/4.jpg"
+  },
+  {
+   "id": "witch-waters",
+   "name": "Wiedźma wód",
+   "nameEn": "Witch of the Waters",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ Szczelina Tesalii (Rift of Thessaly).",
+   "guide": [
+    "Fabularne. Ukończ biom Szczelina Tesalii (Rift of Thessaly), pokonując bossa: Eris."
+   ],
+   "icon": "icons/hades2/5.jpg"
+  },
+  {
+   "id": "witch-mountains",
+   "name": "Wiedźma gór",
+   "nameEn": "Witch of the Mountains",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ Olimp (Mount Olympus).",
+   "guide": [
+    "Fabularne. Ukończ biom Olimp (Mount Olympus), pokonując bossa: Prometeusz (Prometheus)."
+   ],
+   "icon": "icons/hades2/6.jpg"
+  },
+  {
+   "id": "witch-clouds",
+   "name": "Wiedźma chmur",
+   "nameEn": "Witch of the Clouds",
+   "grade": "silver",
+   "cat": "story",
+   "desc": "Ukończ Szczyt (The Summit).",
+   "guide": [
+    "Fabularne. Ukończ biom Szczyt (The Summit), pokonując bossa: Tyfon (Typhon) — finałowy boss powierzchni."
+   ],
+   "icon": "icons/hades2/7.jpg"
+  },
+  {
+   "id": "so-mote",
+   "name": "Niech się stanie",
+   "nameEn": "So Mote It Be",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Rzuć 50 zaklęć (Incantations) w kotle na Rozdrożach.",
+   "guide": [
+    "Wpadnie naturalnie — zaklęcia odblokowują postęp fabuły, nowe systemy i ulepszenia. Po każdym runie zaglądaj do kotła i rzucaj wszystko, na co cię stać.",
+    {
+     "tip": "Zbieraj surowce na każdym runie — rośliny, rudy, ryby, cienie. Nowe zaklęcia pojawiają się po bossach, rozmowach i zdobyciu nowych materiałów."
+    }
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Rzucone zaklęcia",
+     "n": 50
+    }
+   ],
+   "icon": "icons/hades2/8.jpg"
+  },
+  {
+   "id": "soak",
+   "name": "Kojąca kąpiel",
+   "nameEn": "Soothing Soak",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Zabierz towarzysza do gorących źródeł.",
+   "guide": [
+    "1) Odblokuj gorące źródła zaklęciem „Rite of Vapor Cleansing” (2× Moly, 2× Lotus, 2× Nightshade).",
+    "2) Kup Sole do kąpieli (Bath Salts) u Wretched Brokera za 50 kości.",
+    "3) Podaruj je postaci, która ma odpowiednio wysoką więź — pójdzie z tobą do źródeł. Co kto potrzebuje, sprawdzisz w Księdze Cieni (Book of Shadows).",
+    "Można zaprosić: Dora, Eris, Hekate, Ikar, Moros, Nemesis, Odyseusz."
+   ],
+   "steps": [
+    {
+     "id": "rite",
+     "t": "Rzuć Rite of Vapor Cleansing"
+    },
+    {
+     "id": "salts",
+     "t": "Kup Bath Salts (50 kości)"
+    },
+    {
+     "id": "go",
+     "t": "Zabierz towarzysza do źródeł"
+    }
+   ],
+   "icon": "icons/hades2/9.jpg"
+  },
+  {
+   "id": "catch-night",
+   "name": "Nocny połów",
+   "nameEn": "Catch of the Night",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Zabierz towarzysza na pomost rybacki.",
+   "guide": [
+    "1) Rzuć „Night's Craftwork” i wykuj Wędkę (Rod of Fishing) w Srebrnej Sadzawce: 2× Fate Fabric, 1× Bronze.",
+    "2) Rzuć „Rite of River-Fording” (wymaga wędki i min. 12 nektarów podarowanych postaciom).",
+    "3) Zbuduj pomost: 4× Driftwood (Szczelina Tesalii), 2× Cattail (kopanie w Oceanusie).",
+    "4) Podaruj Twin Lures postaci z wysoką więzią (jeden komplet dostaniesz za rytuał, kolejne u Brokera raz na noc).",
+    "Można zaprosić: Dora, Hekate, Moros, Nemesis, Odyseusz."
+   ],
+   "steps": [
+    {
+     "id": "rod",
+     "t": "Wędka (Night's Craftwork + wykucie)"
+    },
+    {
+     "id": "rite",
+     "t": "Rite of River-Fording"
+    },
+    {
+     "id": "pier",
+     "t": "Pomost: 4 Driftwood + 2 Cattail"
+    },
+    {
+     "id": "go",
+     "t": "Twin Lures → wspólne łowienie"
+    }
+   ],
+   "icon": "icons/hades2/10.jpg"
+  },
+  {
+   "id": "ambrosia",
+   "name": "Ambrozja dla dwojga",
+   "nameEn": "Ambrosia for Two",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Zabierz towarzysza do tawerny.",
+   "guide": [
+    "1) Odbuduj tawernę zaklęciem „Rite of Socializing”: 2× Nectar, 2× Garlic (czosnek wyhoduj z ząbków wykopanych w Efyrze).",
+    "2) Podaruj Ambrozję postaci z wysoką więzią. Ambrozję kupisz u Brokera raz na noc, dostaniesz jedną za rytuał i za proroctwa.",
+    "Można zaprosić: Dora, Hekate, Moros, Nemesis, Odyseusz, Eris."
+   ],
+   "steps": [
+    {
+     "id": "rite",
+     "t": "Rzuć Rite of Socializing"
+    },
+    {
+     "id": "go",
+     "t": "Ambrozja → wspólny wieczór w tawernie"
+    }
+   ],
+   "icon": "icons/hades2/11.jpg"
+  },
+  {
+   "id": "close-comrades",
+   "name": "Bliscy towarzysze",
+   "nameEn": "Close Comrades",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Zawiąż więź z 10 towarzyszami.",
+   "guide": [
+    "Wypełnij całe serce postaci w Księdze Cieni (odblokujesz ją po 3 zwycięstwach nad Hekate; paski więzi pokaże zaklęcie „Empath's Intuition”).",
+    "Serce rośnie od prezentów (1 na postać na noc): Nektar, Ambrozja, Twin Lures, Bath Salts, oraz od wspólnych aktywności (źródła, łowienie, tawerna).",
+    {
+     "tip": "Jeśli serce jest zablokowane — pchnij dalej wątek postaci (proroctwa, rozmowy po każdym runie)."
+    }
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Zawiązane więzi",
+     "n": 10
+    }
+   ],
+   "icon": "icons/hades2/12.jpg"
+  },
+  {
+   "id": "hand-fates",
+   "name": "Ręka Mojr",
+   "nameEn": "Hand of the Fates",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Wypełnij 60 pomniejszych proroctw.",
+   "guide": [
+    "Pomniejsze proroctwa to wyzwania na Liście Przeznaczeń (Fated List). Odblokuje ją zaklęcie „Fated Intervention” — duży zwój na Rozdrożach.",
+    "Sprawdzaj listę przed każdym runem i odbieraj wypełnione proroctwa (trzeba je „oddać” przy zwoju)."
+   ],
+   "steps": [
+    {
+     "id": "unlock",
+     "t": "Rzuć Fated Intervention",
+     "x": true
+    },
+    {
+     "id": "n",
+     "t": "Wypełnione proroctwa",
+     "n": 60
+    }
+   ],
+   "icon": "icons/hades2/13.jpg"
+  },
+  {
+   "id": "mind-magick",
+   "name": "Umysł do magii",
+   "nameEn": "Mind for Magick",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zdobądź 30 Chwytu (Grasp) przy Ołtarzu Popiołów.",
+   "guide": [
+    "Chwyt to limit punktów na karty Arkanów. Startujesz z 10, maksimum to 30. Podnosisz go za Psyche przy Ołtarzu Popiołów.",
+    "Psyche: u Brokera, z nagród za pokoje i od zagubionych cieni — zbierasz je Tablicą Pokoju (Tablet of Peace, z „Night's Craftwork”, wykuwana w Srebrnej Sadzawce)."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Chwyt (Grasp)",
+     "n": 30
+    }
+   ],
+   "icon": "icons/hades2/14.jpg"
+  },
+  {
+   "id": "breadth",
+   "name": "Rozległa wiedza",
+   "nameEn": "Breadth of Knowledge",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Wypełnij proroctwo „Breadth of Knowledge” — odblokuj wszystkie 25 kart Arkanów.",
+   "guide": [
+    "Karty odblokowujesz przy Ołtarzu Popiołów za Popioły (Ashes). Odblokowanie karty odsłania sąsiednie. Kilka kart wymaga dodatkowego surowca (Cinder, Pearl, Moon Dust itp.).",
+    "Popioły: nagrody za pokoje, Broker, Charon i Studnie Charona (losowo), Próby Chaosu."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Odblokowane karty Arkanów",
+     "n": 25
+    }
+   ],
+   "icon": "icons/hades2/15.jpg"
+  },
+  {
+   "id": "insight",
+   "name": "Niewzruszona wiedza",
+   "nameEn": "Unassailable Insight",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "W pełni ulepsz wszystkie Arkana.",
+   "guide": [
+    "Najpierw „Breadth of Knowledge”. Potem odblokuj ulepszanie kart zaklęciem „Consecration of Ashes”. Hekate da je po walce, gdy spełnisz warunki:",
+    "• 5 zwycięstw nad Hekate • min. 20 Chwytu • min. 10 odblokowanych kart • dostępny Broker (Summoning of Mercantile Fortune).",
+    "Każda karta ma 3 rangi — wszystkie 25 trzeba wymaksować. Głównie potrzebujesz Popiołów."
+   ],
+   "steps": [
+    {
+     "id": "unlock",
+     "t": "Rzuć Consecration of Ashes",
+     "x": true
+    },
+    {
+     "id": "n",
+     "t": "Karty na maks. randze",
+     "n": 25
+    }
+   ],
+   "icon": "icons/hades2/16.jpg"
+  },
+  {
+   "id": "arms-night",
+   "name": "Oręż Nocy",
+   "nameEn": "The Arms of Night",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Wypełnij proroctwo „The Arms of Night” — odblokuj wszystkie 6 broni.",
+   "guide": [
+    "Bronie wykuwasz w Srebrnej Sadzawce. Kilof (Crescent Pick) odblokuj jak najwcześniej — potrzebny do wydobycia rud.",
+    {
+     "h": "Surowce"
+    },
+    "Srebro — Erebus (kilof) · Cinder — z Hekate · Glassrock — Pola Żałoby · Bronze — Efyra (powierzchnia) · Adamant — Olimp."
+   ],
+   "steps": [
+    {
+     "id": "staff",
+     "t": "Witch's Staff",
+     "d": "domyślnie"
+    },
+    {
+     "id": "blades",
+     "t": "Sister Blades",
+     "d": "1× Silver"
+    },
+    {
+     "id": "flames",
+     "t": "Umbral Flames",
+     "d": "3× Silver, 3× Cinder"
+    },
+    {
+     "id": "axe",
+     "t": "Moonstone Axe",
+     "d": "10× Silver"
+    },
+    {
+     "id": "skull",
+     "t": "Argent Skull",
+     "d": "1× Bronze, 2× Glassrock — po 4 poprzednich"
+    },
+    {
+     "id": "coat",
+     "t": "Black Coat",
+     "d": "2× Cinder, 2× Adamant — po 5 poprzednich"
+    }
+   ],
+   "icon": "icons/hades2/17.jpg"
+  },
+  {
+   "id": "sentinel",
+   "name": "Niewidzialny strażnik",
+   "nameEn": "The Unseen Sentinel",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Wypełnij proroctwo „The Unseen Sentinel” — odblokuj wszystkie 24 aspekty broni.",
+   "guide": [
+    "Wymaga wszystkich broni. Potem zaklęcie „Aspects of Night and Darkness” (5 zwycięstw nad Hekate, 4 wykute bronie, rozmowa z Hekate).",
+    "Każda broń ma 4 aspekty. Pierwsze 3 kupujesz w Srebrnej Sadzawce za surowce. Czwarty jest ukryty:",
+    "• odblokuj 3 pozostałe aspekty, • jeden z nich (nie Aspekt Melinoë) ulepsz na maksa, • porozmawiaj z postacią od tej broni — poda „słowo budzące”, • wróć do Sadzawki.",
+    {
+     "tip": "Czasem trzeba najpierw pchnąć wątek danej postaci albo zrobić kolejny run."
+    }
+   ],
+   "steps": [
+    {
+     "id": "staff",
+     "t": "Kostur — ukryty aspekt od Kirke (Circe)",
+     "g": "Ukryte aspekty"
+    },
+    {
+     "id": "blades",
+     "t": "Ostrza — od Artemidy",
+     "g": "Ukryte aspekty"
+    },
+    {
+     "id": "flames",
+     "t": "Płomienie — od Morosa",
+     "g": "Ukryte aspekty"
+    },
+    {
+     "id": "axe",
+     "t": "Topór — od Charona",
+     "g": "Ukryte aspekty"
+    },
+    {
+     "id": "skull",
+     "t": "Czaszka — od Medei",
+     "g": "Ukryte aspekty"
+    },
+    {
+     "id": "coat",
+     "t": "Płaszcz — od Selene",
+     "g": "Ukryte aspekty"
+    },
+    {
+     "id": "n",
+     "t": "Wszystkie aspekty",
+     "n": 24,
+     "g": "Postęp"
+    }
+   ],
+   "icon": "icons/hades2/18.jpg"
+  },
+  {
+   "id": "confidant",
+   "name": "Zaufany chowaniec",
+   "nameEn": "Familiar Confidant",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wypełnij proroctwo „Familiar Confidant”.",
+   "guide": [
+    "Porozmawiaj z Frinosem (ropucha tuż za miejscem, w którym się odradzasz) 6 razy. Można raz na noc, więc zajmie to 6 runów — odwróć się od razu po powrocie na Rozdroża."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Rozmowy z Frinosem",
+     "n": 6
+    }
+   ],
+   "icon": "icons/hades2/19.jpg"
+  },
+  {
+   "id": "whisperer",
+   "name": "Zaklinaczka zwierząt",
+   "nameEn": "Animal Whisperer",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zwerbuj wszystkich chowańców.",
+   "guide": [
+    "Najpierw zaklęcie „Faith of Familiar Spirits”: 5 zwycięstw nad Hekate, 1× kopanie Srebrną Łopatą, 2× kopanie kilofem, 2× Tablica Pokoju na cieniach, rozmowa z Hekate o chowańcach.",
+    "Dostaniesz 3× Witch's Delight. Przy pierwszym spotkaniu zwierzęcia możesz tylko z nim porozmawiać, przy drugim — podarować Witch's Delight i zwerbować."
+   ],
+   "steps": [
+    {
+     "id": "frinos",
+     "t": "Frinos — ropucha",
+     "d": "Rozdroża"
+    },
+    {
+     "id": "toula",
+     "t": "Toula — kot",
+     "d": "Powierzchnia (Doki)"
+    },
+    {
+     "id": "raki",
+     "t": "Raki — kruk",
+     "d": "Erebus"
+    },
+    {
+     "id": "hecuba",
+     "t": "Hekuba — pies",
+     "d": "Pola Żałoby (pokój Echo)"
+    },
+    {
+     "id": "gale",
+     "t": "Gale — tchórz",
+     "d": "Olimp"
+    }
+   ],
+   "icon": "icons/hades2/20.jpg"
+  },
+  {
+   "id": "beast-master",
+   "name": "Pani zwierząt",
+   "nameEn": "Beast Master",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "W pełni ulepsz wszystkich chowańców.",
+   "guide": [
+    "Po zwerbowaniu 3 chowańców rzuć „Bravery of Familiar Spirits”. Potem ulepszasz ich między runami (interakcja z chowańcem). Każdy ma 3 rangi."
+   ],
+   "steps": [
+    {
+     "id": "frinos",
+     "t": "Frinos — 3/3"
+    },
+    {
+     "id": "toula",
+     "t": "Toula — 3/3"
+    },
+    {
+     "id": "raki",
+     "t": "Raki — 3/3"
+    },
+    {
+     "id": "hecuba",
+     "t": "Hekuba — 3/3"
+    },
+    {
+     "id": "gale",
+     "t": "Gale — 3/3"
+    }
+   ],
+   "icon": "icons/hades2/21.jpg"
+  },
+  {
+   "id": "giving-back",
+   "name": "Coś w zamian",
+   "nameEn": "Giving Back",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zdobądź 10 000 Kudosów.",
+   "guide": [
+    "Kudosy dostajesz u Wretched Brokera za oddawane surowce (zakładka z zaklęcia „Earthly Fortune”). Wydajesz je na dekoracje Rozdroży u Dory.",
+    {
+     "tip": "Najlepiej pod koniec: oddaj wszystko, czego już nie potrzebujesz. Zamawiaj 80 Psyche w Charon's Stash, kupuj nadmiar Psyche/Popiołów w ostatnim sklepie runu, cały czas uprawiaj ogród i ulepsz Frinosa, żeby zbierał surowce."
+    }
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Kudosy",
+     "n": 10000
+    }
+   ],
+   "icon": "icons/hades2/22.jpg"
+  },
+  {
+   "id": "sentimental",
+   "name": "Wartość sentymentalna",
+   "nameEn": "Sentimental Value",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Zbierz wszystkie pamiątki (Keepsakes).",
+   "guide": [
+    "33 pamiątki. Większość dostaniesz, dając postaci Nektar pierwszy raz (przy darze boga pojawia się opcja „Gift”). Nektar: nagrody za pokoje i u Brokera (po „Kinship Fortune”, 1 na noc — kupuj co noc).",
+    {
+     "warn": "3 ostatnie są dostępne dopiero w epilogu."
+    }
+   ],
+   "steps": [
+    {
+     "id": "k1",
+     "t": "Silver Wheel — Hekate",
+     "g": "Rozdroża (Crossroads)"
+    },
+    {
+     "id": "k2",
+     "t": "Knuckle Bones — Odyseusz",
+     "g": "Rozdroża (Crossroads)"
+    },
+    {
+     "id": "k3",
+     "t": "Luckier Tooth — Schelemeus",
+     "g": "Rozdroża (Crossroads)"
+    },
+    {
+     "id": "k4",
+     "t": "Ghost Onion — Dora",
+     "g": "Rozdroża (Crossroads)"
+    },
+    {
+     "id": "k5",
+     "t": "Evil Eye — Nemesis",
+     "g": "Rozdroża (Crossroads)"
+    },
+    {
+     "id": "k6",
+     "t": "Engraved Pin — Moros (po zaklęciu Doomed Beckoning)",
+     "g": "Rozdroża (Crossroads)"
+    },
+    {
+     "id": "k7",
+     "t": "Discordant Bell — Eris",
+     "g": "Rozdroża (Crossroads)"
+    },
+    {
+     "id": "k8",
+     "t": "Metallic Droplet — Hermes",
+     "g": "Bogowie (przed przyjęciem daru)"
+    },
+    {
+     "id": "k9",
+     "t": "Moon Beam — Selene",
+     "g": "Bogowie (przed przyjęciem daru)"
+    },
+    {
+     "id": "k10",
+     "t": "Cloud Bangle — Zeus",
+     "g": "Bogowie (przed przyjęciem daru)"
+    },
+    {
+     "id": "k11",
+     "t": "Iridescent Fan — Hera",
+     "g": "Bogowie (przed przyjęciem daru)"
+    },
+    {
+     "id": "k12",
+     "t": "Vivid Sea — Posejdon",
+     "g": "Bogowie (przed przyjęciem daru)"
+    },
+    {
+     "id": "k13",
+     "t": "Barley Sheaf — Demeter",
+     "g": "Bogowie (przed przyjęciem daru)"
+    },
+    {
+     "id": "k14",
+     "t": "Harmonic Photon — Apollo",
+     "g": "Bogowie (przed przyjęciem daru)"
+    },
+    {
+     "id": "k15",
+     "t": "Beautiful Mirror — Afrodyta",
+     "g": "Bogowie (przed przyjęciem daru)"
+    },
+    {
+     "id": "k16",
+     "t": "Adamant Shard — Hefajstos",
+     "g": "Bogowie (przed przyjęciem daru)"
+    },
+    {
+     "id": "k17",
+     "t": "Everlasting Ember — Hestia",
+     "g": "Bogowie (przed przyjęciem daru)"
+    },
+    {
+     "id": "k18",
+     "t": "Sword Hilt — Ares",
+     "g": "Bogowie (przed przyjęciem daru)"
+    },
+    {
+     "id": "k19",
+     "t": "Transcendent Embryo — Chaos (po Bramie Chaosu)",
+     "g": "Bogowie (przed przyjęciem daru)"
+    },
+    {
+     "id": "k20",
+     "t": "Gold Purse — Charon (dowolny sklep)",
+     "g": "Spotkania w runach"
+    },
+    {
+     "id": "k21",
+     "t": "White Antler — Artemida (Erebus)",
+     "g": "Spotkania w runach"
+    },
+    {
+     "id": "k22",
+     "t": "Gorgon Amulet — Atena (losowo, powierzchnia)",
+     "g": "Spotkania w runach"
+    },
+    {
+     "id": "k23",
+     "t": "Fig Leaf — Dionizos (losowo, powierzchnia)",
+     "g": "Spotkania w runach"
+    },
+    {
+     "id": "k24",
+     "t": "Silken Sash — Arachne (Erebus, złote dłonie)",
+     "g": "Spotkania w runach"
+    },
+    {
+     "id": "k25",
+     "t": "Aromatic Phial — Narcyz (Oceanus, złote dłonie)",
+     "g": "Spotkania w runach"
+    },
+    {
+     "id": "k26",
+     "t": "Concave Stone — Echo (Pola Żałoby, złote dłonie)",
+     "g": "Spotkania w runach"
+    },
+    {
+     "id": "k27",
+     "t": "Lion Fang — Herakles (Efyra, losowo)",
+     "g": "Spotkania w runach"
+    },
+    {
+     "id": "k28",
+     "t": "Blackened Fleece — Medea (Efyra, złote dłonie)",
+     "g": "Spotkania w runach"
+    },
+    {
+     "id": "k29",
+     "t": "Crystal Figurine — Kirke (Tesalia, złote dłonie)",
+     "g": "Spotkania w runach"
+    },
+    {
+     "id": "k30",
+     "t": "Experimental Hammer — Ikar (Tesalia, losowo)",
+     "g": "Spotkania w runach"
+    },
+    {
+     "id": "k31",
+     "t": "Jeweled Pom — Hades i Persefona (nektar w Tartarze)",
+     "g": "Epilog"
+    },
+    {
+     "id": "k32",
+     "t": "Calling Card — Zagreus (pokonaj go 2× w Elizjum — Infernal Contract od Charona)",
+     "g": "Epilog"
+    },
+    {
+     "id": "k33",
+     "t": "Time Piece — Chronos (nektar, losowo w podziemiach)",
+     "g": "Epilog"
+    }
+   ],
+   "icon": "icons/hades2/23.jpg"
+  },
+  {
+   "id": "infinite",
+   "name": "Nieskończone możliwości",
+   "nameEn": "Infinite Possibility",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Ukończ 20 Prób Chaosu.",
+   "guide": [
+    "Odblokowanie: przejdź przez Bramę Chaosu i daj Chaosowi Nektar, 3 razy przyjmij klątwę Chaosu i przetrwaj tyle starć, ile podaje — zamieni się w błogosławieństwo. Potem rzuć „Abyssal Insight”.",
+    "Na Rozdrożach pojawi się Pitch Black Stone z listą prób. Na start dostępne są 3 — ukończ jedną, a odblokują się kolejne."
+   ],
+   "steps": [
+    {
+     "id": "unlock",
+     "t": "Rzuć Abyssal Insight",
+     "x": true
+    },
+    {
+     "id": "n",
+     "t": "Ukończone Próby Chaosu",
+     "n": 20
+    }
+   ],
+   "icon": "icons/hades2/24.jpg"
+  },
+  {
+   "id": "improbable",
+   "name": "Nieprawdopodobne wyniki",
+   "nameEn": "Improbable Outcomes",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Wypełnij proroctwo „Improbable Outcomes”.",
+   "guide": [
+    "Ukończ DWIE z czterech ukrytych prób z losowym wyposażeniem pod rząd, bez śmierci pomiędzy (np. Chaos Below, potem od razu Chaos Above).",
+    {
+     "h": "Odblokowanie 4 ukrytych prób"
+    },
+    {
+     "tip": "Te próby losują ekwipunek, więc wcześniej trzeba mieć wszystko odblokowane."
+    }
+   ],
+   "steps": [
+    {
+     "id": "u10",
+     "t": "10 wygranych runów w podziemiach",
+     "g": "Warunki"
+    },
+    {
+     "id": "s10",
+     "t": "10 wygranych runów na powierzchni",
+     "g": "Warunki"
+    },
+    {
+     "id": "fam",
+     "t": "Wszyscy chowańcy",
+     "g": "Warunki"
+    },
+    {
+     "id": "arc",
+     "t": "25 kart Arkanów",
+     "g": "Warunki"
+    },
+    {
+     "id": "grasp",
+     "t": "30 Chwytu",
+     "g": "Warunki"
+    },
+    {
+     "id": "keep",
+     "t": "33 pamiątki",
+     "g": "Warunki"
+    },
+    {
+     "id": "asp",
+     "t": "24 aspekty broni",
+     "g": "Warunki"
+    },
+    {
+     "id": "t1",
+     "t": "Pierwsza próba (np. Chaos Below)",
+     "g": "Próby pod rząd"
+    },
+    {
+     "id": "t2",
+     "t": "Od razu druga (np. Chaos Above)",
+     "g": "Próby pod rząd"
+    }
+   ],
+   "icon": "icons/hades2/25.jpg"
+  },
+  {
+   "id": "chaos-hell",
+   "name": "Chaos w piekle",
+   "nameEn": "Chaos in Hell",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Ukończ próbę „Great Chaos Below”.",
+   "guide": [
+    "Odblokowuje się razem z próbami z „Improbable Outcomes”. Losuje wyposażenie i dodaje 20 losowego Strachu (Fear).",
+    {
+     "tip": "Jeśli wylosowany zestaw ci nie pasuje — wyjdź z runu i zacznij od nowa, żeby wylosować inny."
+    }
+   ],
+   "icon": "icons/hades2/26.jpg"
+  },
+  {
+   "id": "natural-talent",
+   "name": "Wrodzony talent",
+   "nameEn": "Natural Talent",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Wypełnij proroctwo „Natural Talent”.",
+   "guide": [
+    "Pokonaj Hekate bez żadnej aktywnej karty Arkanów (Chwyt 00/XX przy Ołtarzu) — albo ukończ Próbę Pokory (Trial of Humility).",
+    {
+     "tip": "Zrób to później, z ulepszoną bronią i ulubioną pamiątką. Hekate to pierwszy boss, więc próba jest krótka."
+    }
+   ],
+   "icon": "icons/hades2/27.jpg"
+  },
+  {
+   "id": "unfinished",
+   "name": "Niedokończone sprawy",
+   "nameEn": "Unfinished Business",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wypełnij proroctwo „Unfinished Business”.",
+   "guide": [
+    "Dostępne dopiero po prawdziwym zakończeniu."
+   ],
+   "steps": [
+    {
+     "id": "end",
+     "t": "Prawdziwe zakończenie",
+     "x": true
+    },
+    {
+     "id": "nob",
+     "t": "Proroctwo „Nobody but Nobody” z pamiątką Knuckle Bones",
+     "d": "Cały czas podnoś więź z Odyseuszem."
+    },
+    {
+     "id": "ub",
+     "t": "Proroctwo „Unfinished Business” z Knuckle Bones"
+    },
+    {
+     "id": "talk",
+     "t": "Rozmowa z Odyseuszem między runami"
+    }
+   ],
+   "icon": "icons/hades2/28.jpg"
+  },
+  {
+   "id": "haunted",
+   "name": "Nawiedzona przeszłością",
+   "nameEn": "Haunted by the Past",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wypełnij proroctwo „Haunted by the Past”.",
+   "guide": [
+    "Wymaksuj więź z Dorą (prezenty, rozmowy, wspólne aktywności). W międzyczasie pokonaj Prometeusza 3 razy i po każdym razie porozmawiaj z Dorą.",
+    "Dostaniesz zaklęcie „Return of Latent Memories”. Po jego rzuceniu Dora zniknie — zrób run, po powrocie będzie z powrotem. Rozmawiaj z nią po runach, aż proroctwo się wypełni."
+   ],
+   "steps": [
+    {
+     "id": "bond",
+     "t": "Maks. więź z Dorą"
+    },
+    {
+     "id": "prom",
+     "t": "Pokonaj Prometeusza 3× (rozmowa po każdym)"
+    },
+    {
+     "id": "spell",
+     "t": "Rzuć Return of Latent Memories"
+    },
+    {
+     "id": "talk",
+     "t": "Rozmowy z Dorą do skutku"
+    }
+   ],
+   "icon": "icons/hades2/29.jpg"
+  },
+  {
+   "id": "sleepers",
+   "name": "Najtwardszy sen",
+   "nameEn": "Soundest of Sleepers",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wypełnij proroctwo „Soundest of Sleepers” — obudź Hypnosa.",
+   "guide": [
+    "Hypnos śpi na Rozdrożach, ale przyjmuje prezenty i mruczy przez sen wskazówki. Rozmawiaj z nim po każdym runie."
+   ],
+   "steps": [
+    {
+     "id": "n2",
+     "t": "Daj mu 2 nektary, zrób run, porozmawiaj"
+    },
+    {
+     "id": "s1",
+     "t": "Rzuć End to the Deepest Slumber → daj nowy prezent"
+    },
+    {
+     "id": "m1",
+     "t": "Porozmawiaj z Medeą w Efyrze"
+    },
+    {
+     "id": "s2",
+     "t": "Rzuć End to the Dearest Slumber → daj nowy prezent"
+    },
+    {
+     "id": "m2",
+     "t": "Znowu Medea w Efyrze"
+    },
+    {
+     "id": "soot",
+     "t": "Po prawdziwym zakończeniu — Sadza (Soot) od Hadesa"
+    },
+    {
+     "id": "s3",
+     "t": "Rzuć End to the Dumbest Slumber → daj prezent"
+    }
+   ],
+   "icon": "icons/hades2/30.jpg"
+  },
+  {
+   "id": "silk",
+   "name": "Jedwab i złośliwość",
+   "nameEn": "Silk and Spitefulness",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wypełnij proroctwo „Silk and Spitefulness”.",
+   "guide": [
+    "Długi grind rozmów z Arachne, Hekate i Ateną — rozmawiaj z nimi przy każdej okazji i podnoś więzi."
+   ],
+   "steps": [
+    {
+     "id": "a1",
+     "t": "Arachne opowiada o klątwie i Atenie"
+    },
+    {
+     "id": "h",
+     "t": "Zapytaj Hekate o Arachne i Atenę"
+    },
+    {
+     "id": "a2",
+     "t": "Arachne próbuje zostawić temat klątwy"
+    },
+    {
+     "id": "ath",
+     "t": "Rozmowy i więź z Ateną (powierzchnia)"
+    },
+    {
+     "id": "amulet",
+     "t": "Z Gorgon Amulet porozmawiaj z Arachne"
+    },
+    {
+     "id": "scene",
+     "t": "Scena Arachne + Atena"
+    },
+    {
+     "id": "end",
+     "t": "Ostatnia rozmowa ze wszystkimi trzema"
+    }
+   ],
+   "icon": "icons/hades2/31.jpg"
+  },
+  {
+   "id": "voice-vanity",
+   "name": "Głos i próżność",
+   "nameEn": "Voice and Vanity",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wypełnij proroctwo „Voice and Vanity”.",
+   "guide": [
+    "Pogódź Narcyza (Oceanus) i Echo (Pola Żałoby) — rozmawiaj z nimi i dawaj prezenty."
+   ],
+   "steps": [
+    {
+     "id": "dirty",
+     "t": "Rozmawiaj, aż woda u Narcyza zrobi się brudna"
+    },
+    {
+     "id": "skip",
+     "t": "Omijaj jego pokój, aż 2 razy spotkasz ich razem"
+    },
+    {
+     "id": "spell",
+     "t": "Narcyz daje Purification of Crystal Clarity — rzuć je"
+    },
+    {
+     "id": "end",
+     "t": "Kolejny run — porozmawiaj z obojgiem"
+    }
+   ],
+   "icon": "icons/hades2/32.jpg"
+  },
+  {
+   "id": "denizens",
+   "name": "Mieszkańcy głębin",
+   "nameEn": "Denizens of the Depths",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Wypełnij proroctwo „Denizens of the Depths” — złów 20 różnych ryb.",
+   "guide": [
+    "Potrzebujesz wędki (Night's Craftwork → 2 Fate Fabric + 1 Bronze). Łów w błyszczących miejscach na wodzie; im szybciej zatniesz, tym rzadsza ryba.",
+    "Proroctwo pojawi się, gdy podniesiesz więź z Posejdonem — łów dalej i podnoś więź.",
+    {
+     "tip": "Kotka Toula zwiększa liczbę łowisk i łowi automatycznie."
+    },
+    {
+     "h": "Ryby wg biomu"
+    },
+    "Erebus: Moper, Figment, Soulbelly",
+    "Oceanus: Chiton, Gutterpop, Stalkfin",
+    "Pola Żałoby: Soby, Anguish, Tearjerker",
+    "Tartar: Jiffy, Goldfish, Styxeon",
+    "Efyra: Ribeye, Zeel, Neckbiter",
+    "Tesalia: Shrimp, Chrab, Squid",
+    "Olimp: Pillartop, Chrestle, Starsailor",
+    "Szczyt: Lamprey, Stormgullet, Chimaerid",
+    "Brama Chaosu: Mati, Projelly, Voidskate"
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Różne gatunki ryb",
+     "n": 20
+    }
+   ],
+   "icon": "icons/hades2/33.jpg"
+  },
+  {
+   "id": "unrivaled",
+   "name": "Bezkonkurencyjna",
+   "nameEn": "Unrivaled Prowess",
+   "grade": "silver",
+   "cat": "activity",
+   "desc": "Wypełnij proroctwo „Unrivaled Prowess”.",
+   "guide": [
+    "Wymaga Przysięgi Niewidzialnego (Oath of the Unseen — po pierwszym zwycięstwie nad Chronosem) i Ślubu Rywali (Vow of Rivals — pojawi się po pokonaniu Hekate z dowolnym Strachem).",
+    "Wymagania z kolejnych zaklęć się sumują — zwykle masz je już spełnione."
+   ],
+   "steps": [
+    {
+     "id": "r1",
+     "t": "Ślub Rywali I: pokonaj Hekate i Polifema"
+    },
+    {
+     "id": "i1",
+     "t": "Zaklęcie Rivals of Depth and Sea",
+     "d": "Charybda 1×, Scylla 3×, Eris 3×."
+    },
+    {
+     "id": "r2",
+     "t": "Ślub II: pokonaj Scyllę i Eris"
+    },
+    {
+     "id": "i2",
+     "t": "Zaklęcie Rivals of Plain and Peak",
+     "d": "Cerber 3×, Prometeusz 3×."
+    },
+    {
+     "id": "r3",
+     "t": "Ślub III: pokonaj Cerbera i Prometeusza"
+    },
+    {
+     "id": "i3",
+     "t": "Zaklęcie Rivals of Old and Rot",
+     "d": "Chronos 3×, Tyfon 3×, rozmowa z Chronosem w podziemiach i na powierzchni po prawdziwym zakończeniu."
+    },
+    {
+     "id": "r4",
+     "t": "Ślub IV: pokonaj Chronosa i Tyfona"
+    }
+   ],
+   "icon": "icons/hades2/34.jpg"
+  },
+  {
+   "id": "sword-night",
+   "name": "Miecz Nocy",
+   "nameEn": "Sword of the Night",
+   "grade": "gold",
+   "cat": "activity",
+   "desc": "Wypełnij proroctwo „Sword of the Night” — pokonaj Tyfona każdą bronią.",
+   "guide": [
+    "Pokonaj Tyfona (Szczyt, powierzchnia) każdą z 6 broni. Aspekt nie ma znaczenia."
+   ],
+   "steps": [
+    {
+     "id": "staff",
+     "t": "Witch's Staff"
+    },
+    {
+     "id": "blades",
+     "t": "Sister Blades"
+    },
+    {
+     "id": "flames",
+     "t": "Umbral Flames"
+    },
+    {
+     "id": "axe",
+     "t": "Moonstone Axe"
+    },
+    {
+     "id": "skull",
+     "t": "Argent Skull"
+    },
+    {
+     "id": "coat",
+     "t": "Black Coat"
+    }
+   ],
+   "icon": "icons/hades2/35.jpg"
+  },
+  {
+   "id": "arcana-ages",
+   "name": "Arkana wieków",
+   "nameEn": "Arcana of the Ages",
+   "grade": "silver",
+   "cat": "activity",
+   "desc": "Wypełnij proroctwo „Arcana of the Ages” — pokonaj Chronosa z każdą kartą Arkanów.",
+   "guide": [
+    "Wszystkich nie da się założyć naraz, więc rozłóż to na kilka runów — każdy run kończony na Chronosie z innym zestawem kart."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Karty użyte w wygranej z Chronosem",
+     "n": 25
+    }
+   ],
+   "icon": "icons/hades2/36.jpg"
+  },
+  {
+   "id": "dark-gifts",
+   "name": "Mroczne dary",
+   "nameEn": "Bearing Dark Gifts",
+   "grade": "silver",
+   "cat": "activity",
+   "desc": "Wypełnij proroctwo „Bearing Dark Gifts” — wygraj run każdym aspektem.",
+   "guide": [
+    "Po „The Arms of Night” i „The Unseen Sentinel” ukończ run (podziemia LUB powierzchnia) każdym z 24 aspektów. Zmieniaj aspekt przed każdym runem — zrobisz to przy okazji innych trofeów."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Aspekty z wygranym runem",
+     "n": 24
+    }
+   ],
+   "icon": "icons/hades2/37.jpg"
+  },
+  {
+   "id": "born-to-win",
+   "name": "Urodzona do wygrywania",
+   "nameEn": "Born to Win",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wypełnij proroctwo „Born to Win”.",
+   "guide": [
+    "Zadanie od Chaosu."
+   ],
+   "steps": [
+    {
+     "id": "bond",
+     "t": "Bramy Chaosu: rozmowy i prezenty, aż dostaniesz Transcendent Embryo"
+    },
+    {
+     "id": "talk",
+     "t": "Z Embryo porozmawiaj z Chaosem — da proroctwo"
+    },
+    {
+     "id": "run",
+     "t": "Cały run z Embryo i pokonaj Chronosa lub Tyfona"
+    },
+    {
+     "id": "end",
+     "t": "Porozmawiaj z Chaosem po runie"
+    }
+   ],
+   "icon": "icons/hades2/38.jpg"
+  },
+  {
+   "id": "fair-fight",
+   "name": "Uczciwa walka",
+   "nameEn": "Fair Fight",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zdobądź 1000 złota w rywalizacji z Nemesis.",
+   "guide": [
+    "Nemesis losowo pojawia się w pokojach podziemi i czasem wyzywa cię na pojedynek: kto zabije więcej wrogów w pokoju (wynik w lewym górnym rogu). Wygrana daje złoto — zbierz łącznie 1000."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Złoto z wygranych z Nemesis",
+     "n": 1000
+    }
+   ],
+   "icon": "icons/hades2/39.jpg"
+  },
+  {
+   "id": "unfamiliar",
+   "name": "Niezwykłe formy",
+   "nameEn": "Unfamiliar Forms",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zmień wygląd każdego chowańca.",
+   "guide": [
+    "Wymaga wszystkich chowańców w pełni ulepszonych. Porozmawiaj z Kirke na powierzchni (miej przy sobie Witch's Delight) — da zaklęcie „Alteration of Familiar Forms”. Rzuć je i zmień wygląd każdego chowańca."
+   ],
+   "steps": [
+    {
+     "id": "spell",
+     "t": "Zaklęcie od Kirke",
+     "x": true
+    },
+    {
+     "id": "frinos",
+     "t": "Frinos"
+    },
+    {
+     "id": "toula",
+     "t": "Toula"
+    },
+    {
+     "id": "raki",
+     "t": "Raki"
+    },
+    {
+     "id": "hecuba",
+     "t": "Hekuba"
+    },
+    {
+     "id": "gale",
+     "t": "Gale"
+    }
+   ],
+   "icon": "icons/hades2/40.jpg"
+  },
+  {
+   "id": "sheep",
+   "name": "Owcza skóra",
+   "nameEn": "Sheep's Clothing",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zabij Siostrę Umarłych pod wpływem Klątwy Zmierzchu.",
+   "guide": [
+    "W walce z Hekate rzuca na ciebie Klątwę Zmierzchu, zmieniając cię w owcę. Zabij wtedy jedną z małych Sióstr Umarłych.",
+    {
+     "tip": "Najprościej: zaatakuj jako owca drzewo obok Siostry — wybuchnie i zabije ją otoczeniem. Nie niszcz wcześniej wszystkich drzew na arenie."
+    }
+   ],
+   "icon": "icons/hades2/41.jpg"
+  },
+  {
+   "id": "band",
+   "name": "Rozbicie zespołu",
+   "nameEn": "Breaking Up the Band",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Użyj Nocnego Rozkwitu, by wskrzesić Syrenę.",
+   "guide": [
+    "Przed Oceanusem weź od Selene Hex „Night Bloom” (wskrzesza ostatnio zabitego wroga jako sojusznika). W walce ze Scyllą zabij perkusistkę lub gitarzystkę (nie skup się na Scylli) i od razu użyj Hexa.",
+    {
+     "tip": "Perkusistka stoi w miejscu przez całą walkę — łatwiej w nią celować."
+    }
+   ],
+   "icon": "icons/hades2/42.jpg"
+  },
+  {
+   "id": "dressed",
+   "name": "Ubrana na śmierć",
+   "nameEn": "Dressed to Kill",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Dotrzyj do finałowej konfrontacji w stroju od Arachne.",
+   "guide": [
+    "Arachne (Erebus) daje stroje z pancerzem. Strój znika, gdy pancerz spadnie do zera — musisz dotrzeć do Chronosa z nienaruszonym strojem (nie trzeba go pokonać).",
+    {
+     "tip": "Wybierz strój z największym pancerzem, załóż pamiątkę Arachne (Silken Sash — więcej pancerza i regeneracja po pokoju), bierz dary Hefajstosa dające pancerz i zamrażające dary Demeter."
+    }
+   ],
+   "icon": "icons/hades2/43.jpg"
+  },
+  {
+   "id": "champion",
+   "name": "Oto Czempionka Nocy",
+   "nameEn": "Behold Night's Champion",
+   "grade": "silver",
+   "cat": "activity",
+   "desc": "Zdobądź pierwszy Dar Zasłony.",
+   "guide": [
+    "Po pierwszym zwycięstwie nad Chronosem pojawi się Przysięga Niewidzialnego (Oath of the Unseen) — dodaje Strach (utrudnienia)."
+   ],
+   "steps": [
+    {
+     "id": "surf",
+     "t": "Wygraj powierzchnię z min. 6 Strachu"
+    },
+    {
+     "id": "under",
+     "t": "Wygraj podziemia z min. 8 Strachu"
+    }
+   ],
+   "icon": "icons/hades2/44.jpg"
+  },
+  {
+   "id": "executioner",
+   "name": "Litość, Kat Nocy",
+   "nameEn": "Mercy, Night's Executioner",
+   "grade": "silver",
+   "cat": "activity",
+   "desc": "Zdobądź drugi Dar Zasłony.",
+   "guide": [
+    "Jak wyżej, ale z wyższym Strachem."
+   ],
+   "steps": [
+    {
+     "id": "surf",
+     "t": "Wygraj powierzchnię z min. 12 Strachu"
+    },
+    {
+     "id": "under",
+     "t": "Wygraj podziemia z min. 16 Strachu"
+    }
+   ],
+   "icon": "icons/hades2/45.jpg"
+  },
+  {
+   "id": "elysian",
+   "name": "Chwała Elizjum",
+   "nameEn": "Elysian Glory",
+   "grade": "silver",
+   "cat": "activity",
+   "desc": "Zwycięż w Turnieju Czempionów.",
+   "guide": [
+    "Dopiero w epilogu. Charon losowo sprzedaje w sklepie Infernal Contract — kupno przenosi cię do Elizjum na walkę z Zagreusem. Wygraj.",
+    {
+     "tip": "Kontrakt może pojawić się w każdym sklepie Charona — nie kupuj go za wcześnie. Im później w runie, tym mocniejszy masz build."
+    }
+   ],
+   "icon": "icons/hades2/46.jpg"
+  },
+  {
+   "id": "death-chronos",
+   "name": "Śmierć Chronosowi",
+   "nameEn": "Death to Chronos",
+   "grade": "gold",
+   "cat": "story",
+   "desc": "Wypełnij życiowe zadanie Księżniczki Podziemi (prawdziwe zakończenie).",
+   "guide": [
+    "Prawdziwe zakończenie — kroki poniżej."
+   ],
+   "steps": [
+    {
+     "id": "giga",
+     "t": "Pokonuj Chronosa, aż przy łóżku w pokoju za nim pojawi się Gigaros"
+    },
+    {
+     "id": "spell1",
+     "t": "Rzuć Disintegration of Monstrosity"
+    },
+    {
+     "id": "typhon",
+     "t": "Pokonaj Tyfona — upuści Entropię"
+    },
+    {
+     "id": "spell2",
+     "t": "Rzuć Dissolution of Time"
+    },
+    {
+     "id": "chronos",
+     "t": "Pokonaj Chronosa jeszcze raz"
+    }
+   ],
+   "icon": "icons/hades2/47.jpg"
+  },
+  {
+   "id": "golden-age",
+   "name": "Złoty wiek",
+   "nameEn": "Golden Age",
+   "grade": "silver",
+   "cat": "story",
+   "desc": "Dotrzyj do epilogu historii.",
+   "guide": [
+    "Po prawdziwym zakończeniu historia przechodzi do nowego celu — łańcuch proroctw o Mojrach. Dużo RNG: rozmawiaj ze wszystkimi i podnoś więzi."
+   ],
+   "steps": [
+    {
+     "id": "help",
+     "t": "Proroctwo „Melinoë, Help Us” (prawdziwe zakończenie)",
+     "g": "Proroctwa"
+    },
+    {
+     "id": "remember",
+     "t": "„Melinoë, Remember Us” — rozmowy i prezenty dla Morosa, aż wspomni o Mojrach",
+     "g": "Proroctwa"
+    },
+    {
+     "id": "moros",
+     "t": "Moros",
+     "g": "„Melinoë, Seek Us” — porozmawiaj o Mojrach"
+    },
+    {
+     "id": "chaos",
+     "t": "Chaos",
+     "g": "„Melinoë, Seek Us” — porozmawiaj o Mojrach"
+    },
+    {
+     "id": "chronos",
+     "t": "Chronos",
+     "g": "„Melinoë, Seek Us” — porozmawiaj o Mojrach"
+    },
+    {
+     "id": "hecate",
+     "t": "Hekate",
+     "g": "„Melinoë, Seek Us” — porozmawiaj o Mojrach"
+    },
+    {
+     "id": "prom",
+     "t": "Prometeusz (pokonaj go i rozmawiaj)",
+     "g": "„Melinoë, Seek Us” — porozmawiaj o Mojrach"
+    },
+    {
+     "id": "hermes",
+     "t": "Hermes",
+     "g": "„Melinoë, Seek Us” — porozmawiaj o Mojrach"
+    },
+    {
+     "id": "find",
+     "t": "„Melinoë, Find Us”",
+     "d": "Załóż Engraved Pin (Moros). W Oceanusie w 3 kolejnych pokojach walki zabij wszystkich poza jednym wrogiem i daj mu się zabić (pin pozwala grać dalej). Potem zgiń — zamiast na Rozdrożach trafisz do Mojr.",
+     "g": "Proroctwa"
+    }
+   ],
+   "icon": "icons/hades2/48.jpg"
+  }
+ ]
+}

@@ -1,0 +1,1244 @@
+{
+ "id": "swo",
+ "title": "Star Wars Outlaws",
+ "short": "SW Outlaws",
+ "platform": "PS5",
+ "cover": "covers/swo.jpg",
+ "theme": {
+  "a": "#ff9a3c",
+  "b": "#ffd27a",
+  "c": "#5ab8ff"
+ },
+ "meta": [
+  {
+   "k": "Trofea",
+   "v": "50"
+  },
+  {
+   "k": "Czas",
+   "v": "30–40 h"
+  },
+  {
+   "k": "Trudność",
+   "v": "3/10"
+  },
+  {
+   "k": "Przegapialne",
+   "v": "0"
+  },
+  {
+   "k": "Online",
+   "v": "Nie"
+  }
+ ],
+ "note": "Poradnik oparty na PowerPyx (Star Wars Outlaws Trophy Guide & Roadmap i poradnikach do skarbów Nixa, transmisji i Jet Kordo's Legacy). Ikony trofeów oficjalne. Trudność gry nie wpływa na trofea, możesz grać na Explorer i ułatwiać minigry w Dostępności. Zrób aktualizację gry — trofeum za Disruptor działa od patcha 1.001.001.",
+ "roadmap": [
+  {
+   "title": "Etap 1 · Fabuła (15–20 h)",
+   "body": "21 misji głównych. Zbieraj materiały po drodze (skrzynie, rzeczy na ziemi) — ułatwi to ulepszanie statku, śmigacza i blastera. Część narzędzi i ekspertów odblokuje się dopiero w fabule. Przy okazji: drift i idealne lądowanie śmigaczem, automat w Canto Bight, zamki, terminale, alarm."
+  },
+  {
+   "title": "Etap 2 · Eksperci i reputacja (5–10 h)",
+   "body": "Ukończ zadania wszystkich 9 ekspertów. ZANIM wymaksujesz reputację, zrób „Think I had a choice?” — zniszcz reputację z najsłabszym klanem. Potem 40 kontraktów (po ~10 na klan) i zadania syndykatów, aż wszystkie 4 klany będą na „Excellent”."
+  },
+  {
+   "title": "Etap 3 · Kolekcje i walki (10 h)",
+   "body": "15 skarbów Nixa, 4 dania street foodu, 16 transmisji (Disruptor) i skarbce Jet Kordo (Scoundrel). Pełne ulepszenie Trailblazera, a potem trofea kosmiczne: Raider, pętla, taranowanie, mgławica Kijimi i na koniec Punching Up (4 okręty flagowe bez zbicia tarczy)."
+  }
+ ],
+ "trophies": [
+  {
+   "id": "platinum",
+   "name": "Wyjęci spod prawa",
+   "nameEn": "Outlaws",
+   "grade": "platinum",
+   "cat": "story",
+   "desc": "Zdobądź wszystkie trofea Star Wars Outlaws.",
+   "guide": [
+    "Platyna po zdobyciu pozostałych 49 trofeów. DLC (Wild Card, A Pirate's Fortune) nie są potrzebne."
+   ],
+   "icon": "icons/swo/0.jpg"
+  },
+  {
+   "id": "wanted5",
+   "name": "To nie ja",
+   "nameEn": "It wasn't me",
+   "grade": "bronze",
+   "cat": "crime",
+   "desc": "Przekup imperialnego oficera, żeby wyczyścić poziom poszukiwania 5.",
+   "guide": [
+    "Wejdź na teren oznaczony na mapie jako „Galactic Empire” i strzelaj do szturmowców, aż wskaźnik poszukiwania (lewy górny róg, 6 segmentów) wypełni się do 5.",
+    {
+     "warn": "Nie dobijaj do 6! Na poziomie 6 pojawiają się Death Troopers i znika opcja łapówki."
+    },
+    "Leć do dużego miasta (Mirogana, Kijimi, Mos Eisley albo Myrra). Oficer stoi zwykle przy lądowisku (ikona Imperium na mapie, jeśli już z nim rozmawiałeś). Zapłać łapówkę (220 kredytów)."
+   ],
+   "icon": "icons/swo/1.jpg"
+  },
+  {
+   "id": "death-troopers",
+   "name": "Zasłużona reputacja",
+   "nameEn": "They live up to the name",
+   "grade": "silver",
+   "cat": "crime",
+   "desc": "Wyczyść status poszukiwania, kończąc konfrontację z Death Trooperami.",
+   "guide": [
+    "Na terenie Imperium dobij do poziomu poszukiwania 6 — zacznie się obława (Manhunt) i pojawią się Death Troopers. Podjedź do nich śmigaczem.",
+    "Zabij 3 Death Trooperów i oficerów. Jeden upuści kartę-klucz — weź ją, wejdź do małej bazy i użyj terminala, żeby odwołać poszukiwania.",
+    {
+     "tip": "Są wytrzymali — łatwiej z ulepszonym blasterem i większym zdrowiem."
+    }
+   ],
+   "steps": [
+    {
+     "id": "w6",
+     "t": "Poziom poszukiwania 6"
+    },
+    {
+     "id": "kill",
+     "t": "Zabij 3 Death Trooperów"
+    },
+    {
+     "id": "card",
+     "t": "Karta → terminal w bazie"
+    }
+   ],
+   "icon": "icons/swo/2.jpg"
+  },
+  {
+   "id": "shoot-first",
+   "name": "Strzelaj pierwszy",
+   "nameEn": "Shoot first",
+   "grade": "silver",
+   "cat": "activity",
+   "desc": "Pokonaj jednocześnie 6 wrogów Przypływem Adrenaliny.",
+   "guide": [
+    "Dwa warunki:"
+   ],
+   "steps": [
+    {
+     "id": "quest",
+     "t": "Ekspert „The Gunslinger” (Quint)",
+     "d": "Intel po fabule na Tatooine — pogadaj z barmanem w Chalmun's Cantina.",
+     "x": true
+    },
+    {
+     "id": "mastery",
+     "t": "Zdolność Adrenaline Rush Mastery",
+     "d": "3× zabij 4 wrogów jednym Adrenaline Rush + 15 headshotów."
+    },
+    {
+     "id": "more",
+     "t": "Zdolność „The More” i zabij 6 wrogów jednym Adrenaline Rush",
+     "d": "Oznacz i zabij 6 wrogów. Najlepiej w bazach Imperium, po wszczęciu alarmu."
+    }
+   ],
+   "icon": "icons/swo/3.jpg"
+  },
+  {
+   "id": "blaster",
+   "name": "Nie ma to jak dobry blaster",
+   "nameEn": "No match for a good blaster",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "W pełni ulepsz jeden moduł blastera.",
+   "guide": [
+    "Blaster ma 3 konfiguracje: Plasma (Light / Rapid / Heavy), Ion (Burst / Surge) i Power (Bolt / Blast / Pulse). Wystarczy wymaksować JEDEN z 8 modułów.",
+    "Ulepszasz przy warsztacie na Trailblazerze. Każde ulepszenie wymaga rzadkiej części (Converter, Recirculator albo Trigger) — szukaj w skrzyniach w bazach Imperium i miejscach z wieloma wrogami albo kupuj u handlarzy."
+   ],
+   "icon": "icons/swo/4.jpg"
+  },
+  {
+   "id": "nix-treasures",
+   "name": "Mam coś dla ciebie",
+   "nameEn": "Got you something",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zbierz wszystkie skarby Nixa.",
+   "guide": [
+    "15 skarbów na 4 planetach. Pokazują się na mapie, gdy jesteś blisko. Nic nie jest przegapialne.",
+    {
+     "warn": "Ostatni skarb (Talk Box na Akivie) wymaga Hydrorepulsera do śmigacza — dostaniesz go w misji głównej „Viper”."
+    }
+   ],
+   "steps": [
+    {
+     "id": "n1",
+     "t": "01. Lucky Cubes",
+     "d": "Tuż za Mirogana Valley — łuk, w prawo w dół, drabina, przejście na linie.",
+     "g": "Toshara"
+    },
+    {
+     "id": "n2",
+     "t": "02. Twinkly Metal",
+     "d": "Na południe od Mirogana Valley — ścieżka do końca, zjazd, liny, wspinaczka.",
+     "g": "Toshara"
+    },
+    {
+     "id": "n3",
+     "t": "03. Gun Piece",
+     "d": "Środek mapy, Grazing Fields — ścieżka w górę w skały, prawą stroną.",
+     "g": "Toshara"
+    },
+    {
+     "id": "n4",
+     "t": "04. Droid Eye",
+     "d": "Płd.-wsch., Southern Falls — kilka wspinaczek i lina, na górze lewą stroną.",
+     "g": "Toshara"
+    },
+    {
+     "id": "n5",
+     "t": "05. Secret Amulet",
+     "d": "Południe, The Lost Steppe — ściany kanionu, lina, drugi mur na prawo od nawiewu.",
+     "g": "Toshara"
+    },
+    {
+     "id": "n6",
+     "t": "06. Shiny Lump",
+     "d": "Środek mapy, The Mirage — na skrzyżowaniu w prawo, przy kamieniu z Nixem w lewo.",
+     "g": "Toshara"
+    },
+    {
+     "id": "n7",
+     "t": "07. Tiny Ship",
+     "d": "Środek Mos Eisley — przez dom i podwórka, wspinaczka po półkach, Nix prowadzi do domu.",
+     "g": "Tatooine"
+    },
+    {
+     "id": "n8",
+     "t": "08. Horns",
+     "d": "Great Chott Salt Flat — za Nixem do jaskini, w dużej sali otwór po prawej, wspinaczka.",
+     "g": "Tatooine"
+    },
+    {
+     "id": "n9",
+     "t": "09. Hammer Rock",
+     "d": "Płn.-zach., North Jundland Wastes — liny i skoki, otwór po prawej.",
+     "g": "Tatooine"
+    },
+    {
+     "id": "n10",
+     "t": "10. Bang Button",
+     "d": "Zachód, szczyt góry — kilka wspinaczek i dwie liny, czołgaj się pod statkiem.",
+     "g": "Tatooine"
+    },
+    {
+     "id": "n11",
+     "t": "11. Picture Card",
+     "d": "Południe Kijimi City — pod murem, pod schodami, kontener, balkon, dachy, drabina.",
+     "g": "Kijimi"
+    },
+    {
+     "id": "n12",
+     "t": "12. Smelly Bone",
+     "d": "Wschód, szczyt wzgórza — mała jaskinia, przeciśnij się, wspinaczka na linie.",
+     "g": "Akiva"
+    },
+    {
+     "id": "n13",
+     "t": "13. Old Money",
+     "d": "Wschód, przy Myrra Valley — liny, pole żółtych kwiatów, prześlizgnij się pod murem.",
+     "g": "Akiva"
+    },
+    {
+     "id": "n14",
+     "t": "14. Fruit Wrapper",
+     "d": "Południe, na szczycie ruin — schody, lina, skały, ściana.",
+     "g": "Akiva"
+    },
+    {
+     "id": "n15",
+     "t": "15. Talk Box",
+     "d": "Zachód — wymaga Hydrorepulsera (śmigacz po wodzie, misja „Viper”). Rzeźba, wspinaczka, dwie liny.",
+     "g": "Akiva"
+    }
+   ],
+   "icon": "icons/swo/5.jpg"
+  },
+  {
+   "id": "gourmet",
+   "name": "Galaktyczny smakosz",
+   "nameEn": "Galactic gourmet",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Spróbuj całego galaktycznego street foodu.",
+   "guide": [
+    "4 stragany z jedzeniem (ikona miski). Każde ma QTE z Kay i Nixem — możesz je wyłączyć w Dostępności. Zjedzone dania sprawdzisz w kuchni Trailblazera."
+   ],
+   "steps": [
+    {
+     "id": "che",
+     "t": "Che Mosska",
+     "d": "Mirogana — Market District"
+    },
+    {
+     "id": "duradan",
+     "t": "Duradan Soup",
+     "d": "Kijimi City, przy lądowisku"
+    },
+    {
+     "id": "kurado",
+     "t": "Kurado Fruit",
+     "d": "Myrra, przy lądowisku"
+    },
+    {
+     "id": "sketto",
+     "t": "Sketto Chuga",
+     "d": "Mos Eisley — bazar"
+    }
+   ],
+   "icon": "icons/swo/6.jpg"
+  },
+  {
+   "id": "listener",
+   "name": "Dobry słuchacz",
+   "nameEn": "Good listener",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Wysłuchaj najdłuższej smutnej historii w galaktyce.",
+   "guide": [
+    "Toshara → Jaunta's Hope. W kantynie, na lewo od baru, siedzi postać „Criminal”. Porozmawiaj (R3), wybierz Pry albo Comfort (bez różnicy) i wysłuchaj do końca."
+   ],
+   "icon": "icons/swo/7.jpg"
+  },
+  {
+   "id": "experts",
+   "name": "Doświadczenie ponad wszystko",
+   "nameEn": "Experience outranks everything",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ zadania wszystkich ekspertów.",
+   "guide": [
+    "Zakładka Experts w Dzienniku. Wystarczy ukończyć zadanie odblokowujące każdego eksperta — nie trzeba wykupić wszystkich jego zdolności."
+   ],
+   "steps": [
+    {
+     "id": "bram",
+     "t": "Bram — The Bartender",
+     "d": "Automatycznie po prologu."
+    },
+    {
+     "id": "selo",
+     "t": "Selo — The Speeder Mechanic",
+     "d": "Po misji „New Tricks” (Toshara)."
+    },
+    {
+     "id": "aila",
+     "t": "Aila Bren — The Slicer",
+     "d": "Po misji „New Tricks” (Toshara)."
+    },
+    {
+     "id": "rooster",
+     "t": "Rooster Trace — The Mercenary",
+     "d": "Barman na Kijimi."
+    },
+    {
+     "id": "quint",
+     "t": "Quint — The Gunslinger",
+     "d": "Po misji „The Heavy” (Tatooine)."
+    },
+    {
+     "id": "teeka",
+     "t": "Teeka — The Hotfixer",
+     "d": "Gdy utkniesz na Tatooine, ND-5 zadzwoni w sprawie ulepszenia działka."
+    },
+    {
+     "id": "lando",
+     "t": "Lando Calrissian — The High Roller",
+     "d": "Po misji „The Droidsmith” (Akiva)."
+    },
+    {
+     "id": "temmin",
+     "t": "Temmin — The Scavenger",
+     "d": "Po misji „The Droidsmith” (Akiva)."
+    },
+    {
+     "id": "mt7",
+     "t": "MT-7 — The Veteran",
+     "d": "Zbierz dowolne 5 transmisji, potem idź we wskazane miejsce."
+    }
+   ],
+   "icon": "icons/swo/8.jpg"
+  },
+  {
+   "id": "areas",
+   "name": "Przygoda i emocje",
+   "nameEn": "Adventure and excitement",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Odkryj wszystkie obszary planet.",
+   "guide": [
+    "Przejedź śmigaczem przez każdy region (podświetlone na mapie). Cantonica (Canto Bight) odwiedzasz tylko fabularnie."
+   ],
+   "steps": [
+    {
+     "id": "a0",
+     "t": "Boulder Forest",
+     "g": "Toshara"
+    },
+    {
+     "id": "a1",
+     "t": "Mirogana Valley",
+     "g": "Toshara"
+    },
+    {
+     "id": "a2",
+     "t": "Southern Falls",
+     "g": "Toshara"
+    },
+    {
+     "id": "a3",
+     "t": "The Grazing Fields",
+     "g": "Toshara"
+    },
+    {
+     "id": "a4",
+     "t": "The Lost Steppe",
+     "g": "Toshara"
+    },
+    {
+     "id": "a5",
+     "t": "The Mirage",
+     "g": "Toshara"
+    },
+    {
+     "id": "a6",
+     "t": "Kijimi City",
+     "g": "Kijimi"
+    },
+    {
+     "id": "a7",
+     "t": "Hunter's Canopy",
+     "g": "Akiva"
+    },
+    {
+     "id": "a8",
+     "t": "Karaba Foothills",
+     "g": "Akiva"
+    },
+    {
+     "id": "a9",
+     "t": "Mount Selasa",
+     "g": "Akiva"
+    },
+    {
+     "id": "a10",
+     "t": "Myrra Valley",
+     "g": "Akiva"
+    },
+    {
+     "id": "a11",
+     "t": "Stormhollow",
+     "g": "Akiva"
+    },
+    {
+     "id": "a12",
+     "t": "The Great Basin",
+     "g": "Akiva"
+    },
+    {
+     "id": "a13",
+     "t": "Desert Valley",
+     "g": "Tatooine"
+    },
+    {
+     "id": "a14",
+     "t": "Great Chott Salt Flat",
+     "g": "Tatooine"
+    },
+    {
+     "id": "a15",
+     "t": "Mos Eisley Outskirts",
+     "g": "Tatooine"
+    },
+    {
+     "id": "a16",
+     "t": "North Jundland Wastes",
+     "g": "Tatooine"
+    },
+    {
+     "id": "a17",
+     "t": "South Jundland Wastes",
+     "g": "Tatooine"
+    },
+    {
+     "id": "a18",
+     "t": "Western Dune Sea",
+     "g": "Tatooine"
+    }
+   ],
+   "icon": "icons/swo/9.jpg"
+  },
+  {
+   "id": "vip",
+   "name": "Daj mi to, co najlepsze",
+   "nameEn": "Give me the good stuff",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Kup przedmiot z oferty VIP handlarza.",
+   "guide": [
+    "Handlarz musi należeć do klanu (widać po najechaniu na ikonę na mapie). Oferta frakcji („Faction's Stock”) jest dostępna przy reputacji Good lub Excellent z tym klanem. Kup cokolwiek.",
+    {
+     "tip": "Zrób ręczny zapis, kup, zdobądź trofeum i wczytaj zapis — oszczędzisz kredyty."
+    }
+   ],
+   "icon": "icons/swo/10.jpg"
+  },
+  {
+   "id": "disruptor",
+   "name": "Klasyka w dobrym stylu",
+   "nameEn": "Old school cool",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Zdobądź zestaw Disruptor.",
+   "guide": [
+    "Zbierz wszystkie 16 transmisji (żółte skrzynki w kosmosie na 4 orbitach). Otwierają bunkier na Akivie z zestawem Disruptor.",
+    {
+     "warn": "Po 5 transmisjach ukończ zadanie eksperta MT-7 (The Veteran) — bez tego nie wejdziesz do bunkra. Gra musi być zaktualizowana (trofeum naprawiono w patchu 1.001.001)."
+    }
+   ],
+   "steps": [
+    {
+     "id": "t1",
+     "t": "01. On The Run 04",
+     "g": "Orbita Toshary"
+    },
+    {
+     "id": "t2",
+     "t": "02. Sefin's Journey 02",
+     "g": "Orbita Toshary"
+    },
+    {
+     "id": "t3",
+     "t": "03. Sefin's Journey 04",
+     "g": "Orbita Toshary"
+    },
+    {
+     "id": "t4",
+     "t": "04. Sefin's Journey 03",
+     "g": "Orbita Toshary"
+    },
+    {
+     "id": "t5",
+     "t": "05. Sefin's Journey 01",
+     "g": "Orbita Toshary"
+    },
+    {
+     "id": "t6",
+     "t": "06. On The Run 02",
+     "g": "Orbita Toshary"
+    },
+    {
+     "id": "t7",
+     "t": "07. Maranda's Mistake 03",
+     "g": "Orbita Kijimi"
+    },
+    {
+     "id": "t8",
+     "t": "08. Maranda's Mistake 04",
+     "g": "Orbita Kijimi"
+    },
+    {
+     "id": "t9",
+     "t": "09. Maranda's Mistake 02",
+     "g": "Orbita Kijimi"
+    },
+    {
+     "id": "t10",
+     "t": "10. On The Run 01",
+     "g": "Orbita Kijimi"
+    },
+    {
+     "id": "t11",
+     "t": "11. Maranda's Mistake 01",
+     "g": "Orbita Kijimi"
+    },
+    {
+     "id": "t12",
+     "t": "12. CIS Transmission 02",
+     "g": "Orbita Akivy"
+    },
+    {
+     "id": "t13",
+     "t": "13. CIS Transmission 01",
+     "g": "Orbita Akivy"
+    },
+    {
+     "id": "t14",
+     "t": "14. CIS Transmission 04",
+     "g": "Orbita Akivy"
+    },
+    {
+     "id": "t15",
+     "t": "15. CIS Transmission 03",
+     "g": "Orbita Akivy"
+    },
+    {
+     "id": "t16",
+     "t": "16. On The Run 03",
+     "g": "Orbita Tatooine"
+    },
+    {
+     "id": "bunker",
+     "t": "Bunkier na Akivie — skrzynia z zestawem Disruptor",
+     "g": "Finał"
+    }
+   ],
+   "icon": "icons/swo/11.jpg"
+  },
+  {
+   "id": "contracts",
+   "name": "Uczciwa praca",
+   "nameEn": "Honest work",
+   "grade": "bronze",
+   "cat": "crime",
+   "desc": "Ukończ 40 kontraktów.",
+   "guide": [
+    "Kontrakty biorą się od Brokerów (zwykle w kantynach) albo z terminali. Najwygodniej z terminala na Trailblazerze — bez latania między planetami.",
+    {
+     "tip": "Rób po ~10 dla każdego klanu — przy okazji podbijesz reputację do trofeów za klany. Przy reputacji Good ze wszystkimi swobodnie chodzisz po ich terenach."
+    }
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Ukończone kontrakty",
+     "n": 40
+    }
+   ],
+   "icon": "icons/swo/12.jpg"
+  },
+  {
+   "id": "pyke",
+   "name": "Bezwzględna polityka",
+   "nameEn": "Cut-throat politics",
+   "grade": "bronze",
+   "cat": "crime",
+   "desc": "Osiągnij maksymalną reputację z Syndykatem Pyke'ów.",
+   "guide": [
+    "Rób kontrakty dla tego klanu, zadania syndykatów (Dziennik) i sprzedawaj Syndicate Data handlarzom tego klanu.",
+    {
+     "tip": "Nie trzeba dobijać paska do końca — wystarczy wejść na poziom „Excellent”."
+    }
+   ],
+   "icon": "icons/swo/13.jpg"
+  },
+  {
+   "id": "crimson",
+   "name": "Płaszcz i sztylet",
+   "nameEn": "Cloak and dagger",
+   "grade": "bronze",
+   "cat": "crime",
+   "desc": "Osiągnij maksymalną reputację z Crimson Dawn.",
+   "guide": [
+    "Rób kontrakty dla tego klanu, zadania syndykatów (Dziennik) i sprzedawaj Syndicate Data handlarzom tego klanu.",
+    {
+     "tip": "Nie trzeba dobijać paska do końca — wystarczy wejść na poziom „Excellent”."
+    }
+   ],
+   "icon": "icons/swo/14.jpg"
+  },
+  {
+   "id": "hutt",
+   "name": "Co widzisz, to dostajesz",
+   "nameEn": "What you see is what you get",
+   "grade": "bronze",
+   "cat": "crime",
+   "desc": "Osiągnij maksymalną reputację z Kartelem Huttów.",
+   "guide": [
+    "Rób kontrakty dla tego klanu, zadania syndykatów (Dziennik) i sprzedawaj Syndicate Data handlarzom tego klanu.",
+    {
+     "tip": "Nie trzeba dobijać paska do końca — wystarczy wejść na poziom „Excellent”."
+    }
+   ],
+   "icon": "icons/swo/15.jpg"
+  },
+  {
+   "id": "ashiga",
+   "name": "Słowo królowej jest prawem",
+   "nameEn": "The Queen's word is law",
+   "grade": "bronze",
+   "cat": "crime",
+   "desc": "Osiągnij maksymalną reputację z Klanem Ashiga.",
+   "guide": [
+    "Reputacja daje dostęp do terenów, sprzętu, zniżek. Wybory w fabule i zadaniach ją przesuwają (często kosztem innego klanu), ale zmiany są niewielkie.",
+    "Najszybciej: zadania syndykatów (duży bonus), kontrakty (i tak potrzebujesz 40 — po 10 na klan) oraz sprzedaż Syndicate Data handlarzom danego klanu.",
+    {
+     "tip": "Wystarczy wejść na poziom „Excellent”, nie trzeba dobijać paska do końca."
+    }
+   ],
+   "icon": "icons/swo/16.jpg"
+  },
+  {
+   "id": "lowest-rep",
+   "name": "Myślisz, że miałam wybór?",
+   "nameEn": "Think I had a choice?",
+   "grade": "bronze",
+   "cat": "crime",
+   "desc": "Osiągnij najniższą możliwą reputację z jakąś frakcją.",
+   "guide": [
+    "Zrób to PRZED maksowaniem reputacji. Wybierz klan, z którym masz najgorzej (np. Poor), idź na jego teren i zabijaj oraz kradnij wszystko, co się da.",
+    {
+     "tip": "Wystarczy zejść do „Terrible”. Potem odbuduj reputację kontraktami i zadaniami syndykatu."
+    }
+   ],
+   "icon": "icons/swo/17.jpg"
+  },
+  {
+   "id": "scoundrel",
+   "name": "Teraz to moje",
+   "nameEn": "It's mine now",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Zdobądź zestaw łotra (Scoundrel).",
+   "guide": [
+    "3 części zestawu leżą w 3 z 7 skarbców zadania pobocznego „Jet Kordo's Legacy”. Zaczyna się od holotrackera na Trailblazerze — pojawia się po ukończeniu wszystkich misji głównych na Tosharze.",
+    "Skarbce 2–6 możesz robić w dowolnej kolejności, pierwszy i ostatni są ustalone."
+   ],
+   "steps": [
+    {
+     "id": "v1",
+     "t": "1. Toshara — kamień z symbolem → jaskinia → drabina",
+     "d": "CZĘŚĆ ZESTAWU"
+    },
+    {
+     "id": "v2",
+     "t": "2. Kijimi — dwie postacie → wygraj Sabacca → kamień naprzeciwko → skarbiec za mapą"
+    },
+    {
+     "id": "v3",
+     "t": "3. Tatooine — NPC w Mos Eisley → płd. → dysk w jaskini na płn.-zach. → zestrzel bezpiecznik, wejdź szybem",
+     "d": "CZĘŚĆ ZESTAWU"
+    },
+    {
+     "id": "v4",
+     "t": "4. Tatooine (Bestine) — obóz bandytów, slice'uj panel → dysk → góra za kamieniem (w lewo)",
+     "d": "Wymaga eksperta Slicer (Aila Bren)."
+    },
+    {
+     "id": "v5",
+     "t": "5. Akiva (Myrra) — NPC → kup dysk u handlarza → kamień → zapadnia"
+    },
+    {
+     "id": "v6",
+     "t": "6. Akiva — ukradnij/zabierz dysk przemytnikowi Huttów → wyspa → śmigaczem przez jaskinię",
+     "d": "CZĘŚĆ ZESTAWU. Wymaga Hydrorepulsera (misja „Viper”). Wieżyczkę wyłączysz przyciskiem z tyłu."
+    },
+    {
+     "id": "v7",
+     "t": "7. Toshara — dysk z ławki na Trailblazerze → drugie drzwi w pierwszym skarbcu"
+    }
+   ],
+   "icon": "icons/swo/18.jpg"
+  },
+  {
+   "id": "intel",
+   "name": "Trzymaj kurs",
+   "nameEn": "Stay on target",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Ukończ pierwszy łańcuch informacji (Intel).",
+   "guide": [
+    "Praktycznie wpada samo — prawie każdy datapad, podsłuchana rozmowa czy wskazówka zaczyna łańcuch Intel. Śledź dowolny w Dzienniku i idź za znacznikami."
+   ],
+   "icon": "icons/swo/19.jpg"
+  },
+  {
+   "id": "pickpocket",
+   "name": "Łatwy łup",
+   "nameEn": "Easy pickings",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Okradnij klienta kantyny na każdej planecie.",
+   "guide": [
+    "Przytrzymaj przycisk skanowania Nixa (Nix Vision) i szukaj w kantynie postaci z niebieskim obrysem i opcją „Steal”. Wyślij Nixa i potwierdź kradzież (można ustawić automatyczną w Dostępności).",
+    {
+     "tip": "Jeśli nikogo nie da się okraść — szybka podróż i powrót do kantyny."
+    }
+   ],
+   "steps": [
+    {
+     "id": "toshara",
+     "t": "Toshara"
+    },
+    {
+     "id": "kijimi",
+     "t": "Kijimi"
+    },
+    {
+     "id": "tatooine",
+     "t": "Tatooine"
+    },
+    {
+     "id": "akiva",
+     "t": "Akiva"
+    }
+   ],
+   "icon": "icons/swo/20.jpg"
+  },
+  {
+   "id": "fathier",
+   "name": "Wbrew przeciwnościom",
+   "nameEn": "Against all odds",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Wygraj pierwszy ustawiony wyścig fathierów.",
+   "guide": [
+    "Znajdź „cynk” — zwykle na datapadzie („najcięższy fathier wygra”, „fathier z Tatooine” itp.). Idź do automatu z zakładami (ikona jak na trofeum) i postaw na pasującego fathiera."
+   ],
+   "icon": "icons/swo/21.jpg"
+  },
+  {
+   "id": "lando",
+   "name": "Nie ma czegoś takiego jak szczęście",
+   "nameEn": "No such thing as luck",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Oszukaj i wygraj w Sabacca z Lando.",
+   "guide": [
+    "Ukończ zadanie eksperta Lando („The High Roller”, po misji „The Droidsmith” na Akivie). Po jakimś czasie Lando zadzwoni — dostaniesz Intel „Lando's Duel” w Myrze.",
+    "Użyj co najmniej jednego oszustwa i wygraj. Cel Sabacca: jak najniższa suma kart (najniższa wartość karty to 1).",
+    {
+     "tip": "Odblokuj u Teeki (The Hotfixer) zdolność Magnetic Dice — pozwala wyrzucić potrzebną liczbę."
+    }
+   ],
+   "icon": "icons/swo/22.jpg"
+  },
+  {
+   "id": "arcade",
+   "name": "Nie ma próbowania",
+   "nameEn": "There is no try",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zdobądź rekord w grze na automacie.",
+   "guide": [
+    "Automaty są w sklepach, kantynach i osadach — jeden już w kantynie w Canto Bight w prologu.",
+    "Raven 6 (kosmiczna strzelanka na szynach) jest zwykle łatwiejszy niż Rider. Do pobicia: 27 800 punktów. Po trafieniu asteroidą od razu restartuj. Bombą (po zbudowaniu combo) czyścisz ekran."
+   ],
+   "icon": "icons/swo/23.jpg"
+  },
+  {
+   "id": "fetch",
+   "name": "Z powrotem do ciebie",
+   "nameEn": "Right back at you",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Pokonaj 20 wrogów przedmiotami przyniesionymi przez Nixa.",
+   "guide": [
+    "Przytrzymaj przycisk Nixa, wyceluj w broń na stojaku lub upuszczoną przez wroga i każ Nixowi ją przynieść. Zabij nią wrogów — łącznie 20 (różne bronie się sumują)."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Wrogowie pokonani przyniesioną bronią",
+     "n": 20
+    }
+   ],
+   "icon": "icons/swo/24.jpg"
+  },
+  {
+   "id": "blind",
+   "name": "Jak niegrzecznie!",
+   "nameEn": "How rude!",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Oślep 30 wrogów atakami Nixa.",
+   "guide": [
+    "Przytrzymaj przycisk Nixa, wskaż wroga i każ zaatakować. NIE rób od razu obalenia — poczekaj, aż animacja się skończy i wróg zostanie oślepiony. Można powtarzać na tym samym wrogu."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Oślepieni wrogowie",
+     "n": 30
+    }
+   ],
+   "icon": "icons/swo/25.jpg"
+  },
+  {
+   "id": "punching-up",
+   "name": "Cios w górę",
+   "nameEn": "Punching up",
+   "grade": "gold",
+   "cat": "activity",
+   "desc": "Zniszcz okręt flagowy każdego syndykatu bez uszkodzenia kadłuba.",
+   "guide": [
+    "Najtrudniejsze trofeum. Tarcza może przyjmować obrażenia, ale nie może spaść do zera — jeśli spadnie, musisz walczyć z innym okrętem. Najpierw w pełni ulepsz Trailblazera.",
+    {
+     "tip": "Możesz taranować okręt — wtedy cię nie atakuje (trwa dłużej). Przy reputacji Good+ z danym syndykatem jego okręt nie zaatakuje pierwszy. Jeśli okręt się nie pojawia — odleć ~5 jednostek i wróć."
+    }
+   ],
+   "steps": [
+    {
+     "id": "hutt",
+     "t": "Huttowie — SRX-T Manta",
+     "d": "Orbita Tatooine, rejon Battle Aftermath (po lewej)."
+    },
+    {
+     "id": "pyke",
+     "t": "Pyke'owie — B84-Viper",
+     "d": "Orbita Tatooine, rejon Battle Aftermath (po prawej)."
+    },
+    {
+     "id": "ashiga",
+     "t": "Ashiga — B84-Viper",
+     "d": "Orbita Kijimi, środek mgławicy."
+    },
+    {
+     "id": "crimson",
+     "t": "Crimson Dawn — SRX-T Manta",
+     "d": "Orbita Toshary."
+    }
+   ],
+   "icon": "icons/swo/26.jpg"
+  },
+  {
+   "id": "buckle-up",
+   "name": "Lepiej zapnij pasy",
+   "nameEn": "Might want to buckle up",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Wleć w kosmos w pełni ulepszonym Trailblazerem.",
+   "guide": [
+    "Wykup wszystkie ulepszenia statku. Materiały do statku zbieraj w kosmosie (unoszące się szczątki) albo kupuj u handlarzy (taniej przy wysokiej reputacji). Zostaw to na koniec — przyda się do walk kosmicznych."
+   ],
+   "steps": [
+    {
+     "id": "cannons",
+     "t": "Działa (Cannons)"
+    },
+    {
+     "id": "launcher",
+     "t": "Wyrzutnia (Launcher)"
+    },
+    {
+     "id": "turret",
+     "t": "Wieżyczka (Turret)"
+    },
+    {
+     "id": "prop",
+     "t": "Napęd (Propulsion)"
+    },
+    {
+     "id": "shield",
+     "t": "Tarcza (Shield)"
+    },
+    {
+     "id": "hull",
+     "t": "Kadłub (Hull)"
+    }
+   ],
+   "icon": "icons/swo/27.jpg"
+  },
+  {
+   "id": "fast-talk",
+   "name": "Założę się, że tak",
+   "nameEn": "I'll bet you have",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Pokonaj 20 wrogów rozproszonych Fast-Talkiem.",
+   "guide": [
+    "Fast-Talk odblokujesz u Brama: 3 obalenia rozproszonych wrogów (rozpraszaj Nixem) i 5 zabójstw wręcz.",
+    "Gdy wróg cię zauważy (żółty znak zapytania), masz chwilę na Fast-Talk. Potem od razu Stun Shot z bliska. Stun Shot się ładuje, więc trochę to potrwa."
+   ],
+   "steps": [
+    {
+     "id": "unlock",
+     "t": "Odblokuj Fast-Talk u Brama",
+     "x": true
+    },
+    {
+     "id": "n",
+     "t": "Pokonani rozproszeni wrogowie",
+     "n": 20
+    }
+   ],
+   "icon": "icons/swo/28.jpg"
+  },
+  {
+   "id": "raider",
+   "name": "Im więksi, tym głośniej upadają",
+   "nameEn": "The heavier they fall",
+   "grade": "silver",
+   "cat": "activity",
+   "desc": "Pokonaj Raidera, by wyczyścić status poszukiwania.",
+   "guide": [
+    "Jak Death Troopers, ale w kosmosie: zestrzeliwuj TIE-fightery do poziomu poszukiwania 6 — wtedy przyleci Raider. Najlepiej na orbicie Akivy (dobra widoczność).",
+    "Unikaj rakiet, strzelaj w słabe punkty, ładuj tarczę i używaj naprawy. Wcześniej w pełni ulepsz statek."
+   ],
+   "icon": "icons/swo/29.jpg"
+  },
+  {
+   "id": "loop",
+   "name": "Czasem sama siebie zadziwiam",
+   "nameEn": "Sometimes I amaze even myself",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Pokonaj wrogi statek po wykonaniu pętli.",
+   "guide": [
+    "Odblokuj manewr pętli w drzewku Rooster Trace (Mercenary): zestrzel 6 TIE Interceptorów i 12 dowolnych statków oraz ukończ kosmiczny kontrakt przemytniczy.",
+    "Uszkodź wroga, przepuść go obok siebie, zrób pętlę (dwa przyciski naraz) — znajdziesz się za nim. Zestrzel go."
+   ],
+   "icon": "icons/swo/30.jpg"
+  },
+  {
+   "id": "ram",
+   "name": "Nie mów mi, jakie są szanse",
+   "nameEn": "Never tell me the odds",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Pokonaj wrogi statek, nie dobijając go laserami ani rakietami.",
+   "guide": [
+    "Uszkodź statek, a potem staranuj go z dopalaczem zamiast zestrzelić. Wymaga prób — próbuj przy każdej walce w kosmosie."
+   ],
+   "icon": "icons/swo/31.jpg"
+  },
+  {
+   "id": "nebula",
+   "name": "W ciemność",
+   "nameEn": "Into darkness",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zniszcz 10 wrogich statków w mgławicy Kijimi.",
+   "guide": [
+    "Liczą się tylko zestrzały w samych chmurach (celownik się rozmywa, rakiety nie namierzają), nie w czystszym jądrze mgławicy. Skanuj okolicę, żeby znaleźć wrogów."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Zestrzały w chmurach mgławicy",
+     "n": 10
+    }
+   ],
+   "icon": "icons/swo/32.jpg"
+  },
+  {
+   "id": "landing",
+   "name": "Jak bantha",
+   "nameEn": "Like a bantha",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Wyląduj idealnie śmigaczem.",
+   "guide": [
+    "Gdy tylko dostaniesz śmigacz — po drodze do Mirogany są rampy. Wyląduj prosto i nie uderz w skałę."
+   ],
+   "icon": "icons/swo/33.jpg"
+  },
+  {
+   "id": "drift",
+   "name": "Galaktyczny drift",
+   "nameEn": "Galaxy drift",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Wykonaj 30-sekundowy poślizg.",
+   "guide": [
+    "Otwarty teren bez skał. Przytrzymaj przyciski driftu i kręć bączki w lewo lub w prawo przez 30 sekund, potem puść."
+   ],
+   "icon": "icons/swo/34.jpg"
+  },
+  {
+   "id": "speeder-rush",
+   "name": "Nie bądź zarozumiała",
+   "nameEn": "Don't get cocky",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Pokonaj jednocześnie 5 wrogów Przypływem Adrenaliny na śmigaczu.",
+   "guide": [
+    "Ukończ eksperta The Gunslinger (zwiększa limit Adrenaline Rush z 3 do 5). Wywołaj pościg 5+ wrogów (baza Imperium lub teren klanu), wsiądź na śmigacz, aktywuj Adrenaline Rush i oznacz 5 wrogów. Nie muszą być na śmigaczach — łatwiej, gdy stoją na ziemi."
+   ],
+   "icon": "icons/swo/35.jpg"
+  },
+  {
+   "id": "adv-slice",
+   "name": "Do głównego komputera",
+   "nameEn": "Into the main frame",
+   "grade": "silver",
+   "cat": "misc",
+   "desc": "Złam 10 zaawansowanych terminali.",
+   "guide": [
+    "Zaawansowane łamanie (4–5 glifów, Jokery) odblokuje ekspertka Aila Bren (po misji „New Tricks” na Tosharze). Przyda się do skrzyń i zadań, więc wpadnie samo.",
+    {
+     "tip": "Ustawienia → Rozgrywka → Slicing Minigame: wyłącz minigrę — rozwiązuje się jednym przyciskiem i nadal się liczy."
+    }
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Zaawansowane terminale",
+     "n": 10
+    }
+   ],
+   "icon": "icons/swo/36.jpg"
+  },
+  {
+   "id": "slice",
+   "name": "Łam jak ty",
+   "nameEn": "Slice like you",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Złam 20 terminali.",
+   "guide": [
+    "Wpadnie samo w fabule. Minigrę możesz wyłączyć w ustawieniach."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Złamane terminale",
+     "n": 20
+    }
+   ],
+   "icon": "icons/swo/37.jpg"
+  },
+  {
+   "id": "alarm",
+   "name": "Raz mnie widać, raz nie",
+   "nameEn": "Now you see me, now you don't",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Wyłącz aktywny alarm w terminalu bezpieczeństwa.",
+   "guide": [
+    "Daj się zauważyć — wróg uruchomi alarm (dzwonek nad głową). Gdy alarm już wyje, wyłącz go przy panelu alarmowym albo zdalnie Nixem. Każda baza Imperium i twierdza klanu ma panel."
+   ],
+   "icon": "icons/swo/38.jpg"
+  },
+  {
+   "id": "locks",
+   "name": "Złap rytm",
+   "nameEn": "Get rhythm",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Otwórz 20 zamków wytrychem (data spike).",
+   "guide": [
+    "Wpadnie samo w fabule. Minigrę można wyłączyć: Ustawienia → Rozgrywka → Lock Picking Minigame."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Otwarte zamki",
+     "n": 20
+    }
+   ],
+   "icon": "icons/swo/39.jpg"
+  },
+  {
+   "id": "made-it",
+   "name": "Jakoś mi się udało",
+   "nameEn": "Made it somehow",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Zdobądź blaster, statek i śmigacz.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Misja główna „Crashed”."
+   ],
+   "icon": "icons/swo/40.jpg"
+  },
+  {
+   "id": "toshara",
+   "name": "Przechyl szalę",
+   "nameEn": "Tip the scales",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ wszystkie misje główne na Tosharze.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Po misji „The Wreck”."
+   ],
+   "icon": "icons/swo/41.jpg"
+  },
+  {
+   "id": "kijimi",
+   "name": "Jedna robota naraz",
+   "nameEn": "One job at a time",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ wszystkie misje główne na Kijimi.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Po misji „The Hive”."
+   ],
+   "icon": "icons/swo/42.jpg"
+  },
+  {
+   "id": "jabba",
+   "name": "Zawieranie przyjaźni",
+   "nameEn": "Making friends",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ucieknij z pałacu Jabby.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Po misji „Partners”."
+   ],
+   "icon": "icons/swo/43.jpg"
+  },
+  {
+   "id": "tatooine",
+   "name": "Rzadcy przyjaciele",
+   "nameEn": "Rare friends",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ wszystkie misje główne na Tatooine.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Po misji „Jabba's Favour”."
+   ],
+   "icon": "icons/swo/44.jpg"
+  },
+  {
+   "id": "viper",
+   "name": "Przebity",
+   "nameEn": "Spiked",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Uwolnij oryginalnego droida Super Viper.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Po misji „Viper”."
+   ],
+   "icon": "icons/swo/45.jpg"
+  },
+  {
+   "id": "akiva",
+   "name": "Najlepsi z najlepszych",
+   "nameEn": "Best of the best",
+   "grade": "silver",
+   "cat": "story",
+   "desc": "Ukończ wszystkie misje główne na Akivie.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Po misji „Legacy”."
+   ],
+   "icon": "icons/swo/46.jpg"
+  },
+  {
+   "id": "director",
+   "name": "Dyrektor",
+   "nameEn": "The Director",
+   "grade": "silver",
+   "cat": "story",
+   "desc": "Poznaj sekret Sliro.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Po misji „The Truth”."
+   ],
+   "icon": "icons/swo/47.jpg"
+  },
+  {
+   "id": "canto",
+   "name": "Oko na łup",
+   "nameEn": "Eye on the score",
+   "grade": "silver",
+   "cat": "story",
+   "desc": "Ukończ wszystkie misje główne w Canto Bight.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Po misji „The Heist”."
+   ],
+   "icon": "icons/swo/48.jpg"
+  },
+  {
+   "id": "revelator",
+   "name": "Spłata przysług",
+   "nameEn": "Calling in some favors",
+   "grade": "gold",
+   "cat": "story",
+   "desc": "Zniszcz Revelatora.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Po misji „Revelator”."
+   ],
+   "icon": "icons/swo/49.jpg"
+  }
+ ]
+}

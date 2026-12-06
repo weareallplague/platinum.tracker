@@ -91,7 +91,7 @@ img { display: block; }
 .pressable:active { transform: scale(.965); filter: brightness(1.08); }
 
 /* ---------- Layout ---------- */
-#app { position: relative; z-index: 1; min-height: 100%; }
+#app { position: relative; z-index: 1; min-height: 100%; overflow-x: clip; }
 .view {
   min-height: 100vh;
   padding: calc(var(--safe-t) + 12px) calc(var(--safe-r) + 18px) calc(var(--safe-b) + 40px) calc(var(--safe-l) + 18px);
@@ -108,14 +108,17 @@ img { display: block; }
   margin: calc(-1 * (var(--safe-t) + 12px)) calc(-1 * (var(--safe-r) + 18px)) 0 calc(-1 * (var(--safe-l) + 18px));
   padding: calc(var(--safe-t) + 8px) calc(var(--safe-r) + 14px) 8px calc(var(--safe-l) + 14px);
   display: flex; align-items: center; gap: 10px; min-height: 52px;
-  transition: background .3s, box-shadow .3s;
 }
-.navbar.scrolled {
+/* Full-width glass layer: spans the whole screen even when content is capped (iPad, landscape). */
+.navbar::before {
+  content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%);
+  pointer-events: none; opacity: 0; transition: opacity .3s;
   background: rgba(10,10,16,.55);
   -webkit-backdrop-filter: blur(24px) saturate(180%);
   backdrop-filter: blur(24px) saturate(180%);
   box-shadow: 0 .5px 0 var(--sep);
 }
+.navbar.scrolled::before { opacity: 1; }
 .navbar .nav-title {
   flex: 1; text-align: center; font-weight: 600; font-size: 17px;
   opacity: 0; transform: translateY(6px); transition: opacity .25s, transform .3s var(--ease);
@@ -213,10 +216,10 @@ img { display: block; }
 .grades div span.n { color: var(--text-2); }
 .grades b { color: var(--text); font-weight: 650; }
 .gdot { display: inline-block; width: 18px; height: 18px; flex: none; vertical-align: -3px; background: center / contain no-repeat; filter: drop-shadow(0 1px 2px rgba(0,0,0,.45)); }
-.gdot.platinum { background-image: url(../icons/grades/platinum.png); }
-.gdot.gold { background-image: url(../icons/grades/gold.png); }
-.gdot.silver { background-image: url(../icons/grades/silver.png); }
-.gdot.bronze { background-image: url(../icons/grades/bronze.png); }
+.gdot.platinum { background-image: url(../icons/grades/platinum-hd.png); }
+.gdot.gold { background-image: url(../icons/grades/gold-hd.png); }
+.gdot.silver { background-image: url(../icons/grades/silver-hd.png); }
+.gdot.bronze { background-image: url(../icons/grades/bronze-hd.png); }
 .t-name .gdot { width: 16px; height: 16px; margin-right: 6px; }
 .toast .k .gdot, .grade-l .gdot { width: 15px; height: 15px; margin-right: 5px; }
 .trophy:not(.done) .t-name .gdot { opacity: .55; filter: grayscale(.6); }

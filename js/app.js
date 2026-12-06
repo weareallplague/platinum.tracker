@@ -1,5 +1,5 @@
 /* ============================================================
-   Platyna — PS5 platinum trophy tracker (PWA)
+   Platracker — PS5 platinum trophy tracker (PWA)
    Vanilla JS, no build step.
    ============================================================ */
 
@@ -212,10 +212,10 @@ function renderHome() {
   <section class="view ${navDir === 'back' ? 'back-anim' : ''}">
     <nav class="navbar">
       <div style="width:40px"></div>
-      <div class="nav-title">Platyna</div>
+      <div class="nav-title">Platracker</div>
       <button class="icon-btn glass pressable" id="btn-settings" aria-label="Ustawienia">${icon('gear')}</button>
     </nav>
-    <h1 class="large-title">Platyna</h1>
+    <h1 class="large-title">Platracker</h1>
     <p class="subtitle">Twoja droga do platyn na PS5</p>
 
     <div class="stats-row">
@@ -671,7 +671,7 @@ function openSettings() {
     <div class="form-group">
       <button class="form-row btn danger" id="s-reset">Wyczyść postęp na tym urządzeniu</button>
     </div>
-    <p class="form-cap" style="text-align:center">Platyna v${VERSION}</p>
+    <p class="form-cap" style="text-align:center">Platracker v${VERSION}</p>
   `);
   $('#s-save', sheet).onclick = async () => {
     p.syncUrl = $('#s-url', sheet).value.trim();
@@ -868,7 +868,7 @@ function rerenderSoft() {
 async function boot() {
   try { await loadGames(); }
   catch (e) {
-    $('#app').innerHTML = `<section class="view"><h1 class="large-title">Platyna</h1><p class="subtitle">Nie udało się wczytać danych gier. Sprawdź połączenie i odśwież.</p></section>`;
+    $('#app').innerHTML = `<section class="view"><h1 class="large-title">Platracker</h1><p class="subtitle">Nie udało się wczytać danych gier. Sprawdź połączenie i odśwież.</p></section>`;
     return;
   }
   route();
