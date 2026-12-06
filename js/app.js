@@ -372,7 +372,7 @@ function rowInner(g, t) {
   ].join('');
   return `${medal(t, { locked: sp })}
     <div style="min-width:0">
-      <div class="t-name ${sp ? 'spoiler' : ''}">${esc(t.name)} ${t.nameEn && t.nameEn !== '?' ? `<span class="t-en">(${esc(t.nameEn)})</span>` : ''}</div>
+      <div class="t-name ${sp ? 'spoiler' : ''}"><span class="gdot ${t.grade}"></span>${esc(t.name)} ${t.nameEn && t.nameEn !== '?' ? `<span class="t-en">(${esc(t.nameEn)})</span>` : ''}</div>
       <div class="t-desc ${sp ? 'spoiler' : ''}">${esc(t.desc)}</div>
       ${badges ? `<div class="badges">${badges}</div>` : ''}
       ${f !== null && !d ? `<div class="pbar"><i style="width:${Math.round(f * 100)}%"></i></div>` : ''}
@@ -722,7 +722,7 @@ function trophyToast(t) {
   const root = $('#toast-root');
   const el = document.createElement('div');
   el.className = 'toast';
-  el.innerHTML = `${medal(t)}<div><div class="k">Zdobyto trofeum · ${GRADE_LABEL[t.grade]}</div><div class="n">${esc(t.name)}</div></div>`;
+  el.innerHTML = `${medal(t)}<div><div class="k"><span class="gdot ${t.grade}"></span>Zdobyto trofeum · ${GRADE_LABEL[t.grade]}</div><div class="n">${esc(t.name)}</div></div>`;
   root.appendChild(el);
   haptic([10, 40, 10]);
   setTimeout(() => { el.classList.add('out'); setTimeout(() => el.remove(), 420); }, 3200);

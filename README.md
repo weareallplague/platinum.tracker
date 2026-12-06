@@ -60,4 +60,4 @@ Format trofeum (skrót):
 - `need`: ile kroków (nie-wymagań) wystarczy do trofeum (np. 5 z 8 skarbców)
 - `n`: krok z licznikiem (+/−, dotknij liczby, by wpisać wartość)
 - `doneBy`: trofeum zalicza się, gdy te kroki są zrobione
-- Gra: `cover` (URL okładki) i `icon` przy trofeach są opcjonalne — bez nich aplikacja rysuje własne grafiki.
+- Gra: `cover` (np. `covers/<id>.jpg`) i `icon` przy trofeach (np. `icons/<id>/N.png`) są opcjonalne — bez nich aplikacja rysuje własne grafiki. Ikony rang PSN leżą w `icons/grades/`.
