@@ -1,0 +1,5 @@
+{
+  "games": [
+    { "id": "gta6", "file": "data/games/gta6.json" }
+  ]
+}
