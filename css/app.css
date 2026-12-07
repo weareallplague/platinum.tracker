@@ -163,10 +163,6 @@ img { display: block; }
 .cover .gen { position: absolute; inset: 0; }
 .cover .shine { position: absolute; inset: 0; background: linear-gradient(140deg, rgba(255,255,255,.28), transparent 35%); mix-blend-mode: soft-light; pointer-events: none; }
 .cover .ring-badge { position: absolute; right: 10px; bottom: 10px; }
-.cover .plat-badge {
-  position: absolute; left: 10px; top: 10px; padding: 4px 9px 4px 6px; border-radius: 99px; font-size: 11px; font-weight: 700;
-  display: flex; align-items: center; gap: 4px; background: rgba(0,0,0,.55);
-}
 .tile-title { font-weight: 650; font-size: 15px; margin: 10px 4px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .tile-sub { color: var(--text-2); font-size: 13px; margin: 1px 4px 0; font-variant-numeric: tabular-nums; }
 .add-tile .cover { display: grid; place-items: center; background: rgba(255,255,255,.04); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.14); }
@@ -201,6 +197,10 @@ img { display: block; }
 .ring .label small { display: block; font-size: 11px; font-weight: 600; color: var(--text-2); letter-spacing: .02em; margin-top: 4px; }
 .mini-ring { width: 40px; height: 40px; border-radius: 50%; background: rgba(0,0,0,.6); display: grid; place-items: center; }
 .mini-ring .label { font-size: 11px; }
+.mini-ring.plat { width: 52px; height: 52px; }
+.mini-ring.plat .bar { stroke: var(--ok); filter: drop-shadow(0 0 3px rgba(52,199,89,.55)); }
+.mini-ring.plat .track { stroke: rgba(52,199,89,.2); }
+.plat-ico { display: block; width: 24px; height: 24px; background: url(../icons/grades/platinum-hd.png) center/contain no-repeat; filter: drop-shadow(0 1px 2px rgba(0,0,0,.5)); }
 
 /* ---------- Game hero ---------- */
 .hero { position: relative; display: grid; grid-template-columns: auto 1fr; gap: 18px; align-items: center; padding: 18px; margin: 4px 0 14px; }

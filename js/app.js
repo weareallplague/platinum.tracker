@@ -230,8 +230,9 @@ function renderHome() {
         const s = gameStats(g);
         return `<button class="game-tile pressable" data-go="${g.id}">
           <div class="cover">${cover(g)}
-            ${s.platDone ? `<div class="plat-badge">${icon('trophy')} Platyna</div>` : ''}
-            <div class="ring-badge mini-ring">${ring(s.pct, 36, 4, `${Math.round(s.pct * 100)}`, 'rg-' + g.id)}</div>
+            ${s.platDone
+              ? `<div class="ring-badge mini-ring plat" aria-label="Platyna zdobyta">${ring(1, 46, 4, '<span class="plat-ico"></span>', 'rg-' + g.id)}</div>`
+              : `<div class="ring-badge mini-ring">${ring(s.pct, 36, 4, `${Math.round(s.pct * 100)}`, 'rg-' + g.id)}</div>`}
           </div>
           <div class="tile-title">${esc(g.title)}</div>
           <div class="tile-sub">${s.done}/${s.total} trofeów · ${Math.round(s.pct * 100)}%</div>
