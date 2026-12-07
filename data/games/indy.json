@@ -517,7 +517,7 @@
    "icon": "icons/indy/22.jpg",
    "hidden": true,
    "guide": [
-    "50 starożytnych reliktów. Są potrzebne też do łamigłówki w Sekretnym skarbcu po fabule (a ta do trofeum „Archiwista”).",
+    "50 starożytnych reliktów. Są potrzebne też do łamigłówki w Sekretnym skarbcu (Secret Vault) po fabule (a ta do trofeum „Archiwista”).",
     "Lokacje w poradniku PowerPyx „Indiana Jones and the Great Circle Collectible Walkthrough” (osobne strony dla Watykanu, Gizy i Sukhothai)."
    ],
    "steps": [
@@ -824,7 +824,7 @@
    "desc": "Odwiedź ponownie lokację.",
    "icon": "icons/indy/44.jpg",
    "guide": [
-    "Dziennik › Podróże: wybierz odwiedzoną lokację i naciśnij kwadrat. Dostępne od dotarcia do Watykanu."
+    "Dziennik › Podróże (Travels): wybierz odwiedzoną lokację i naciśnij kwadrat. Dostępne od dotarcia do Watykanu."
    ]
   },
   {

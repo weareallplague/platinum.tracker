@@ -3,7 +3,7 @@
    Vanilla JS, no build step.
    ============================================================ */
 
-const VERSION = '1.2.0';
+const VERSION = '1.3.0';
 const LS_STATE = 'pt.state.v1';     // progress entries {key: {v, t}}
 const LS_PREFS = 'pt.prefs.v1';     // device-local prefs (sync url/token etc.)
 const DEFAULT_THEME = { a: '#7c8cff', b: '#c56bff', c: '#3fe0d0' };

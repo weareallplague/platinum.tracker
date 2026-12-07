@@ -1,0 +1,888 @@
+{
+ "title": "Marvel's Spider-Man Remastered",
+ "short": "Spider-Man",
+ "platform": "PS5",
+ "cover": "covers/spidey.jpg",
+ "theme": {
+  "a": "#e04848",
+  "b": "#4a74d9",
+  "c": "#f0f0f0"
+ },
+ "cats": {
+  "story": "Fabuła i bossowie",
+  "side": "Misje i wyzwania",
+  "crime": "Bazy i przestępstwa",
+  "collect": "Znajdźki",
+  "misc": "Różne"
+ },
+ "meta": [
+  {
+   "k": "Trofea",
+   "v": "51"
+  },
+  {
+   "k": "Czas",
+   "v": "~25 h"
+  },
+  {
+   "k": "Trudność",
+   "v": "2,5/10"
+  },
+  {
+   "k": "Przegapialne",
+   "v": "0"
+  },
+  {
+   "k": "Online",
+   "v": "Nie"
+  }
+ ],
+ "note": "Poradnik oparty na PowerPyx (Marvel's Spider-Man Trophy Guide, lista identyczna w Remastered). Polskie nazwy, opisy i ikony z wersji na PC. Wersja PC nie ma platyny, więc polska nazwa platyny jest nieoficjalna. Bez trofeów DLC The City That Never Sleeps.",
+ "roadmap": [
+  {
+   "title": "Etap 1 · Fabuła",
+   "body": "Przejdź fabułę na dowolnym poziomie, przy okazji robiąc aktywności, które się odblokowują. Aktywuj wieże nasłuchowe. Nie wydawaj żetonów wyzwań i baz na ulepszenia."
+  },
+  {
+   "title": "Etap 2 · 100% dzielnic",
+   "body": "Po fabule: plecaki, punkty orientacyjne, bazy (z dodatkowymi celami), stacje badawcze, Black Cat, gołębie, wyzwania Taskmastera (celuj w środkowy poziom), misje poboczne i przestępstwa."
+  },
+  {
+   "title": "Etap 3 · Sprzątanie",
+   "body": "Ręczny zapis → 15 ulepszeń gadżetów → wczytaj → wszystkie kostiumy. Projekty w laboratorium, grób Bena, szczyt wieżowca Avengers, triki w powietrzu, powitania."
+  }
+ ],
+ "id": "spidey",
+ "trophies": [
+  {
+   "id": "platinum",
+   "name": "Bądź kimś więcej",
+   "nameEn": "Be Greater",
+   "grade": "platinum",
+   "cat": "story",
+   "desc": "Zdobądź wszystkie pozostałe trofea.",
+   "icon": "icons/spidey/0.jpg",
+   "guide": [
+    "Platyna za pozostałe 50 trofeów gry podstawowej — dodatki The City That Never Sleeps nie są potrzebne.",
+    "Nic nie jest przegapialne, poziom trudności bez znaczenia. Po fabule masz swobodną grę i dokańczasz wszystko na 100%.",
+    {
+     "warn": "Nie wydawaj żetonów wyzwań i baz na ulepszenia gadżetów i modyfikacje, dopóki nie stać cię na wszystkie kostiumy. Potem: ręczny zapis → kup 15 ulepszeń (trofeum) → wczytaj zapis → kup kostiumy."
+    }
+   ]
+  },
+  {
+   "id": "superior-spider-man",
+   "name": "Najlepszy Spider-Man",
+   "nameEn": "Superior Spider-Man",
+   "grade": "gold",
+   "cat": "misc",
+   "desc": "Odblokuj wszystkie umiejętności",
+   "icon": "icons/spidey/1.jpg",
+   "guide": [
+    "Odblokuj wszystkie 33 umiejętności — punkty wystarczą dopiero na maksymalnym poziomie 50. Wpadnie w drodze do 100%.",
+    {
+     "tip": "Modyfikacja kostiumu Combat Analyser (tania, wcześnie dostępna) daje dodatkowe PD za eliminacje."
+    }
+   ]
+  },
+  {
+   "id": "i-heart-manhattan",
+   "name": "Kocham Manhattan",
+   "nameEn": "I Heart Manhattan",
+   "grade": "gold",
+   "cat": "side",
+   "desc": "Ukończ wszystkie dzielnice w 100%",
+   "icon": "icons/spidey/2.jpg",
+   "guide": [
+    "Ukończ 100% we wszystkich 9 dzielnicach — 358 aktywności w 15 kategoriach. Postęp widać na mapie przy każdej dzielnicy.",
+    "Wszystko pojawi się na mapie po aktywacji wież nasłuchowych w danej dzielnicy — poradnik znajdźek nie jest potrzebny. Większość typów odblokowuje się wraz z fabułą; po fabule jest swobodna gra.",
+    {
+     "warn": "Stacje badawcze muszą mieć zielony znacznik na mapie — same zielone strzałki (szybka podróż) oznaczają tylko odwiedzenie."
+    }
+   ],
+   "steps": [
+    {
+     "id": "fd",
+     "t": "Financial District"
+    },
+    {
+     "id": "ct",
+     "t": "Chinatown"
+    },
+    {
+     "id": "gw",
+     "t": "Greenwich"
+    },
+    {
+     "id": "hk",
+     "t": "Hell's Kitchen"
+    },
+    {
+     "id": "mt",
+     "t": "Midtown"
+    },
+    {
+     "id": "uws",
+     "t": "Upper West Side"
+    },
+    {
+     "id": "cp",
+     "t": "Central Park"
+    },
+    {
+     "id": "ues",
+     "t": "Upper East Side"
+    },
+    {
+     "id": "hl",
+     "t": "Harlem"
+    }
+   ]
+  },
+  {
+   "id": "master-of-masters",
+   "name": "Mistrz mistrzów",
+   "nameEn": "Master of Masters",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Pokonaj Taskmastera",
+   "icon": "icons/spidey/3.jpg",
+   "hidden": true,
+   "guide": [
+    "Ukończ wszystkie 16 wyzwań Taskmastera (wystarczy najniższy wynik) — wtedy pojawi się i stoczy z tobą walkę. Przegrasz — zrób dowolne wyzwanie ponownie, a wróci."
+   ]
+  },
+  {
+   "id": "backpacker",
+   "name": "Włóczykij",
+   "nameEn": "Backpacker",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Zbierz wszystkie plecaki",
+   "icon": "icons/spidey/4.jpg",
+   "guide": [
+    "55 plecaków — podnosisz je trójkątem.",
+    "Wszystko pojawi się na mapie po aktywacji wież nasłuchowych w danej dzielnicy — poradnik znajdźek nie jest potrzebny. Większość typów odblokowuje się wraz z fabułą; po fabule jest swobodna gra."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Plecaki",
+     "n": 55
+    }
+   ]
+  },
+  {
+   "id": "cat-prints",
+   "name": "Kocim śladem",
+   "nameEn": "Cat Prints",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Śledź Black Cat",
+   "icon": "icons/spidey/5.jpg",
+   "guide": [
+    "11 kryjówek Black Cat — sfotografuj ukryte figurki kota, a potem ukończ misję „Cat's Cradle”. Jedyna podchwytliwa znajdźka — przyda się poradnik PowerPyx z lokacjami.",
+    "Wszystko pojawi się na mapie po aktywacji wież nasłuchowych w danej dzielnicy — poradnik znajdźek nie jest potrzebny. Większość typów odblokowuje się wraz z fabułą; po fabule jest swobodna gra."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Kryjówki Black Cat",
+     "n": 11
+    }
+   ]
+  },
+  {
+   "id": "inner-sanctuary",
+   "name": "Wewnętrzne sanktuarium",
+   "nameEn": "Inner Sanctuary",
+   "grade": "silver",
+   "cat": "crime",
+   "desc": "Zlikwiduj wszystkie magazyny Demonów",
+   "icon": "icons/spidey/6.jpg",
+   "hidden": true,
+   "guide": [
+    "5 magazynów Demonów — pokonaj wszystkich wrogów.",
+    "Wszystko pojawi się na mapie po aktywacji wież nasłuchowych w danej dzielnicy — poradnik znajdźek nie jest potrzebny. Większość typów odblokowuje się wraz z fabułą; po fabule jest swobodna gra."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Magazyny",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "all-the-king-s-men",
+   "name": "Wszyscy ludzie króla",
+   "nameEn": "All the King's Men",
+   "grade": "silver",
+   "cat": "crime",
+   "desc": "Zlikwiduj wszystkie kryjówki Fiska",
+   "icon": "icons/spidey/7.jpg",
+   "hidden": true,
+   "guide": [
+    "6 kryjówek Fiska — pokonaj wszystkich wrogów.",
+    "Wszystko pojawi się na mapie po aktywacji wież nasłuchowych w danej dzielnicy — poradnik znajdźek nie jest potrzebny. Większość typów odblokowuje się wraz z fabułą; po fabule jest swobodna gra."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Kryjówki Fiska",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "id": "mercenary-tactics",
+   "name": "Taktyka najemnika",
+   "nameEn": "Mercenary Tactics",
+   "grade": "silver",
+   "cat": "crime",
+   "desc": "Zlikwiduj wszystkie posterunki Sable",
+   "icon": "icons/spidey/8.jpg",
+   "hidden": true,
+   "guide": [
+    "4 posterunki Sable — pokonaj wszystkich wrogów.",
+    "Wszystko pojawi się na mapie po aktywacji wież nasłuchowych w danej dzielnicy — poradnik znajdźek nie jest potrzebny. Większość typów odblokowuje się wraz z fabułą; po fabule jest swobodna gra."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Posterunki Sable",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "back-in-the-slammer",
+   "name": "Powrót do paki",
+   "nameEn": "Back in the Slammer",
+   "grade": "silver",
+   "cat": "crime",
+   "desc": "Zlikwiduj wszystkie obozy więźniów",
+   "icon": "icons/spidey/9.jpg",
+   "hidden": true,
+   "guide": [
+    "4 obozy więźniów — pokonaj wszystkich wrogów.",
+    "Wszystko pojawi się na mapie po aktywacji wież nasłuchowych w danej dzielnicy — poradnik znajdźek nie jest potrzebny. Większość typów odblokowuje się wraz z fabułą; po fabule jest swobodna gra."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Obozy więźniów",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "neighbourhood-watch",
+   "name": "Straż sąsiedzka",
+   "nameEn": "Neighbourhood Watch",
+   "grade": "silver",
+   "cat": "crime",
+   "desc": "Ukróć wszystkie przestępstwa frakcji w dzielnicy",
+   "icon": "icons/spidey/10.jpg",
+   "guide": [
+    "Ukończ po 5 przestępstw każdego rodzaju w jednej dzielnicy. Wpadnie w drodze do 100% (łącznie 165 przestępstw, pojawiają się losowo)."
+   ]
+  },
+  {
+   "id": "a-suit-for-all-seasons",
+   "name": "Kostium na każdą okazję",
+   "nameEn": "A Suit For All Seasons",
+   "grade": "silver",
+   "cat": "misc",
+   "desc": "Kup wszystkie kostiumy",
+   "icon": "icons/spidey/11.jpg",
+   "guide": [
+    "Kup 23 z 27 kostiumów — nie trzeba: Undies (100% dzielnic), Homemade (wszystkie plecaki), Anti-Ock (koniec fabuły), Dark (Black Cat). Wszystkie odblokujesz w drodze do 100%.",
+    "Łącznie potrzeba żetonów: 16 plecaków, 60 przestępstw, 33 baz, 15 punktów orientacyjnych, 16 badań, 39 wyzwań.",
+    {
+     "tip": "W wyzwaniach Taskmastera celuj w poziom środkowy (3 żetony za wyzwanie), żeby nie brakło żetonów wyzwań."
+    }
+   ]
+  },
+  {
+   "id": "schooled",
+   "name": "Przeszkolenie",
+   "nameEn": "Schooled",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ wszystkie misje ze skażonymi studentami",
+   "icon": "icons/spidey/12.jpg",
+   "hidden": true,
+   "guide": [
+    "5 misji z zaginionymi studentami od Phillipa Changa na ESU (Greenwich), dostępne od aktu 2 po misji „Spider-Hack”. Masz tylko zdjęcie miejsca — nie ma znacznika. Lokacje w poradnikach PowerPyx do każdej misji."
+   ],
+   "steps": [
+    {
+     "id": "m1",
+     "t": "College Buddies"
+    },
+    {
+     "id": "m2",
+     "t": "Tick Tock"
+    },
+    {
+     "id": "m3",
+     "t": "Over His Head"
+    },
+    {
+     "id": "m4",
+     "t": "A Matter of Debate"
+    },
+    {
+     "id": "m5",
+     "t": "Home Team Advantage"
+    }
+   ]
+  },
+  {
+   "id": "amazing-coverage",
+   "name": "Doskonały zasięg",
+   "nameEn": "Amazing Coverage",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Aktywuj wszystkie wieże nasłuchowe",
+   "icon": "icons/spidey/13.jpg",
+   "guide": [
+    "Aktywuj wieże nasłuchowe we wszystkich dzielnicach — pojawiają się na mapie po pierwszych misjach i odkrywają resztę znajdźek."
+   ]
+  },
+  {
+   "id": "short-fuse",
+   "name": "Krótki lont",
+   "nameEn": "Short Fuse",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Osiągnij poziom Imponujący lub wyższy w wyzwaniu bombowym Taskmastera",
+   "icon": "icons/spidey/14.jpg",
+   "hidden": true,
+   "guide": [
+    "Zdobądź co najmniej poziom „Imponujący” (Spectacular — środkowy z trzech) w dowolnym wyzwaniu typu: bomby (rzuć bombę L1 + R1 i strzelaj w nią siecią R1). Wyzwania Taskmastera odblokowuje misja aktu 3 „Streets of Poison”. Wymagania są łagodne, a wyzwania można powtarzać."
+   ]
+  },
+  {
+   "id": "fists-of-fury",
+   "name": "Wściekłe pięści pająka",
+   "nameEn": "Fists of Fury",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Osiągnij poziom Imponujący lub wyższy w wyzwaniu walki Taskmastera",
+   "icon": "icons/spidey/15.jpg",
+   "hidden": true,
+   "guide": [
+    "Zdobądź co najmniej poziom „Imponujący” (Spectacular — środkowy z trzech) w dowolnym wyzwaniu typu: walka. Wyzwania Taskmastera odblokowuje misja aktu 3 „Streets of Poison”. Wymagania są łagodne, a wyzwania można powtarzać."
+   ]
+  },
+  {
+   "id": "ninja",
+   "name": "Ninja",
+   "nameEn": "Ninja",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Osiągnij poziom Imponujący lub wyższy w wyzwaniu skradania się Taskmastera",
+   "icon": "icons/spidey/16.jpg",
+   "hidden": true,
+   "guide": [
+    "Zdobądź co najmniej poziom „Imponujący” (Spectacular — środkowy z trzech) w dowolnym wyzwaniu typu: skradanie. Wyzwania Taskmastera odblokowuje misja aktu 3 „Streets of Poison”. Wymagania są łagodne, a wyzwania można powtarzać."
+   ]
+  },
+  {
+   "id": "spy-hunter",
+   "name": "Łowca szpiegów",
+   "nameEn": "Spy Hunter",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Osiągnij poziom Imponujący lub wyższy w wyzwaniu drona Taskmastera",
+   "icon": "icons/spidey/17.jpg",
+   "hidden": true,
+   "guide": [
+    "Zdobądź co najmniej poziom „Imponujący” (Spectacular — środkowy z trzech) w dowolnym wyzwaniu typu: dron (przelatuj przez niebieskie bramki). Wyzwania Taskmastera odblokowuje misja aktu 3 „Streets of Poison”. Wymagania są łagodne, a wyzwania można powtarzać."
+   ]
+  },
+  {
+   "id": "challenge-finder",
+   "name": "Głód wyzwań",
+   "nameEn": "Challenge Finder",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Ukończ raz każde wyzwanie Taskmastera w mieście",
+   "icon": "icons/spidey/18.jpg",
+   "hidden": true,
+   "guide": [
+    "16 wyzwań Taskmastera — każde ukończ choć raz.",
+    "Wszystko pojawi się na mapie po aktywacji wież nasłuchowych w danej dzielnicy — poradnik znajdźek nie jest potrzebny. Większość typów odblokowuje się wraz z fabułą; po fabule jest swobodna gra."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Wyzwania",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "id": "r-d",
+   "name": "Badania i rozwój",
+   "nameEn": "R&D",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Ukończ wszystkie stacje badawcze",
+   "icon": "icons/spidey/19.jpg",
+   "guide": [
+    "17 stacji badawczych — mini-zadania. Ostatnia (Upper West Side) odblokowuje się po pozostałych.",
+    "Wszystko pojawi się na mapie po aktywacji wież nasłuchowych w danej dzielnicy — poradnik znajdźek nie jest potrzebny. Większość typów odblokowuje się wraz z fabułą; po fabule jest swobodna gra."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Stacje badawcze",
+     "n": 17
+    }
+   ]
+  },
+  {
+   "id": "demons-emerge",
+   "name": "Wejście Demonów",
+   "nameEn": "Demons Emerge",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ akt 1.",
+   "icon": "icons/spidey/20.jpg",
+   "hidden": true,
+   "guide": [
+    "Automatycznie za fabułę — po misji „And the Award Goes to…”."
+   ]
+  },
+  {
+   "id": "the-six-assemble",
+   "name": "Powstanie Sinister Six",
+   "nameEn": "The Six Assemble",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ akt 2.",
+   "icon": "icons/spidey/21.jpg",
+   "hidden": true,
+   "guide": [
+    "Automatycznie za fabułę — po misji „Out of the Frying Pan…”."
+   ]
+  },
+  {
+   "id": "end-game",
+   "name": "Decydująca rozgrywka",
+   "nameEn": "End Game",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ akt 3.",
+   "icon": "icons/spidey/22.jpg",
+   "hidden": true,
+   "guide": [
+    "Automatycznie za fabułę — po misji „Pax in Bello”."
+   ]
+  },
+  {
+   "id": "science-ftw",
+   "name": "Nauka rządzi!",
+   "nameEn": "Science FTW!",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Stwórz 15 ulepszeń",
+   "icon": "icons/spidey/23.jpg",
+   "guide": [
+    "Stwórz 15 ulepszeń gadżetów (modyfikacje kostiumu się nie liczą): Touchpad › Gadżety. Zrób ręczny zapis, kup 15 ulepszeń, wczytaj zapis — żetony wrócą na kostiumy."
+   ]
+  },
+  {
+   "id": "knocking-down-kingpin",
+   "name": "Upadek Kingpina",
+   "nameEn": "Knocking Down Kingpin",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Pokonaj Fiska",
+   "icon": "icons/spidey/24.jpg",
+   "hidden": true,
+   "guide": [
+    "Pierwszy boss (Fisk), nie do przegapienia. Zniszcz wieżyczki (L1 + R1), potem ogłuszaj Fiska siecią i rób kombinacje; najpierw pokonaj jego ludzi."
+   ]
+  },
+  {
+   "id": "staying-positive",
+   "name": "Pozytywna energia",
+   "nameEn": "Staying Positive",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Pokonaj Li",
+   "icon": "icons/spidey/25.jpg",
+   "hidden": true,
+   "guide": [
+    "Trzecia, ostatnia walka z Li w akcie 3. Unikaj (kółko), aż się zmęczy, potem atakuj przy podpowiedzi trójkąta. Tak samo z jego demonem."
+   ]
+  },
+  {
+   "id": "grounded",
+   "name": "Uziemieni",
+   "nameEn": "Grounded",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Pokonaj Electro i Vulture'a",
+   "icon": "icons/spidey/26.jpg",
+   "hidden": true,
+   "guide": [
+    "Czwarty boss, w powietrzu. Electro: ogłuszaj siecią, niszcz generatory. Vulture: unik i kontra trójkątem."
+   ]
+  },
+  {
+   "id": "sting-and-smash",
+   "name": "Pięścią i żądłem",
+   "nameEn": "Sting and Smash",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Pokonaj Scorpiona i Rhino",
+   "icon": "icons/spidey/27.jpg",
+   "hidden": true,
+   "guide": [
+    "Piąty boss. Rhino: niech szarżuje w kontenery, potem ściągnij na niego obiekty (L1 + R1). Najpierw wykończ Scorpiona — ma mało zdrowia."
+   ]
+  },
+  {
+   "id": "tombstone-takedown",
+   "name": "Bladość nie radość",
+   "nameEn": "Tombstone Takedown",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Pokonaj Tombstone'a",
+   "icon": "icons/spidey/28.jpg",
+   "hidden": true,
+   "guide": [
+    "Opcjonalny boss na końcu 3 misji pobocznych: „Tombstone: On the Move” (start przed laboratorium Octavius Industries w Greenwich), „What's He Building in There…”, „Let's Get Ready To…”."
+   ],
+   "steps": [
+    {
+     "id": "m1",
+     "t": "On the Move"
+    },
+    {
+     "id": "m2",
+     "t": "What's He Building in There…"
+    },
+    {
+     "id": "m3",
+     "t": "Let's Get Ready To…"
+    },
+    {
+     "id": "boss",
+     "t": "Walka z Tombstone'em"
+    }
+   ]
+  },
+  {
+   "id": "shock-and-awe",
+   "name": "Szok i zgroza",
+   "nameEn": "Shock and Awe",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Pokonaj Shockera",
+   "icon": "icons/spidey/29.jpg",
+   "hidden": true,
+   "guide": [
+    "Drugi boss (Shocker), nie do przegapienia. Unikaj, aż użyje ataku obszarowego — wtedy tarcza znika: rzuć obiekt (L1 + R1) i atakuj."
+   ]
+  },
+  {
+   "id": "wing-it",
+   "name": "Pająk na wysokości",
+   "nameEn": "Wing It",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Przemieszczaj się nad dachami w mieście",
+   "icon": "icons/spidey/30.jpg",
+   "hidden": true,
+   "guide": [
+    "Faktycznie: spłosz 500 stad gołębi podczas bujania się po mieście. Wpada samo, zwykle jako jedno z pierwszych trofeów."
+   ]
+  },
+  {
+   "id": "king-of-swing",
+   "name": "Rozbujanie",
+   "nameEn": "King of Swing",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Ukończ test poruszania się na poziomie 1.",
+   "icon": "icons/spidey/31.jpg",
+   "guide": [
+    "Touchpad › Testy (Benchmarks): podnieś dowolny test poruszania się (niebieska ikona) z poziomu 1 na 2. Wpada samo."
+   ]
+  },
+  {
+   "id": "and-stay-down",
+   "name": "I nie wstawaj!",
+   "nameEn": "And Stay Down!",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Ukończ test walki na poziomie 1.",
+   "icon": "icons/spidey/32.jpg",
+   "guide": [
+    "Touchpad › Testy: podnieś dowolny test walki (zielona pięść) z poziomu 1 na 2. Wpada samo."
+   ]
+  },
+  {
+   "id": "pigeon-hunter",
+   "name": "Łowca gołębi",
+   "nameEn": "Pigeon Hunter",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Złap wszystkie gołębie Howarda",
+   "icon": "icons/spidey/33.jpg",
+   "hidden": true,
+   "guide": [
+    "12 gołębi Howarda — najpierw misja „Helping Howard” w Chinatown. Leć za gołębiem i złap go (L1 + R1)."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Gołębie",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "id": "hug-it-out",
+   "name": "Uścisk na zgodę",
+   "nameEn": "Hug It Out",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zderz ze sobą 10 par wrogów za pomocą pułapek",
+   "icon": "icons/spidey/34.jpg",
+   "hidden": true,
+   "guide": [
+    "Miny-pułapki odblokowuje misja aktu 2 „Dual Purpose”. Strzel miną w wroga stojącego twarzą do drugiego, żeby się zderzyli. Farm: kryjówka Fiska w Harlemie + „Wczytaj punkt kontrolny”."
+   ]
+  },
+  {
+   "id": "friendly-neighbourhood-spider-man",
+   "name": "Miły Spider-Man z sąsiedztwa",
+   "nameEn": "Friendly Neighbourhood Spider-Man",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Ukończ wszystkie misje poboczne",
+   "icon": "icons/spidey/35.jpg",
+   "guide": [
+    "16 misji pobocznych — część odblokowuje się w łańcuchach.",
+    "Wszystko pojawi się na mapie po aktywacji wież nasłuchowych w danej dzielnicy — poradnik znajdźek nie jest potrzebny. Większość typów odblokowuje się wraz z fabułą; po fabule jest swobodna gra."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Misje poboczne",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "id": "the-scientific-method",
+   "name": "Metoda naukowa",
+   "nameEn": "The Scientific Method",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Stwórz pierwsze ulepszenie",
+   "icon": "icons/spidey/36.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Nauka rządzi!”."
+   ]
+  },
+  {
+   "id": "spider-sensible",
+   "name": "Nieuchwytny jak pająk",
+   "nameEn": "Spider-Sensible",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Wykonaj idealny unik 10 razy",
+   "icon": "icons/spidey/37.jpg",
+   "guide": [
+    "Kup umiejętność Perfect Dodge (drzewko Defender) i 10 razy naciśnij kółko dokładnie, gdy zmysł pająka zmieni kolor na niebieski."
+   ]
+  },
+  {
+   "id": "overdrive",
+   "name": "Najwyższy bieg",
+   "nameEn": "Overdrive",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Dokonaj 10. zatrzymań pojazdu",
+   "icon": "icons/spidey/38.jpg",
+   "guide": [
+    "Zatrzymaj 10 uciekających aut w pościgach z przestępstw: wskocz na auto (trójkąt), pokonaj gangsterów, a po kierowcy szybko naciśnij kwadrat. Wpada przy 165 przestępstwach do 100%."
+   ]
+  },
+  {
+   "id": "with-great-power",
+   "name": "Z wielką mocą...",
+   "nameEn": "With Great Power...",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Odwiedź grób Bena Parkera",
+   "icon": "icons/spidey/39.jpg",
+   "hidden": true,
+   "guide": [
+    "Grób Bena Parkera na cmentarzu w północno-zachodnim rogu Harlemu — podejdź i naciśnij R3."
+   ]
+  },
+  {
+   "id": "hero-for-higher",
+   "name": "Chwała na wysokości",
+   "nameEn": "Hero for Higher",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Przysiądź na szczycie Wieżowca Avengers",
+   "icon": "icons/spidey/40.jpg",
+   "guide": [
+    "Wieżowiec Avengers (Upper East Side, wielkie „A”) — usiądź na czerwonych światłach na samym szczycie. Najpierw aktywuj wieżę nasłuchową w Upper East Side."
+   ]
+  },
+  {
+   "id": "sightseeing",
+   "name": "Zwiedzanie",
+   "nameEn": "Sightseeing",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Sfotografuj wszystkie kultowe miejsca na mapie",
+   "icon": "icons/spidey/41.jpg",
+   "guide": [
+    "47 punktów orientacyjnych — strzałka w górę wyciąga aparat, L2 celuje, R1 robi zdjęcie.",
+    "Wszystko pojawi się na mapie po aktywacji wież nasłuchowych w danej dzielnicy — poradnik znajdźek nie jest potrzebny. Większość typów odblokowuje się wraz z fabułą; po fabule jest swobodna gra."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Punkty orientacyjne",
+     "n": 47
+    }
+   ]
+  },
+  {
+   "id": "born-to-ride",
+   "name": "Miłośnik komunikacji miejskiej",
+   "nameEn": "Born to Ride",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Przejedź się metrem 5 razy",
+   "icon": "icons/spidey/42.jpg",
+   "guide": [
+    "Użyj 5 razy szybkiej podróży (metro) — może być 5 razy w to samo miejsce."
+   ]
+  },
+  {
+   "id": "sticky-and-tricky",
+   "name": "Szpaner",
+   "nameEn": "Sticky and Tricky",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Wykonaj przed lądowaniem sekwencję 4. różnych sztuczek",
+   "icon": "icons/spidey/43.jpg",
+   "guide": [
+    "Kup umiejętność Air Tricks (drzewko Webslinger), skocz z wysokiego budynku i wykonaj 4 różne triki przed lądowaniem."
+   ]
+  },
+  {
+   "id": "snappy-dresser",
+   "name": "Elegant",
+   "nameEn": "Snappy Dresser",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Załóż 5 nowych kostiumów Spider-Mana",
+   "icon": "icons/spidey/44.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Kostium na każdą okazję”."
+   ]
+  },
+  {
+   "id": "arachnophobia",
+   "name": "Arachnofobia",
+   "nameEn": "Arachnophobia",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Wykonaj 75 cichych eliminacji",
+   "icon": "icons/spidey/45.jpg",
+   "guide": [
+    "75 cichych eliminacji (z daleka trójkątem lub z góry kwadratem). Wpada samo przy bazach i wyzwaniach skradania."
+   ]
+  },
+  {
+   "id": "lost-and-found",
+   "name": "Zgubione, znalezione",
+   "nameEn": "Lost and Found",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zbierz 5 plecaków",
+   "icon": "icons/spidey/46.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Włóczykij”."
+   ]
+  },
+  {
+   "id": "spider-man-about-town",
+   "name": "Pająk salonowy",
+   "nameEn": "Spider-Man About Town",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Przywitaj się z 10. mieszkańcami",
+   "icon": "icons/spidey/47.jpg",
+   "guide": [
+    "Przechodząc obok cywilów, naciśnij kwadrat, żeby się przywitać — 10 osób."
+   ]
+  },
+  {
+   "id": "cat-s-out-of-the-bag",
+   "name": "Kot w worku",
+   "nameEn": "Cat's Out of the Bag",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Znajdź i weź znajdźkę związaną z Black Cat",
+   "icon": "icons/spidey/48.jpg",
+   "guide": [
+    "Automatycznie za fabułę — po misji „Stakeout”."
+   ]
+  },
+  {
+   "id": "a-bit-of-a-fixer-upper",
+   "name": "Złota rączka",
+   "nameEn": "A Bit of a Fixer-Upper",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Ukończ wszystkie opcjonalne projekty w laboratorium",
+   "icon": "icons/spidey/49.jpg",
+   "hidden": true,
+   "guide": [
+    "Laboratorium Octavius Industries (Greenwich): 10 projektów spektrografu (po lewej) i 10 projektów obwodów (po prawej). Odblokowują się z fabułą, po niej wszystkie dostępne."
+   ],
+   "steps": [
+    {
+     "id": "spec",
+     "t": "Spektrograf",
+     "n": 10
+    },
+    {
+     "id": "circ",
+     "t": "Obwody",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "ace-the-base",
+   "name": "Pozamiatane",
+   "nameEn": "Ace the Base",
+   "grade": "bronze",
+   "cat": "crime",
+   "desc": "Ukończ wszystkie cele w bazie",
+   "icon": "icons/spidey/50.jpg",
+   "guide": [
+    "Wykonaj oba dodatkowe cele w jednej bazie (widać je po najechaniu na bazę na mapie) przed pokonaniem wszystkich wrogów. Bazy można powtarzać — wybierz łatwe cele."
+   ]
+  }
+ ]
+}
