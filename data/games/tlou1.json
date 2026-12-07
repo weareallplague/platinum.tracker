@@ -1,0 +1,550 @@
+{
+ "title": "The Last of Us Part I",
+ "short": "TLOU Part I",
+ "platform": "PS5",
+ "cover": "covers/tlou1.jpg",
+ "theme": {
+  "a": "#9bc06b",
+  "b": "#e0a050",
+  "c": "#6fb3a8"
+ },
+ "cats": {
+  "story": "Fabuła i sytuacyjne",
+  "collect": "Znajdźki"
+ },
+ "meta": [
+  {
+   "k": "Trofea",
+   "v": "29"
+  },
+  {
+   "k": "Czas",
+   "v": "15–25 h"
+  },
+  {
+   "k": "Trudność",
+   "v": "2/10"
+  },
+  {
+   "k": "Przegapialne",
+   "v": "0"
+  },
+  {
+   "k": "Online",
+   "v": "Nie"
+  }
+ ],
+ "note": "Poradnik oparty na PowerPyx (The Last of Us PS5 Remake Trophy Guide). Oficjalne polskie nazwy, opisy i ikony z wersji gry na PC. Nazwy rozdziałów po angielsku. Left Behind jest częścią listy i platyny.",
+ "roadmap": [
+  {
+   "title": "Etap 1 · Gra podstawowa",
+   "body": "Przejdź grę na dowolnym poziomie (może być „Bardzo lekki”), zbierając znajdźki z poradnikiem. Ulepsz do końca jedną broń (rewolwer najtaniej), zachowuj noże na zamknięte drzwi, rób trofea sytuacyjne w rozdziałach z checklist."
+  },
+  {
+   "title": "Etap 2 · Left Behind",
+   "body": "Przejdź dodatek z menu głównego: znajdźki, rozmowy, cegły, automat Jak X przed „The Turning”, QTE z Czarnym Kłem, pistolety wodne i zarażony kontra łowca."
+  },
+  {
+   "title": "Etap 3 · Sprzątanie",
+   "body": "Wybór rozdziału dla pominiętych znajdźek, Wybór starcia dla broni białej i rzemiosła. Po wczytaniu rozdziału wróć do najdalszego punktu autozapisem."
+  }
+ ],
+ "id": "tlou1",
+ "trophies": [
+  {
+   "id": "platinum",
+   "name": "To wszystko jest po coś",
+   "nameEn": "It can’t be for nothing",
+   "grade": "platinum",
+   "cat": "story",
+   "desc": "Zdobądź wszystkie trofea.",
+   "icon": "icons/tlou1/0.jpg",
+   "guide": [
+    "Platyna za pozostałe 28 trofeów — gra podstawowa i Left Behind (dodatek jest w tej samej liście).",
+    "Nic nie jest przegapialne — wszystko zrobisz przez Wybór rozdziału. Poziom trudności nie ma znaczenia (można grać na „Bardzo lekkim”).",
+    {
+     "warn": "Po wczytaniu rozdziału z Wyboru rozdziałów późniejsze rozdziały się blokują. Wróć do najdalszego punktu, wczytując autozapis kopii zapasowej albo własny ręczny zapis."
+    }
+   ]
+  },
+  {
+   "id": "no-matter-what",
+   "name": "Za wszelką cenę",
+   "nameEn": "No Matter What",
+   "grade": "gold",
+   "cat": "story",
+   "desc": "Ukończ Part I.",
+   "icon": "icons/tlou1/1.jpg",
+   "guide": [
+    "Ukończ grę podstawową na dowolnym poziomie trudności. Opcje dostępności mogą mocno ułatwić walkę."
+   ]
+  },
+  {
+   "id": "don-t-go",
+   "name": "Nie odchodź",
+   "nameEn": "Don't Go",
+   "grade": "gold",
+   "cat": "story",
+   "desc": "Ukończ dodatek „Left Behind”.",
+   "icon": "icons/tlou1/2.jpg",
+   "guide": [
+    "Ukończ Left Behind (z menu głównego) na dowolnym poziomie trudności."
+   ]
+  },
+  {
+   "id": "look-for-the-light",
+   "name": "Podążaj za światłem",
+   "nameEn": "Look for the Light",
+   "grade": "gold",
+   "cat": "collect",
+   "desc": "Znajdź wszystkie medaliony Świetlików.",
+   "icon": "icons/tlou1/3.jpg",
+   "guide": [
+    "30 medalionów Świetlików w grze podstawowej. Niektóre wiszą wysoko — trzeba je zestrzelić.",
+    "Lokacje w poradniku PowerPyx „The Last of Us Part 1 Remake – All-In-One Collectible Guide”. Pominięte znajdźki zbierzesz przez Wybór rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Medaliony Świetlików",
+     "n": 30
+    }
+   ]
+  },
+  {
+   "id": "endure-and-survive",
+   "name": "Wytrzymać i przetrwać",
+   "nameEn": "Endure and Survive",
+   "grade": "gold",
+   "cat": "collect",
+   "desc": "Zbierz wszystkie komiksy.",
+   "icon": "icons/tlou1/4.jpg",
+   "guide": [
+    "13 komiksów w grze podstawowej.",
+    "Lokacje w poradniku PowerPyx „The Last of Us Part 1 Remake – All-In-One Collectible Guide”. Pominięte znajdźki zbierzesz przez Wybór rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Komiksy",
+     "n": 13
+    }
+   ]
+  },
+  {
+   "id": "chronicles",
+   "name": "Kroniki",
+   "nameEn": "Chronicles",
+   "grade": "gold",
+   "cat": "collect",
+   "desc": "Znajdź wszystkie notatki i artefakty.",
+   "icon": "icons/tlou1/5.jpg",
+   "guide": [
+    "97 notatek i artefaktów w grze podstawowej i Left Behind (część wpada automatycznie w fabule).",
+    "Lokacje w poradniku PowerPyx „The Last of Us Part 1 Remake – All-In-One Collectible Guide”. Pominięte znajdźki zbierzesz przez Wybór rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Artefakty",
+     "n": 97
+    }
+   ]
+  },
+  {
+   "id": "getting-to-know-you",
+   "name": "Poznajmy się bliżej",
+   "nameEn": "Getting to Know You",
+   "grade": "gold",
+   "cat": "collect",
+   "desc": "Wysłuchaj wszystkich opcjonalnych rozmów.",
+   "icon": "icons/tlou1/6.jpg",
+   "guide": [
+    "54 opcjonalne rozmowy w grze i Left Behind — uruchamiasz je, podchodząc do obiektów lub postaci (ikona dymka).",
+    "Lokacje w poradniku PowerPyx „The Last of Us Part 1 Remake – All-In-One Collectible Guide”. Pominięte znajdźki zbierzesz przez Wybór rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Opcjonalne rozmowy",
+     "n": 54
+    }
+   ]
+  },
+  {
+   "id": "that-s-all-i-got",
+   "name": "Więcej nie znam",
+   "nameEn": "That's All I Got",
+   "grade": "gold",
+   "cat": "collect",
+   "desc": "Wysłuchaj wszystkich żartów Ellie.",
+   "icon": "icons/tlou1/7.jpg",
+   "guide": [
+    "6 zestawów żartów Ellie (w grze i Left Behind). Zwykle trzeba coś przygotować i poczekać, aż Ellie zacznie.",
+    {
+     "tip": "Licznik trofeum pokazuje 3 zamiast 6 i aktualizuje się dopiero przy ostatnich trzech. W Wyborze rozdziału żarty są liczone jako opcjonalne rozmowy."
+    },
+    "Lokacje w poradniku PowerPyx „The Last of Us Part 1 Remake – All-In-One Collectible Guide”. Pominięte znajdźki zbierzesz przez Wybór rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Zestawy żartów",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "id": "something-to-fight-for",
+   "name": "Coś, o co warto walczyć",
+   "nameEn": "Something to Fight For",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Znajdź wszystkie podręczniki szkoleniowe.",
+   "icon": "icons/tlou1/8.jpg",
+   "guide": [
+    "12 podręczników szkoleniowych — dają ulepszenia (np. mocniejsze ulepszenia broni białej, szybsze leczenie).",
+    "Lokacje w poradniku PowerPyx „The Last of Us Part 1 Remake – All-In-One Collectible Guide”. Pominięte znajdźki zbierzesz przez Wybór rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Podręczniki",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "id": "combat-ready",
+   "name": "Gotowość bojowa",
+   "nameEn": "Combat Ready",
+   "grade": "silver",
+   "cat": "misc",
+   "desc": "Dokonaj pełnego ulepszenia jednej broni.",
+   "icon": "icons/tlou1/9.jpg",
+   "guide": [
+    "Ulepsz do końca jedną broń przy warsztacie. Najtaniej rewolwer — 155 części. Wyższe poziomy wymagają narzędzi warsztatowych. Nie rozdrabniaj części na wszystkie bronie."
+   ]
+  },
+  {
+   "id": "master-of-unlocking",
+   "name": "Mistrz otwierania",
+   "nameEn": "Master of Unlocking",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Otwórz wszystkie zamknięte drzwi ostrzem.",
+   "icon": "icons/tlou1/10.jpg",
+   "guide": [
+    "13 drzwi zamkniętych na ostrze — otwierasz je nożem (zużywa go). Zawsze miej przy sobie choć jeden nóż — w środku są zapasy i znajdźki.",
+    "Lokacje w poradniku PowerPyx „The Last of Us Part 1 Remake – All-In-One Collectible Guide”. Pominięte znajdźki zbierzesz przez Wybór rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Otwarte drzwi",
+     "n": 13
+    }
+   ]
+  },
+  {
+   "id": "prepared-for-the-worst",
+   "name": "Gotowi na najgorsze",
+   "nameEn": "Prepared For the Worst",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Znajdź wszystkie warsztaty.",
+   "icon": "icons/tlou1/11.jpg",
+   "guide": [
+    "11 warsztatów — wystarczy z nich skorzystać, nie trzeba nic ulepszać.",
+    "Lokacje w poradniku PowerPyx „The Last of Us Part 1 Remake – All-In-One Collectible Guide”. Pominięte znajdźki zbierzesz przez Wybór rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Warsztaty",
+     "n": 11
+    }
+   ]
+  },
+  {
+   "id": "sticky-fingers",
+   "name": "Lepkie ręce",
+   "nameEn": "Sticky Fingers",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Otwórz wszystkie sejfy.",
+   "icon": "icons/tlou1/12.jpg",
+   "guide": [
+    "4 sejfy — szyfr zwykle jest na notatce w pobliżu. Zabierz zawartość, żeby sejf się zaliczył.",
+    "Lokacje w poradniku PowerPyx „The Last of Us Part 1 Remake – All-In-One Collectible Guide”. Pominięte znajdźki zbierzesz przez Wybór rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Sejfy",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "sharpest-tool-in-the-shed",
+   "name": "Żądza narzędzi",
+   "nameEn": "Sharpest Tool in the Shed",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Znajdź wszystkie narzędzia warsztatowe.",
+   "icon": "icons/tlou1/13.jpg",
+   "guide": [
+    "5 narzędzi warsztatowych (czerwone skrzynki z narzędziami).",
+    {
+     "warn": "Jako jedyna znajdźka NIE są pokazywane w Wyborze rozdziału — odhaczaj je tutaj."
+    },
+    "Lokacje w poradniku PowerPyx „The Last of Us Part 1 Remake – All-In-One Collectible Guide”. Pominięte znajdźki zbierzesz przez Wybór rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Narzędzia warsztatowe",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "build-em-up-break-em-down",
+   "name": "Twórz i zużywaj",
+   "nameEn": "Build Em Up, Break Em Down",
+   "grade": "silver",
+   "cat": "misc",
+   "desc": "Ulepsz, a później zniszcz każdy rodzaj broni białej.",
+   "icon": "icons/tlou1/14.jpg",
+   "guide": [
+    "Od Miasteczka Billa możesz ulepszać broń białą (taśma + ostrze). Ulepsz każdy typ i zużyj ulepszenie, zabijając wrogów. Ostre bronie pojawiają się później.",
+    {
+     "tip": "Po fabule najszybciej przez Wybór starcia: Pittsburgh – Hotel Rooms (deska, kij, rura i materiały na miejscu)."
+    }
+   ],
+   "steps": [
+    {
+     "id": "plank",
+     "t": "Deska 2×4"
+    },
+    {
+     "id": "bat",
+     "t": "Kij baseballowy"
+    },
+    {
+     "id": "pipe",
+     "t": "Rura ołowiana"
+    },
+    {
+     "id": "hatchet",
+     "t": "Toporek"
+    },
+    {
+     "id": "machete",
+     "t": "Maczeta"
+    }
+   ]
+  },
+  {
+   "id": "fallen-firefly",
+   "name": "Poległy Świetlik",
+   "nameEn": "Fallen Firefly",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znajdź medalion Świetlików.",
+   "icon": "icons/tlou1/15.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Podążaj za światłem”."
+   ]
+  },
+  {
+   "id": "self-help",
+   "name": "Samopomoc",
+   "nameEn": "Self-Help",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znajdź jeden podręcznik szkoleniowy.",
+   "icon": "icons/tlou1/16.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Coś, o co warto walczyć”."
+   ]
+  },
+  {
+   "id": "savage-starlight-fan",
+   "name": "Amatorka komiksów",
+   "nameEn": "Savage Starlight Fan",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znajdź komiks.",
+   "icon": "icons/tlou1/17.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Wytrzymać i przetrwać”."
+   ]
+  },
+  {
+   "id": "geared-up",
+   "name": "Pełne wyposażenie",
+   "nameEn": "Geared Up",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Stwórz wszystkie możliwe przedmioty.",
+   "icon": "icons/tlou1/18.jpg",
+   "guide": [
+    "Wytwórz każdy z 6 przedmiotów — wszystkie dostępne od Pittsburgha. Żeby nie tracić materiałów: wytwórz i zrestartuj punkt kontrolny."
+   ],
+   "steps": [
+    {
+     "id": "kit",
+     "t": "Apteczka",
+     "d": "Alkohol + szmata"
+    },
+    {
+     "id": "molotov",
+     "t": "Koktajl Mołotowa",
+     "d": "Alkohol + szmata"
+    },
+    {
+     "id": "shiv",
+     "t": "Nóż",
+     "d": "Taśma + ostrze"
+    },
+    {
+     "id": "melee",
+     "t": "Ulepszenie broni białej",
+     "d": "Taśma + ostrze + broń"
+    },
+    {
+     "id": "bomb",
+     "t": "Bomba",
+     "d": "Materiał wybuchowy + ostrze"
+    },
+    {
+     "id": "smoke",
+     "t": "Bomba dymna",
+     "d": "Cukier + materiał wybuchowy"
+    }
+   ]
+  },
+  {
+   "id": "in-memoriam",
+   "name": "Ku pamięci",
+   "nameEn": "In Memoriam",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Podnieś notatkę Franka, kiedy zostanie wyrzucona.",
+   "icon": "icons/tlou1/19.jpg",
+   "guide": [
+    "Rozdział „Bill's Town” – „High School Escape”: w domu z samochodem na końcu rozdziału weź notatkę z tylnego pokoju i daj ją Billowi. Wyrzuci ją — podnieś ją z ziemi."
+   ]
+  },
+  {
+   "id": "lights-out",
+   "name": "Ciemność",
+   "nameEn": "Lights Out",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Skradając się, wyłącz generator zasilający reflektory w Pittsburghu.",
+   "icon": "icons/tlou1/20.jpg",
+   "guide": [
+    "„Pittsburgh” – „Escape the City”: przy posterunku łowców zabij po cichu pierwszego strażnika (Henry weźmie drugiego), przemknij za barierkami zgodnie z ruchem wskazówek zegara, omijając reflektor, i wyłącz generator. Zauważą cię — zrestartuj punkt kontrolny."
+   ]
+  },
+  {
+   "id": "waterlogged",
+   "name": "Mokry klimat",
+   "nameEn": "Waterlogged",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Płyń z Henrym i Samem przez ścieki na prowizorycznej tratwie.",
+   "icon": "icons/tlou1/21.jpg",
+   "guide": [
+    "„The Suburbs” – „Sewers”: gdy Ellie uruchomi generator, szybko podpłyń i wskocz na platformę z Henrym i Samem, zanim odjedzie. Spóźnisz się — restart punktu."
+   ]
+  },
+  {
+   "id": "left-hanging",
+   "name": "Bez reakcji",
+   "nameEn": "Left Hanging",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Nie zareaguj, gdy Ellie dobrze się spisze.",
+   "icon": "icons/tlou1/22.jpg",
+   "guide": [
+    "„Tommy's Dam” – „Hydroelectric Dam”: po podniesieniu wrót Ellie poprosi o przybicie piątki — zignoruj ją i idź dalej."
+   ]
+  },
+  {
+   "id": "who-s-a-good-boy",
+   "name": "Dobry piesek",
+   "nameEn": "Who's A Good Boy?",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Pogłaskaj Buckleya.",
+   "icon": "icons/tlou1/23.jpg",
+   "guide": [
+    "„Tommy's Dam” – „Hydroelectric Dam”: podczas zwiedzania tamy, tuż przed wejściem do budynku, pogłaszcz psa Buckleya."
+   ]
+  },
+  {
+   "id": "nobody-s-perfect",
+   "name": "Nikt nie jest doskonały",
+   "nameEn": "Nobody's Perfect",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Zagraj w grę „Jak X\" w dodatku „Left Behind”.",
+   "icon": "icons/tlou1/24.jpg",
+   "guide": [
+    "Left Behind, „Fun and Games”: w salonie gier Raja's Arcade podejdź do automatu Jak X (z tyłu po lewej) PRZED automatem „The Turning”."
+   ]
+  },
+  {
+   "id": "brick-master",
+   "name": "Mistrzyni miotania cegieł",
+   "nameEn": "Brick Master",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Wygraj zawody w rzucaniu cegłami.",
+   "icon": "icons/tlou1/25.jpg",
+   "guide": [
+    "Left Behind, „Mallrats”: po sklepie z Halloween wybij cegłami wszystkie 7 szyb czerwonego auta, zanim Riley zbije 7 w niebieskim. Celuj spokojnie, idź wokół auta. Riley mówi, że ma ostatnią szybę — restart punktu."
+   ]
+  },
+  {
+   "id": "angel-knives",
+   "name": "Angel Knives",
+   "nameEn": "Angel Knives",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Pokonaj Czarnego Kła i nie daj się trafić.",
+   "icon": "icons/tlou1/26.jpg",
+   "guide": [
+    "Left Behind, „Fun and Games”: automat „The Turning” — sekwencja QTE z Czarnym Kłem. Nie spiesz się; trafiony — restart punktu."
+   ]
+  },
+  {
+   "id": "skillz",
+   "name": "Skillsy",
+   "nameEn": "Skillz",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Wygraj potyczkę na pistolety wodne.",
+   "icon": "icons/tlou1/27.jpg",
+   "guide": [
+    "Left Behind, „Fun and Games”: wygraj 2 z 3 rund bitwy na pistolety wodne z Riley. Ładuj pistolet, skradaj się (najlepiej za regałami od startu) i strzelaj od razu, gdy ją zobaczysz."
+   ]
+  },
+  {
+   "id": "live-bait",
+   "name": "Żywa przynęta",
+   "nameEn": "Live Bait",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Użyj cegieł lub butelek, aby sprowokować zarażonego do zaatakowania człowieka.",
+   "icon": "icons/tlou1/28.jpg",
+   "guide": [
+    "Left Behind, „The Enemy of My Enemy”: po szybach wentylacyjnych z półki rzuć cegłę/butelkę między zarażonych a łowców. Zarażony musi zabić łowcę — jeśli łowcy wybiją wszystkich, restart punktu."
+   ]
+  }
+ ]
+}
