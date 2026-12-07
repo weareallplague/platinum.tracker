@@ -3,7 +3,7 @@
    Vanilla JS, no build step.
    ============================================================ */
 
-const VERSION = '1.1.0';
+const VERSION = '1.2.0';
 const LS_STATE = 'pt.state.v1';     // progress entries {key: {v, t}}
 const LS_PREFS = 'pt.prefs.v1';     // device-local prefs (sync url/token etc.)
 const DEFAULT_THEME = { a: '#7c8cff', b: '#c56bff', c: '#3fe0d0' };
@@ -352,7 +352,7 @@ function renderChips(g) {
     const d = trophyDone(g, t);
     if (ui.filter === 'all' || (ui.filter === 'done' ? d : !d)) { counts[t.cat] = (counts[t.cat] || 0) + 1; counts.all = (counts.all || 0) + 1; }
   });
-  $('#chips').innerHTML = Object.entries(CATS)
+  $('#chips').innerHTML = Object.entries({ ...CATS, ...(g.cats || {}) })
     .filter(([k]) => k === 'all' || g.trophies.some((t) => t.cat === k))
     .map(([k, v]) => `<button class="chip ${ui.cat === k ? 'on' : ''}" data-c="${k}">${v}<span class="n">${counts[k] || 0}</span></button>`).join('');
   $$('#chips .chip').forEach((c) => c.onclick = () => { ui.cat = c.dataset.c; haptic(); renderChips(g); renderList(g, true); });

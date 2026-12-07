@@ -1,0 +1,2032 @@
+{
+ "id": "yotei",
+ "title": "Ghost of Yōtei",
+ "short": "Ghost of Yōtei",
+ "platform": "PS5",
+ "cover": "covers/yotei.jpg",
+ "theme": {
+  "a": "#f2b33d",
+  "b": "#d6453a",
+  "c": "#e9e1cc"
+ },
+ "cats": {
+  "side": "Opowieści",
+  "activity": "Walka i minigry",
+  "collect": "Znajdźki"
+ },
+ "meta": [
+  {
+   "k": "Trofea",
+   "v": "54"
+  },
+  {
+   "k": "Czas",
+   "v": "50–70 h"
+  },
+  {
+   "k": "Trudność",
+   "v": "3/10"
+  },
+  {
+   "k": "Przegapialne",
+   "v": "0"
+  },
+  {
+   "k": "Online",
+   "v": "Nie"
+  }
+ ],
+ "note": "Poradnik oparty na PowerPyx (Ghost of Yotei Trophy Guide & Roadmap i poradnikach do znajdźek). Polskie nazwy i opisy trofeów oficjalne (za PPE.pl); nazwy miejsc, opowieści i przedmiotów po angielsku, jak w poradnikach. Ikony trofeów oficjalne. Poziom trudności nie wpływa na trofea, nic nie jest przegapialne.",
+ "roadmap": [
+  {
+   "title": "Etap 1 · Fabuła (10+ h)",
+   "body": "Przejdź główną fabułę — możesz na najłatwiejszym poziomie. Po drodze rób opowieści poboczne z danego regionu (dają bronie i zbroje). Dialogi nie mają znaczenia. Nic nie jest przegapialne, po fabule zostaje swobodna eksploracja."
+  },
+  {
+   "title": "Etap 2 · Opowieści poboczne (10 h)",
+   "body": "Opowieści senseiów (yari, kusarigama, odachi, bomby, kunai, pistolet), mityczne (Takezo, zbroje) i poboczne potrzebne do trofeów — wszystkie są w checklistach tutaj. Zrób je przed zleceniami i znajdźkami, żeby mieć komplet broni i zbroi."
+  },
+  {
+   "title": "Etap 3 · Zlecenia (10 h)",
+   "body": "31 zleceń. Gra nie pokazuje dokładnego miejsca ani listy ukończonych — odhaczaj je tutaj. Pamiętaj, żeby po każdym wrócić do Kojiro po nagrodę."
+  },
+  {
+   "title": "Etap 4 · Znajdźki i obozy (20 h)",
+   "body": "Najpierw 8 pieśni na shamisen (prowadzą do reszty), załóż Robes for Sitturaynu i włącz w Dostępności „Wind Gust Camera”. Potem: pudełka, wyjątkowe miejsca, relikwiarze, lisie nory + maska, wilcze jamy, sumi-e, bambusy, kapliczki, źródła, 30 ołtarzy i 22 obozy. Nie potrzeba przedmiotów Ajnów ani Filarów Poległych."
+  },
+  {
+   "title": "Etap 5 · Sprzątanie (1 h)",
+   "body": "Pozostałe trofea bojowe (pistolet w prowokacji, kusarigama, klif, rozbrojenie, pożar, wilk). Po wyczyszczeniu mapy wrogów znajdziesz przy głównym wejściu do Benten Port (Oshima Coast) i w losowych spotkaniach."
+  }
+ ],
+ "trophies": [
+  {
+   "id": "platinum",
+   "name": "Legendarna onryō",
+   "nameEn": "Legendary Onryō",
+   "grade": "platinum",
+   "cat": "story",
+   "desc": "Zdobądź wszystkie trofea.",
+   "guide": [
+    "Platyna po zdobyciu pozostałych 53 trofeów. DLC (Legends, Echoes of Sekigahara, Most Wanted) nie są potrzebne.",
+    "Nic nie jest przegapialne, a po fabule możesz dalej swobodnie zwiedzać Ezo. Poziom trudności nie ma znaczenia — możesz grać na „Swobodnym” i włączyć wszystkie ułatwienia dostępności."
+   ],
+   "icon": "icons/yotei/0.png"
+  },
+  {
+   "id": "snake",
+   "name": "Wąż",
+   "nameEn": "The Snake",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Wykreśl pierwsze imię ze swojej szarfy.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Wpada w Prologu — to twoje pierwsze trofeum."
+   ],
+   "icon": "icons/yotei/1.png"
+  },
+  {
+   "id": "oni",
+   "name": "Oni",
+   "nameEn": "The Oni",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ugaś ogień okrutnego przywódcy.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Po głównej opowieści „The Oni”."
+   ],
+   "hidden": true,
+   "icon": "icons/yotei/2.png"
+  },
+  {
+   "id": "kitsune",
+   "name": "Kitsune",
+   "nameEn": "The Kitsune",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Poślij szefa szpiegów Saito z powrotem do cienia.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Po głównej opowieści „The Kitsune”."
+   ],
+   "hidden": true,
+   "icon": "icons/yotei/3.png"
+  },
+  {
+   "id": "dragon",
+   "name": "Smok",
+   "nameEn": "The Dragon",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Zgładź pierworodnego ulubieńca.",
+   "guide": [
+    "Fabularne, nie do przegapienia. W głównej opowieści „The Saito Brothers”, po walce z bossem Smokiem."
+   ],
+   "hidden": true,
+   "icon": "icons/yotei/4.png"
+  },
+  {
+   "id": "spider",
+   "name": "Pająk",
+   "nameEn": "The Spider",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Pokonaj syna tyrana.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Po głównej opowieści „Call of the Hunt”, gdy drugi raz pokonasz Pająka."
+   ],
+   "hidden": true,
+   "icon": "icons/yotei/5.png"
+  },
+  {
+   "id": "onryo-rests",
+   "name": "Odpoczynek onryō",
+   "nameEn": "The Onryō Rests",
+   "grade": "gold",
+   "cat": "story",
+   "desc": "Dostrzeż przyszłość po zakończeniu łowów.",
+   "guide": [
+    "Fabularne, nie do przegapienia. Po ukończeniu głównej fabuły."
+   ],
+   "hidden": true,
+   "icon": "icons/yotei/6.png"
+  },
+  {
+   "id": "mask",
+   "name": "Kobieta w masce",
+   "nameEn": "The Woman Behind the Mask",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Okaż litość córce karczmarki.",
+   "guide": [
+    "Fabularne, nie do przegapienia. W głównej opowieści „The Kitsune” (rozdział „The Tale of the Kitsune”), po celu „Skomponuj pieśń”."
+   ],
+   "hidden": true,
+   "icon": "icons/yotei/7.png"
+  },
+  {
+   "id": "twin-wolves",
+   "name": "Bliźniacze wilki",
+   "nameEn": "Twin Wolves",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Spotkaj się z duchem przeszłości.",
+   "guide": [
+    "Fabularne, nie do przegapienia. W głównej opowieści „The Oni”."
+   ],
+   "hidden": true,
+   "icon": "icons/yotei/8.png"
+  },
+  {
+   "id": "wrath",
+   "name": "Gniew onryō",
+   "nameEn": "Wrath of the Onryō",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ponownie przeżyj Noc Płonącego Drzewa.",
+   "guide": [
+    "Fabularne, nie do przegapienia. W głównej opowieści „The Saito Brothers”, po pierwszej walce z Pająkiem."
+   ],
+   "hidden": true,
+   "icon": "icons/yotei/9.png"
+  },
+  {
+   "id": "yari",
+   "name": "Droga yari",
+   "nameEn": "Way of the Yari",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Pomóż senseiowi Takahashiemu obronić dojo.",
+   "guide": [
+    "Trzy opowieści senseia, jedna po drugiej. Dają też włócznię yari (potrzebna do „Ryby na włóczni” i „Sayonary”)."
+   ],
+   "steps": [
+    {
+     "id": "y1",
+     "t": "„The Way of the Yari”",
+     "d": "Równina Ishikari (Ishikari Plain) → wyspa Modaiwa."
+    },
+    {
+     "id": "y2",
+     "t": "„The Path of the Yari”",
+     "d": "Startuje sama po poprzedniej."
+    },
+    {
+     "id": "y3",
+     "t": "„The Yari's Fury”",
+     "d": "Ishikari Plain → White Deer Woodlands → dojo senseia Takahashiego."
+    }
+   ],
+   "icon": "icons/yotei/10.png"
+  },
+  {
+   "id": "kusarigama",
+   "name": "Droga kusarigamy",
+   "nameEn": "Way of the Kusarigama",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Pomóż mistrzowi Enomoto stawić czoło jego wnukowi.",
+   "guide": [
+    "Trzy opowieści senseia. Pierwsza daje kusarigamę (potrzebna do „Sowiego szponu”)."
+   ],
+   "steps": [
+    {
+     "id": "k1",
+     "t": "„The Way of the Kusarigama”",
+     "d": "Północ Grzbietu Teshio (Teshio Ridge) → Owl Mountain."
+    },
+    {
+     "id": "k2",
+     "t": "„The Path of the Kusarigama”",
+     "d": "Startuje sama po poprzedniej."
+    },
+    {
+     "id": "k3",
+     "t": "„The Kusarigama's Shame”",
+     "d": "Północ Teshio Ridge → dojo mistrza Enomoto."
+    }
+   ],
+   "icon": "icons/yotei/11.png"
+  },
+  {
+   "id": "odachi",
+   "name": "Droga odachi",
+   "nameEn": "Way of the Odachi",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Pomóż obronić dojo mistrza Yoshidy w ostatniej bitwie.",
+   "guide": [
+    "Dwie opowieści senseia."
+   ],
+   "steps": [
+    {
+     "id": "o1",
+     "t": "„The Path of the Odachi”",
+     "d": "Startuje sama w głównej opowieści „The Saito Brothers”."
+    },
+    {
+     "id": "o2",
+     "t": "„The Odachi's Redemption”",
+     "d": "Pasmo Tokachi (Tokachi Range) → Horosaru Falls → dojo mistrza Yoshidy."
+    }
+   ],
+   "icon": "icons/yotei/12.png"
+  },
+  {
+   "id": "storm-blade",
+   "name": "Od ducha dla ducha",
+   "nameEn": "From One Ghost to Another",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Zdobądź ostrze legendarnego bohatera.",
+   "guide": [
+    "Ukończ opowieść poboczną „The Storm Blade”. Zaczyna się, gdy podejdziesz do Zapomnianej Kapliczki (Forgotten Shrine) w południowo-zachodnim rogu Wybrzeża Oshimy (Oshima Coast)."
+   ],
+   "icon": "icons/yotei/13.png"
+  },
+  {
+   "id": "sitturaynu",
+   "name": "Sitturaynu",
+   "nameEn": "Sitturaynu",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Zjedz posiłek z huci.",
+   "guide": [
+    "Dwie opowieści poboczne w Dziczy Nayoro (Nayoro Wilds). Pierwsza daje też zbroję „Robes for Sitturaynu”, która prowadzi złotym ptakiem do pieśni na shamisen i obrazów sumi-e — bardzo przydatna przy znajdźkach."
+   ],
+   "steps": [
+    {
+     "id": "s1",
+     "t": "„The Heart of an Ainu”",
+     "d": "Husko Kotan — porozmawiaj z huci (pojawi się na mapie po dotarciu do regionu)."
+    },
+    {
+     "id": "s2",
+     "t": "„The Load We Bear”",
+     "d": "Startuje po poprzedniej."
+    }
+   ],
+   "icon": "icons/yotei/14.png"
+  },
+  {
+   "id": "ku-e-shinok",
+   "name": "Chwila wytchnienia",
+   "nameEn": "A Moment to Breathe",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Uzyskaj doskonały wynik w ku-e-shinok.",
+   "guide": [
+    "Minigra łucznicza: Yotei Grasslands → Golden Foothills → Ainu Hunting Grounds. Porozmawiaj z dziewczynką, przytrzymaj touchpad (retrospekcja), pogadaj z mężczyznami i idź za Jubeiem.",
+    "Masz 6 strzał na 6 obręczy — nie możesz spudłować ani razu. Trzy obręcze stoją w miejscu. Czwartą toczy dziecko z tyłu po prawej — strzelaj, gdy minie kłodę. Piąta jest rzucana przez dziecko na środku (najtrudniejsza): celuj w środek obręczy w najwyższym punkcie lotu, nie z wyprzedzeniem. Szóstą toczy dziecko po lewej.",
+    {
+     "tip": "Nieudane? Spróbuj ponownie, rozmawiając z mężczyzną w teraźniejszości. Może pomóc wyłączenie wspomagania celowania (Ustawienia → Aim Assist)."
+    }
+   ],
+   "icon": "icons/yotei/15.png"
+  },
+  {
+   "id": "unrivaled",
+   "name": "Niezrównana",
+   "nameEn": "Unrivaled",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Pokonaj Niezrównanego Takezo na szczycie góry Yōtei.",
+   "guide": [
+    "Dwie opowieści mityczne."
+   ],
+   "steps": [
+    {
+     "id": "u1",
+     "t": "„Takezo the Unrivalled”",
+     "d": "Startuje po ukończeniu dowolnego z 5 Drzew Pojedynków (Dueling Trees)."
+    },
+    {
+     "id": "u2",
+     "t": "„The Five Teachings”",
+     "d": "Startuje sama po poprzedniej — walka na szczycie Yōtei."
+    }
+   ],
+   "icon": "icons/yotei/16.png"
+  },
+  {
+   "id": "kunai",
+   "name": "Obrończyni z kunai",
+   "nameEn": "Kunai Defender",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Pomóż Hanie ochronić jej farmy.",
+   "guide": [
+    "Opowieść senseia „The Winter Farms” — startuje na farmie Hany w północno-zachodniej części Teshio Ridge. Daje kunai (do „Szybkiego dobywania”)."
+   ],
+   "icon": "icons/yotei/17.png"
+  },
+  {
+   "id": "bombs",
+   "name": "Sianie spustoszenia",
+   "nameEn": "Gift for Destruction",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Pomóż Inie odeprzeć Łupieżców Oni.",
+   "guide": [
+    "Dwie opowieści senseia. Pierwsza daje bomby (do „Celu i strzału”)."
+   ],
+   "steps": [
+    {
+     "id": "b1",
+     "t": "„The Bomb Maker”",
+     "d": "Ishikari Plain → Otaru Hills — podejdź do wytwórczyni bomb."
+    },
+    {
+     "id": "b2",
+     "t": "„Fight Fire With Fire”",
+     "d": "Ishikari Plain → Ishikari Fork → Bear Rock — rzuć bombę zapalającą na ziemię."
+    }
+   ],
+   "icon": "icons/yotei/18.png"
+  },
+  {
+   "id": "horse",
+   "name": "Imię dla przyjaciela",
+   "nameEn": "Naming a Friend",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wybierz imię dla swojego konia.",
+   "guide": [
+    "Opowieść poboczna „Old Trails” — Yotei Grasslands → Shikotsu Woods → Old Stables (zaczyna się, gdy podejdziesz do stajni)."
+   ],
+   "icon": "icons/yotei/19.png"
+  },
+  {
+   "id": "from-hip",
+   "name": "Z biodra",
+   "nameEn": "From the Hip",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Sparuj atak pistoletem w trakcie prowokacji.",
+   "guide": [
+    "Prowokacja (Standoff) to pojedynek na start walki — przytrzymaj i puść przycisk, gdy wróg rusza do ataku."
+   ],
+   "steps": [
+    {
+     "id": "p1",
+     "t": "Pistolet Tanzutsu",
+     "d": "Opowieść senseia „Guns and Consequences” (Oshima Coast).",
+     "x": true
+    },
+    {
+     "id": "p2",
+     "t": "Umiejętności przy Ołtarzu Zadumy",
+     "d": "Revenge → Attacks → Standoff Streak, potem Standoff Unlock: Pistol.",
+     "x": true
+    },
+    {
+     "id": "p3",
+     "t": "Parowanie pistoletem w prowokacji",
+     "d": "Pierwszy wróg: przytrzymaj i puść. Drugi: naciśnij raz. Trzeci: strzał z pistoletu. Dobre miejsce: grupa przed zamkiem Ishikari albo dowolna grupa jeźdźców w Yotei Grasslands."
+    }
+   ],
+   "icon": "icons/yotei/20.png"
+  },
+  {
+   "id": "owl-talon",
+   "name": "Sowi szpon",
+   "nameEn": "The Owl’s Talon",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zabij wroga z daleka skrytobójstwem przy użyciu kusarigamy.",
+   "guide": [
+    "Podkradnij się od tyłu — z kilku metrów pojawi się zabójstwo kusarigamą (wymaga 1 punktu Ducha). Nie musisz mieć jej w ręku.",
+    {
+     "tip": "Nie wpada? Ustaw domyślny schemat sterowania (Ustawienia → Sterowanie). Po wyczyszczeniu mapy wrogowie stoją wciąż przy głównym wejściu do Benten Port (Oshima Coast)."
+    }
+   ],
+   "steps": [
+    {
+     "id": "ow1",
+     "t": "Kusarigama",
+     "d": "Opowieść senseia „The Way of the Kusarigama”.",
+     "x": true
+    },
+    {
+     "id": "ow2",
+     "t": "Umiejętności Ferocious Whirlwind → Lethal Talons",
+     "d": "Melee → Kusarigama, przy Ołtarzu Zadumy.",
+     "x": true
+    },
+    {
+     "id": "ow3",
+     "t": "Skrytobójstwo kusarigamą z dystansu"
+    }
+   ],
+   "icon": "icons/yotei/21.png"
+  },
+  {
+   "id": "sayonara",
+   "name": "Sayonara",
+   "nameEn": "Sayonara",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Wykonaj Uderzenie Barkiem lub Kopnięcie Tajfunu, aby zrzucić wroga z klifu, doprowadzając do jego śmierci.",
+   "guide": [
+    "Potrzebujesz jednego z dwóch: Kopnięcia Tajfunu (yari z „The Way of the Yari”, naładowany mocny atak) albo Uderzenia Barkiem (umiejętność Onryo → Survival → Shoulder Charge; przycisk ataku w biegu).",
+    "Zepchnij wroga z urwiska — musi zginąć od upadku. Pewne miejsce: Teshio Ridge → Shipwreck Shoal, droga na południe od rzeki Sarufutsu — zasadzka z łucznikiem na platformie; zwab wroga na wschodnie klify nad wodą."
+   ],
+   "icon": "icons/yotei/22.png"
+  },
+  {
+   "id": "dropped",
+   "name": "Coś ci upadło",
+   "nameEn": "You Dropped This",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Rozbrój i zabij wroga jego własną bronią.",
+   "guide": [
+    "Kup Onryo → Attacks → Disarm Counter: gdy wróg ładuje atak świecący na żółto, przytrzymaj i puść atak, żeby go rozbroić. Podnieś jego broń i rzuć nią w niego — rzut musi go zabić, więc wcześniej trochę go zrań.",
+    {
+     "tip": "Onryo's Strike też rozbraja, ale często od razu zabija słabszych wrogów — używaj go tylko na opancerzonych samurajach."
+    }
+   ],
+   "icon": "icons/yotei/23.png"
+  },
+  {
+   "id": "horror",
+   "name": "Postrach",
+   "nameEn": "The Horror",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Spraw, żeby 20 wrogów upadło ze strachu przez Wycie Onryō.",
+   "guide": [
+    "Wycie Onryō odblokujesz w głównej opowieści „The Old Inn”. Używasz go, gdy naładuje się pasek obok broni (prawy dolny róg). Sumuje się przez całą grę."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Wrogowie powaleni Wyciem",
+     "n": 20
+    }
+   ],
+   "icon": "icons/yotei/24.png"
+  },
+  {
+   "id": "wolf-bait",
+   "name": "Wilcza przynęta",
+   "nameEn": "Wolf Bait",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Użyj pustego dzbana na sake, aby doprowadzić do wilczego zabójstwa.",
+   "guide": [
+    "Ukończ 2 wilcze jamy i kup Wolf → Summon → Wolf Howl oraz Wolf Strike Summon. Potem rzucaj pustym dzbanem w wrogów — czasem pojawi się wilk i zabije cel (to losowe, może wymagać kilku prób).",
+    {
+     "tip": "Pusty dzban leży przed stajnią przy wejściu do Iwasaki Farmstead obok Benten Port (Oshima Coast) — przydatne po wyczyszczeniu mapy."
+    }
+   ],
+   "icon": "icons/yotei/25.png"
+  },
+  {
+   "id": "two-as-one",
+   "name": "Dwa w jednym",
+   "nameEn": "Two as One",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Pomyślnie ukończ prowokację lub skrytobójstwo z towarzyszem.",
+   "guide": [
+    "Praktycznie fabularne: wpada podczas prowokacji albo podwójnego skrytobójstwa z towarzyszem w misjach. Gdyby nie wpadło — zrób prowokację z wilkiem (większość wilczych jam, albo umiejętność „Wolf Standoff”)."
+   ],
+   "icon": "icons/yotei/26.png"
+  },
+  {
+   "id": "brush-fire",
+   "name": "Pożar",
+   "nameEn": "Brush Fire",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zabij wroga, podpalając trawę.",
+   "guide": [
+    "Kup łuk Hankyu u Ran w Yotei's Shadow Inn i ulepsz go raz — odblokujesz płonące strzały (rób je przy obozie). Zwab wroga w WYSOKĄ trawę (taką do skradania) i podpal ją strzałą. Najprościej przy obozach Szóstki z Yōtei."
+   ],
+   "icon": "icons/yotei/27.png"
+  },
+  {
+   "id": "sake",
+   "name": "Lot sake",
+   "nameEn": "Sake Flight",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zbierz 10 pełnych dzbanów sake.",
+   "guide": [
+    "Na początku nosisz tylko 2 dzbany — wypij sake, żeby podnieść kolejny. Pełne dzbany są prawie w każdym obozie Szóstki (zwłaszcza przy fioletowych skrzyniach)."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Pełne dzbany sake",
+     "n": 10
+    }
+   ],
+   "icon": "icons/yotei/28.png"
+  },
+  {
+   "id": "interrogate",
+   "name": "Siła perswazji",
+   "nameEn": "Very Persuasive",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Przesłuchaj 10 wrogów.",
+   "guide": [
+    "Wpadnie samo — ostatni wróg w walce bywa przesłuchiwany automatycznie, część przesłuchań jest w misjach i zleceniach."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Przesłuchani wrogowie",
+     "n": 10
+    }
+   ],
+   "icon": "icons/yotei/29.png"
+  },
+  {
+   "id": "charms",
+   "name": "Moc talizmanów",
+   "nameEn": "Charming",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Ulepsz 10 talizmanów co najmniej raz.",
+   "guide": [
+    "10 RÓŻNYCH talizmanów, każdy choć raz. Nie każdy talizman da się ulepszyć — w menu Ekwipunek → Talizmany ulepszalne mają poziom przy nazwie, a po prawej widać wyzwanie do wykonania.",
+    "Część ulepsza się sama za komplet znajdźek, resztę za drobne wyzwania bojowe — łącz je z obozami Szóstki. Proste talizmany sprzedaje też chłopiec Taro (pojawia się przy obozowiskach, często w Tokachi Range)."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Ulepszone talizmany",
+     "n": 10
+    }
+   ],
+   "icon": "icons/yotei/30.png"
+  },
+  {
+   "id": "wolf-blade",
+   "name": "Jaki ojciec, taka córka",
+   "nameEn": "Like Father, Like Daughter",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Maksymalnie ulepsz Wilcze Ostrze.",
+   "guide": [
+    "Ulepszasz w kuźni ojca w rodzinnym domu. Materiały zbierzesz po drodze w fabule — rzadkie są w fioletowych skrzyniach w obozach Szóstki."
+   ],
+   "steps": [
+    {
+     "id": "w1",
+     "t": "Ulepszenie 1",
+     "d": "20 metalu."
+    },
+    {
+     "id": "w2",
+     "t": "Ulepszenie 2",
+     "d": "20 metalu + 20 fragmentów masek Łupieżców Oni."
+    },
+    {
+     "id": "w3",
+     "t": "Ulepszenie 3",
+     "d": "20 metalu + 20 stali shinobi (wrogowie z Teshio Ridge)."
+    },
+    {
+     "id": "w4",
+     "t": "Ulepszenie 4",
+     "d": "60 metalu + 15 części broni palnej (Oshima Coast) + 15 rzadkich metali (złote złoża)."
+    }
+   ],
+   "icon": "icons/yotei/31.png"
+  },
+  {
+   "id": "vanity",
+   "name": "Tylko dla ozdoby",
+   "nameEn": "Purely Decorative",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zdobądź 30 elementów rynsztunku kosmetycznego.",
+   "guide": [
+    "Barwniki do zbroi i zestawy do broni. Barwniki kupisz u kupców w głównej karczmie każdego regionu, zestawy dają zlecenia i Filary Poległych. Wpadnie przy okazji."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Elementy kosmetyczne",
+     "n": 30
+    }
+   ],
+   "icon": "icons/yotei/32.png"
+  },
+  {
+   "id": "armor",
+   "name": "Na każdą okazję",
+   "nameEn": "For All Occasions",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Zdobądź wszystkie zbroje.",
+   "guide": [
+    "12 zbroi — 3 z fabuły, reszta z opowieści, zlecenia i znajdźek. Nic nie jest przegapialne."
+   ],
+   "steps": [
+    {
+     "id": "a1",
+     "t": "Zbroja Onryō (Onryo Armor)",
+     "d": "Startowa.",
+     "g": "Fabuła"
+    },
+    {
+     "id": "a2",
+     "t": "Strój najemniczki (Mercenary Attire)",
+     "d": "Główna opowieść „The Oni”.",
+     "g": "Fabuła"
+    },
+    {
+     "id": "a3",
+     "t": "Zbroja Dziewięciu Ogonów (Nine Tail Armor)",
+     "d": "Główna opowieść „The Kitsune”.",
+     "g": "Fabuła"
+    },
+    {
+     "id": "a4",
+     "t": "Bounty Master Armor",
+     "d": "Zlecenie: Soma the Condemned.",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "a5",
+     "t": "Zbroja Taro (Taro's Armor)",
+     "d": "Chłopiec Taro — czasem sam przychodzi do twojego obozowiska, albo znajdź go przy obozie w Shizunai Woods (południe Tokachi Range) i ugotuj mu jedzenie.",
+     "g": "Różne"
+    },
+    {
+     "id": "a6",
+     "t": "Spider Lily Armor",
+     "d": "Opowieść mityczna „The Spider Lily General”.",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "a7",
+     "t": "Dragonfly Armor",
+     "d": "Opowieść poboczna „The Dragonfly Armor”.",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "a8",
+     "t": "Armor of the Undying",
+     "d": "Opowieść mityczna „The Undying Samurai”.",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "a9",
+     "t": "Robes for Sitturaynu",
+     "d": "Opowieść poboczna „The Heart of an Ainu”.",
+     "g": "Nayoro Wilds"
+    },
+    {
+     "id": "a10",
+     "t": "Crimson Kimono",
+     "d": "Opowieść mityczna „The Crimson Kimono”.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "a11",
+     "t": "Ginji's Guard Armor",
+     "d": "Opowieść senseia „Pride Before Tea”.",
+     "g": "Oshima Coast"
+    },
+    {
+     "id": "a12",
+     "t": "Fundoshi",
+     "d": "Nagroda za wszystkie 16 gorących źródeł.",
+     "g": "Różne"
+    }
+   ],
+   "icon": "icons/yotei/33.png"
+  },
+  {
+   "id": "melee",
+   "name": "Narzędzia wojowniczki",
+   "nameEn": "Tools of a Warrior",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zdobądź każdą broń białą.",
+   "steps": [
+    {
+     "id": "m1",
+     "t": "Wilcze Ostrze (katana)",
+     "d": "Startowa.",
+     "g": "Fabuła"
+    },
+    {
+     "id": "m2",
+     "t": "Podwójne katany",
+     "d": "Główna opowieść „The Way of the Dual Katana”.",
+     "g": "Fabuła"
+    },
+    {
+     "id": "m3",
+     "t": "Odachi",
+     "d": "Główna opowieść „The Saito Brothers”.",
+     "g": "Fabuła"
+    },
+    {
+     "id": "m4",
+     "t": "Yari",
+     "d": "Opowieść senseia „The Way of the Yari”.",
+     "g": "Opowieści senseiów"
+    },
+    {
+     "id": "m5",
+     "t": "Kusarigama",
+     "d": "Opowieść senseia „The Way of the Kusarigama”.",
+     "g": "Opowieści senseiów"
+    }
+   ],
+   "icon": "icons/yotei/34.png"
+  },
+  {
+   "id": "ranged",
+   "name": "Cel i strzał",
+   "nameEn": "Take Aim",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zdobądź każdą broń dystansową.",
+   "steps": [
+    {
+     "id": "r1",
+     "t": "Hankyu (łuk średni)",
+     "d": "300 monet u Ran w Yotei's Shadow Inn (Old Inn)."
+    },
+    {
+     "id": "r2",
+     "t": "Yumi (łuk długi)",
+     "d": "2000 monet u Ran w Yotei's Shadow Inn."
+    },
+    {
+     "id": "r3",
+     "t": "Tanegashima (karabin)",
+     "d": "Fabuła — „The Saito Brothers”."
+    },
+    {
+     "id": "r4",
+     "t": "Bomby",
+     "d": "Opowieść senseia „The Bomb Maker” (Ishikari Plain)."
+    }
+   ],
+   "icon": "icons/yotei/35.png"
+  },
+  {
+   "id": "quickfire",
+   "name": "Szybkie dobywanie",
+   "nameEn": "Quick Draw",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zdobądź każdą broń podręczną.",
+   "steps": [
+    {
+     "id": "q1",
+     "t": "Płomień Oni (Oni's Flame)",
+     "d": "Fabuła — „The Oni”."
+    },
+    {
+     "id": "q2",
+     "t": "Bomba dymna",
+     "d": "Fabuła — „The Kitsune”."
+    },
+    {
+     "id": "q3",
+     "t": "Metsubushi",
+     "d": "Zlecenie: Crow Genzo (Yotei Grasslands)."
+    },
+    {
+     "id": "q4",
+     "t": "Kunai",
+     "d": "Opowieść senseia „The Winter Farms” (Teshio Ridge)."
+    },
+    {
+     "id": "q5",
+     "t": "Tanzutsu (pistolet)",
+     "d": "Opowieść senseia „Guns and Consequences” (Oshima Coast)."
+    }
+   ],
+   "icon": "icons/yotei/36.png"
+  },
+  {
+   "id": "inheritance",
+   "name": "Spadek",
+   "nameEn": "Inheritance",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zdobądź talizmany swoich rodziców ze szczytu góry Yōtei.",
+   "guide": [
+    "Wspinaczka do kapliczki „Mount Yotei Shrine” — wejście na zachodzie Yotei Grasslands, na zachód od rzeki Yotei. Dostępne zaraz po Prologu. Trofeum wpada, gdy pomodlisz się przy kapliczce na szczycie (liczy się też do „Ciało, umysł i dusza”)."
+   ],
+   "icon": "icons/yotei/37.png"
+  },
+  {
+   "id": "gifts",
+   "name": "Dary dla Ducha",
+   "nameEn": "Gifts for a Ghost",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zbierz 8 ofiar pozostawionych dla onryō.",
+   "guide": [
+    "Przy głównej karczmie każdego regionu stoi ołtarz z darami (w Yotei's Shadow Inn — na lewo od wejścia). Nowe dary pojawiają się wraz z postępem fabuły; po fabule wszystkie 8 odbierzesz przy jednym ołtarzu."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Odebrane dary",
+     "n": 8
+    }
+   ],
+   "icon": "icons/yotei/38.png"
+  },
+  {
+   "id": "puzzle-boxes",
+   "name": "Sprytna lisica",
+   "nameEn": "Trickster Fox",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Otwórz wszystkie pudełka Dziewięciu Ogonów.",
+   "guide": [
+    "12 pudełek, wszystkie w regionie Teshio Ridge: 1 przy ciele, 4 na Ołtarzach Kitsune, 7 w obozach Szóstki. Otwierasz je w Ekwipunek → Puzzle Boxes, przesuwając elementy.",
+    {
+     "tip": "Kolejność pudełek zależy od tego, w jakiej kolejności je zbierasz — pierwsze zawsze jest najprostsze („Interesting Box”). Pełne rozwiązania: PowerPyx → Nine Tails' Puzzle Box Solutions."
+    }
+   ],
+   "steps": [
+    {
+     "id": "x1",
+     "t": "Sakura Woods",
+     "d": "Przy martwym wrogu pod drewnianą konstrukcją — dokładnie tam, gdzie litera „r” w „Sakura” na mapie. Najlepiej ukryte.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "x2",
+     "t": "Ołtarz Kitsune — Sentinel Forest",
+     "d": "Między Sentinel Forest a Sakuru Woods, na płd.-wsch. od obozowiska Sentinel Forest.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "x3",
+     "t": "Ołtarz Kitsune — Shipwreck Shoal",
+     "d": "Wschodnia droga przy brzegu; ołtarz w śniegu pod skałami.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "x4",
+     "t": "Ołtarz Kitsune — Sarobetsu Forest",
+     "d": "Na mapie nad literami „su” w „Sarobetsu”.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "x5",
+     "t": "Ołtarz Kitsune — Teshio Coast",
+     "d": "Pudełko leży na ołtarzu.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "x6",
+     "t": "Obóz: Crossroads Trading Post",
+     "d": "Przed Ołtarzem Zadumy po wyczyszczeniu obozu.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "x7",
+     "t": "Obóz: Snow Drift Springs Hideout",
+     "d": "Ukryty obóz — wejście przez Snow Drift Springs Shrine (Crimson Forest).",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "x8",
+     "t": "Obóz: Snow's Blight Hideout",
+     "d": "Ukryty obóz — wejście przez Snow's Blight Shrine (płn.-zach. Teshio Ridge).",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "x9",
+     "t": "Obóz: Nakajima Ice Cave Hideout",
+     "d": "Ukryty obóz — Nakajima Ice Cave, na płn.-zach. od jeziora Sarobetsu.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "x10",
+     "t": "Obóz: Deserted Village",
+     "d": "Przed Ołtarzem Zadumy.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "x11",
+     "t": "Obóz: Soya Port",
+     "d": "Uwolnij więźnia na środku obozu i wybij wrogów.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "x12",
+     "t": "Obóz: Cape Inari Hideout",
+     "d": "Ukryty obóz — Cape Inari Shrine na najdalszej północy mapy.",
+     "g": "Teshio Ridge"
+    }
+   ],
+   "icon": "icons/yotei/39.png"
+  },
+  {
+   "id": "sumi-e",
+   "name": "Okiem artystki",
+   "nameEn": "An Artist’s Eye",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Ukończ wszystkie obrazy sumi-e.",
+   "guide": [
+    "15 obrazów w świecie (3 kolejne z opowieści pobocznych nie są potrzebne). Zbroja „Robes for Sitturaynu” prowadzi do nich złotym ptakiem."
+   ],
+   "steps": [
+    {
+     "id": "e1",
+     "t": "Careful Pincers",
+     "d": "Nagroda: Hat of Curiosity",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "e2",
+     "t": "Plum Crane",
+     "d": "Nagroda: Headband of Loss",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "e3",
+     "t": "Mount Yotei",
+     "d": "Nagroda: Headband of Yotei",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "e4",
+     "t": "Chasing Frogs",
+     "d": "Nagroda: Hat of Youth",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "e5",
+     "t": "Crashing Waves",
+     "d": "Nagroda: Headband of Defiance",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "e6",
+     "t": "Defiant Roots",
+     "d": "Nagroda: Headband of Fortitude",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "e7",
+     "t": "Chatting Crows",
+     "d": "Nagroda: Hat of Messengers",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "e8",
+     "t": "Free Skies",
+     "d": "Nagroda: Mask of Freedom",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "e9",
+     "t": "Season's Colors",
+     "d": "Nagroda: Headband of the Seasons",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "e10",
+     "t": "Peaceful Kotan",
+     "d": "Nagroda: Mask of Community",
+     "g": "Nayoro Wilds"
+    },
+    {
+     "id": "e11",
+     "t": "Drying Bark",
+     "d": "Nagroda: Headband of Tranquility",
+     "g": "Nayoro Wilds"
+    },
+    {
+     "id": "e12",
+     "t": "Frozen Moment",
+     "d": "Nagroda: Mask of Slumber",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "e13",
+     "t": "Howling Pack",
+     "d": "Nagroda: Headband of the Wild",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "e14",
+     "t": "Lost Flight",
+     "d": "Nagroda: Mask of Remembrance",
+     "g": "Oshima Coast"
+    },
+    {
+     "id": "e15",
+     "t": "Imperial Sakura",
+     "d": "Nagroda: Hat of Refinement",
+     "g": "Oshima Coast"
+    }
+   ],
+   "icon": "icons/yotei/40.png"
+  },
+  {
+   "id": "photo",
+   "name": "Pamiątka",
+   "nameEn": "Memento",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Dostosuj wygląd zdjęcia w trybie fotograficznym.",
+   "guide": [
+    "Otwórz tryb fotograficzny, zmień cokolwiek (np. przechylenie kamery, kontrast, emotkę) i zamknij tryb. Nie trzeba robić zrzutu."
+   ],
+   "icon": "icons/yotei/41.png"
+  },
+  {
+   "id": "fox-mask",
+   "name": "Strażniczka Inari",
+   "nameEn": "Guardian of Inari",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Otrzymaj maskę lisa po odwiedzeniu wszystkich lisich nor.",
+   "guide": [
+    "Przy lisiej norze idź za lisem do kapliczki Inari i pomódl się (przesuń w dół na touchpadzie).",
+    {
+     "warn": "Po 11 norach trofeum NIE wpada samo — musisz odebrać maskę lisa."
+    }
+   ],
+   "steps": [
+    {
+     "id": "f1",
+     "t": "Lake View Fox Den",
+     "d": "Charm of Uncanny Aim",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "f2",
+     "t": "Flowing Water Fox Den",
+     "d": "Charm of Assassin's Resolve",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "f3",
+     "t": "Grassy Hill Fox Den",
+     "d": "Charm of Brutal Volley",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "f4",
+     "t": "Fire Fox Fox Den",
+     "d": "Charm of Resolute Victory",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "f5",
+     "t": "Twin Path Fox Den",
+     "d": "Charm of Enduring Resolve",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "f6",
+     "t": "Warm Plains Fox Den",
+     "d": "Charm of Archer's Fortune",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "f7",
+     "t": "Whispering Fox Den",
+     "d": "Charm of Swift Reward",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "f8",
+     "t": "Clear Water Fox Den",
+     "d": "Charm of Generous Opponents",
+     "g": "Nayoro Wilds"
+    },
+    {
+     "id": "f9",
+     "t": "Winding River Fox Den",
+     "d": "Charm of Opportunity",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "f10",
+     "t": "High Wall Fox Den",
+     "d": "Charm of Lingering Shadows",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "f11",
+     "t": "Blushing Forest Fox Den",
+     "d": "Charm of the Prepared",
+     "g": "Oshima Coast"
+    },
+    {
+     "id": "mask",
+     "t": "Maska lisa — Hunting Camp Hideout",
+     "d": "Płn.-wsch. Teshio Ridge, wejście przez latarnię Sarufutsu. Obróć lisy po lewej przodem do siebie i lisy po prawej przodem do siebie, połóż małe figurki na piedestale przy drzwiach, idź za niedźwiadkiem — kobieta da ci maskę.",
+     "g": "Na koniec"
+    }
+   ],
+   "icon": "icons/yotei/42.png"
+  },
+  {
+   "id": "shamisen",
+   "name": "Jaka matka, taka córka",
+   "nameEn": "Like Mother, Like Daughter",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Opanuj wszystkie pieśni na shamisen.",
+   "guide": [
+    "Zbieraj pieśni w pierwszej kolejności — każda prowadzi wiatrem do innego typu znajdźek, co bardzo przyspiesza resztę."
+   ],
+   "steps": [
+    {
+     "id": "sh1",
+     "t": "Pieśń Atsu (Atsu's Song)",
+     "d": "Automatycznie w Prologu."
+    },
+    {
+     "id": "sh2",
+     "t": "Song of Well-Being",
+     "d": "Miejsce do ćwiczeń na shamisenie, wybrzeże w płn.-zach. Ishikari Plain. Prowadzi do gorących źródeł."
+    },
+    {
+     "id": "sh3",
+     "t": "Song of Vanity",
+     "d": "Miejsce do ćwiczeń na shamisenie na zachód od Red Crane Inn (Teshio Ridge). Prowadzi do kosmetyków."
+    },
+    {
+     "id": "sh4",
+     "t": "Song of Revenge",
+     "d": "Musician's Camp na płn. Shizunai Woods (Tokachi Range): daj ronin datek, idź za nim, rozpal ognisko i zagraj. Prowadzi do obozów Szóstki."
+    },
+    {
+     "id": "sh5",
+     "t": "Song of the Ainu",
+     "d": "Opowieści „The Soul of an Instrument” (Tokachi Range) i „A Melody of Thoughts” (Nayoro Wilds). Prowadzi do przedmiotów Ajnów."
+    },
+    {
+     "id": "sh6",
+     "t": "Song of Spirit",
+     "d": "Opowieść poboczna „Master of the Shamisen” (Yotei Grasslands). Prowadzi do bambusów."
+    },
+    {
+     "id": "sh7",
+     "t": "Song of the Wolf",
+     "d": "Po 4. wilczej jamie. Prowadzi do wilczych jam."
+    },
+    {
+     "id": "sh8",
+     "t": "Song of Shrines",
+     "d": "Losowy wędrowiec przy twoim obozowisku (często w Ishikari Plain, np. między Broken Horn Garrison a Ishikari Market). Rozbijaj obóz, śpij, przenieś się gdzie indziej, powtarzaj. Prowadzi do kapliczek."
+    }
+   ],
+   "icon": "icons/yotei/43.png"
+  },
+  {
+   "id": "wolf-dens",
+   "name": "Wilki Ezo",
+   "nameEn": "Wolves of Ezo",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Ukończ wszystkie wilcze jamy.",
+   "guide": [
+    "Zbadaj ciała przy jamie, jedź za wilkiem do obozu wrogów, wybij ich (czasem uwolnij wilki z klatek). Każda jama daje 1 umiejętność wilka.",
+    {
+     "tip": "Gracze zgłaszają, że trofeum wpada dopiero po wykupieniu wszystkich umiejętności wilka (Rozwój → Wilk). Jeśli masz 10 jam, a trofeum nie ma — sprawdź to."
+    }
+   ],
+   "steps": [
+    {
+     "id": "wd1",
+     "t": "Green Hill Wolf Den",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "wd2",
+     "t": "Great Mountain Wolf Den",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "wd3",
+     "t": "Dying Fire Wolf Den",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "wd4",
+     "t": "Old Wound Wolf Den",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "wd5",
+     "t": "Hunter's Watch Wolf Den",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "wd6",
+     "t": "Howling Fields Wolf Den",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "wd7",
+     "t": "White Scars Wolf Den",
+     "g": "Nayoro Wilds"
+    },
+    {
+     "id": "wd8",
+     "t": "Cold Lake Wolf Den",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "wd9",
+     "t": "Biting Wind Wolf Den",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "wd10",
+     "t": "Waterfall Wolf Den",
+     "g": "Oshima Coast"
+    }
+   ],
+   "icon": "icons/yotei/44.png"
+  },
+  {
+   "id": "body-mind-spirit",
+   "name": "Ciało, umysł i dusza",
+   "nameEn": "Body, Mind, and Spirit",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Przetnij wszystkie stojaki bambusowe, ukończ wszystkie wspinaczki do kapliczek i odwiedź wszystkie gorące źródła.",
+   "guide": [
+    "15 bambusów + 13 kapliczek + 16 gorących źródeł. Pieśni: Song of Spirit (bambusy), Song of Shrines (kapliczki), Song of Well-Being (źródła). Za wszystkie źródła dostajesz zbroję Fundoshi."
+   ],
+   "steps": [
+    {
+     "id": "bb1",
+     "t": "Bambus: „The Way of the Dual Katana”",
+     "g": "Bambusy · Fabuła"
+    },
+    {
+     "id": "bb2",
+     "t": "Bambus: „The Oni”",
+     "g": "Bambusy · Fabuła"
+    },
+    {
+     "id": "bb3",
+     "t": "Bambus: Home (dom rodzinny)",
+     "g": "Bambusy · Yotei Grasslands"
+    },
+    {
+     "id": "bb4",
+     "t": "Bambus: Nupur River",
+     "g": "Bambusy · Yotei Grasslands"
+    },
+    {
+     "id": "bb5",
+     "t": "Bambus: Yotei River",
+     "g": "Bambusy · Yotei Grasslands"
+    },
+    {
+     "id": "bb6",
+     "t": "Bambus: Urara",
+     "g": "Bambusy · Ishikari Plain"
+    },
+    {
+     "id": "bb7",
+     "t": "Bambus: Rumoi",
+     "g": "Bambusy · Ishikari Plain"
+    },
+    {
+     "id": "bb8",
+     "t": "Bambus: Huranui's Rest Inn",
+     "g": "Bambusy · Tokachi Range"
+    },
+    {
+     "id": "bb9",
+     "t": "Bambus: Misty Valley",
+     "g": "Bambusy · Tokachi Range"
+    },
+    {
+     "id": "bb10",
+     "t": "Bambus: Niikappu's Fork",
+     "g": "Bambusy · Tokachi Range"
+    },
+    {
+     "id": "bb11",
+     "t": "Bambus: Sakuru",
+     "g": "Bambusy · Teshio Ridge"
+    },
+    {
+     "id": "bb12",
+     "t": "Bambus: Hakodake",
+     "g": "Bambusy · Teshio Ridge"
+    },
+    {
+     "id": "bb13",
+     "t": "Bambus: Sarobetsu",
+     "g": "Bambusy · Teshio Ridge"
+    },
+    {
+     "id": "bb14",
+     "t": "Bambus: Atago",
+     "g": "Bambusy · Oshima Coast"
+    },
+    {
+     "id": "bb15",
+     "t": "Bambus: Matsumae",
+     "g": "Bambusy · Oshima Coast"
+    },
+    {
+     "id": "sc1",
+     "t": "Kapliczka: Fall's Rest Shrine",
+     "d": "Charm of Kanayago",
+     "g": "Kapliczki · Yotei Grasslands"
+    },
+    {
+     "id": "sc2",
+     "t": "Kapliczka: Blooming Ridge Shrine",
+     "d": "Charm of Amenowakahiko",
+     "g": "Kapliczki · Yotei Grasslands"
+    },
+    {
+     "id": "sc3",
+     "t": "Kapliczka: Mount Yotei Shrine",
+     "d": "Talizmany matki i ojca",
+     "g": "Kapliczki · Yotei Grasslands"
+    },
+    {
+     "id": "sc4",
+     "t": "Kapliczka: Sun's Peak Shrine",
+     "d": "Charm of Izanagi",
+     "g": "Kapliczki · Ishikari Plain"
+    },
+    {
+     "id": "sc5",
+     "t": "Kapliczka: Winding Tears Shrine",
+     "d": "Charm of Homusubi",
+     "g": "Kapliczki · Ishikari Plain"
+    },
+    {
+     "id": "sc6",
+     "t": "Kapliczka: Azure Wind Shrine",
+     "d": "Charm of Hachiman",
+     "g": "Kapliczki · Ishikari Plain"
+    },
+    {
+     "id": "sc7",
+     "t": "Kapliczka: Amber Respite Shrine",
+     "d": "Charm of Masakado",
+     "g": "Kapliczki · Tokachi Range"
+    },
+    {
+     "id": "sc8",
+     "t": "Kapliczka: Faithful Leap Shrine",
+     "d": "Charm of Futsunushi",
+     "g": "Kapliczki · Tokachi Range"
+    },
+    {
+     "id": "sc9",
+     "t": "Kapliczka: Risen Fog Shrine",
+     "d": "Charm of Kibitsuhiko",
+     "g": "Kapliczki · Tokachi Range"
+    },
+    {
+     "id": "sc10",
+     "t": "Kapliczka: Patient Frost Shrine",
+     "d": "Charm of Yamatotakeru",
+     "g": "Kapliczki · Nayoro Wilds"
+    },
+    {
+     "id": "sc11",
+     "t": "Kapliczka: Enduring Hold Shrine",
+     "d": "Charm of Masaka",
+     "g": "Kapliczki · Teshio Ridge"
+    },
+    {
+     "id": "sc12",
+     "t": "Kapliczka: Chilled Peak Shrine",
+     "d": "Charm of Sukunahikona",
+     "g": "Kapliczki · Teshio Ridge"
+    },
+    {
+     "id": "sc13",
+     "t": "Kapliczka: Budding Grace Shrine",
+     "d": "Charm of Takemikazuchi",
+     "g": "Kapliczki · Oshima Coast"
+    },
+    {
+     "id": "hs1",
+     "t": "Źródło: Horizon View Hot Spring",
+     "g": "Gorące źródła · Yotei Grasslands"
+    },
+    {
+     "id": "hs2",
+     "t": "Źródło: Yotei's Shadow Hot Spring",
+     "g": "Gorące źródła · Yotei Grasslands"
+    },
+    {
+     "id": "hs3",
+     "t": "Źródło: Wild Clearing Hot Spring",
+     "g": "Gorące źródła · Yotei Grasslands"
+    },
+    {
+     "id": "hs4",
+     "t": "Źródło: Hidden Cliff Hot Spring",
+     "g": "Gorące źródła · Yotei Grasslands"
+    },
+    {
+     "id": "hs5",
+     "t": "Źródło: Bear Rock Hot Spring",
+     "g": "Gorące źródła · Ishikari Plain"
+    },
+    {
+     "id": "hs6",
+     "t": "Źródło: Kappa's Hot Spring",
+     "g": "Gorące źródła · Ishikari Plain"
+    },
+    {
+     "id": "hs7",
+     "t": "Źródło: Smoky Mountains Hot Spring",
+     "g": "Gorące źródła · Ishikari Plain"
+    },
+    {
+     "id": "hs8",
+     "t": "Źródło: Cloud View Hot Spring",
+     "g": "Gorące źródła · Ishikari Plain"
+    },
+    {
+     "id": "hs9",
+     "t": "Źródło: Quiet Valley Hot Spring",
+     "g": "Gorące źródła · Tokachi Range"
+    },
+    {
+     "id": "hs10",
+     "t": "Źródło: Grassy Field Hot Spring",
+     "g": "Gorące źródła · Tokachi Range"
+    },
+    {
+     "id": "hs11",
+     "t": "Źródło: Cave Path Hot Spring",
+     "g": "Gorące źródła · Nayoro Wilds"
+    },
+    {
+     "id": "hs12",
+     "t": "Źródło: Red Crane Inn Hot Spring",
+     "g": "Gorące źródła · Teshio Ridge"
+    },
+    {
+     "id": "hs13",
+     "t": "Źródło: Black Bowl Hot Spring",
+     "g": "Gorące źródła · Teshio Ridge"
+    },
+    {
+     "id": "hs14",
+     "t": "Źródło: Valley View Hot Spring",
+     "g": "Gorące źródła · Teshio Ridge"
+    },
+    {
+     "id": "hs15",
+     "t": "Źródło: Distant Castle Hot Spring",
+     "g": "Gorące źródła · Oshima Coast"
+    },
+    {
+     "id": "hs16",
+     "t": "Źródło: Cliff View Hot Spring",
+     "g": "Gorące źródła · Oshima Coast"
+    }
+   ],
+   "icon": "icons/yotei/45.png"
+  },
+  {
+   "id": "spear-fishing",
+   "name": "Ryby na włóczni",
+   "nameEn": "Spear Fishing",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Złap 5 ryb za pomocą yari.",
+   "guide": [
+    "W opowieści „The Way of the Yari” złowisz automatycznie 4 ryby — zostaje 1. Szukaj białych kręgów na płytkiej wodzie (np. płn.-zach. Tokachi Range, przy wejściu do Amber Respite Shrine) i uderz yari, gdy ryba wyskoczy. Brak ryb? Przenieś się gdzie indziej albo prześpij w obozie."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Ryby złowione yari",
+     "n": 5
+    }
+   ],
+   "icon": "icons/yotei/46.png"
+  },
+  {
+   "id": "bounties",
+   "name": "Mistrzowska łowczyni głów",
+   "nameEn": "Master Bounty Hunter",
+   "grade": "gold",
+   "cat": "collect",
+   "desc": "Ukończ wszystkie zlecenia.",
+   "guide": [
+    "31 zleceń z tablic przy karczmach i od pośrednika Kojiro. Mapa pokazuje tylko obszar poszukiwań, nie dokładne miejsce. Najtrudniejsze trofeum.",
+    {
+     "warn": "Zlecenie liczy się dopiero, gdy wrócisz po nagrodę do Kojiro (siedzi przy tablicy). Gra nie ma listy ukończonych zleceń — dlatego ta checklista się przyda."
+    },
+    {
+     "tip": "Listy gończe za Takahashim, Iną, Enomoto, Haną i Matchlockiem Muratą to sojusznicy (opowieści senseiów), nie cele. Twój własny list gończy „Ghost of Yotei” nigdy nie znika. Postęp sprawdzisz w trofeum na PS5."
+    }
+   ],
+   "steps": [
+    {
+     "id": "bo1",
+     "t": "Smiling Yoshitomo",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "bo2",
+     "t": "Crow Genzo",
+     "d": "Daje Metsubushi.",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "bo3",
+     "t": "Muneji the Bone Crusher",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "bo4",
+     "t": "The Three Terrors",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "bo5",
+     "t": "Black Powder Ippei",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "bo6",
+     "t": "Soma the Condemned",
+     "d": "Daje zbroję Bounty Master Armor.",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "bo7",
+     "t": "Blue Yamauba",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "bo8",
+     "t": "Bloody Strings Hachibee",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "bo9",
+     "t": "Toshi the Torch",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "bo10",
+     "t": "Eijiro the Ruthless",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "bo11",
+     "t": "Turtle Man Kamekichi",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "bo12",
+     "t": "Shiro the Swindler",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "bo13",
+     "t": "Junpei the Snatcher",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "bo14",
+     "t": "One-Eye Moritaka",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "bo15",
+     "t": "Old Lady Yae",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "bo16",
+     "t": "Bear Man Chikatoshi",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "bo17",
+     "t": "Inokichi the Hungry",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "bo18",
+     "t": "Iron Chuta",
+     "d": "Najpierw trzeba ukończyć powiązaną opowieść poboczną — najczęściej pomijane.",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "bo19",
+     "t": "Houndmaster Toyotaro",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "bo20",
+     "t": "Snowstorm Katagiri",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "bo21",
+     "t": "Inagawa the Gambler",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "bo22",
+     "t": "Nameless Killer",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "bo23",
+     "t": "Black Night Kubo",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "bo24",
+     "t": "Wayward Oni Raiders",
+     "d": "Liczy się dopiero po opowieści „The New Lord” (kontynuacja od Shiro).",
+     "g": "Oshima Coast"
+    },
+    {
+     "id": "bo25",
+     "t": "Eagle Eye Kondo",
+     "g": "Oshima Coast"
+    },
+    {
+     "id": "bo26",
+     "t": "Iwa the Beautiful",
+     "g": "Oshima Coast"
+    },
+    {
+     "id": "bo27",
+     "t": "A Brokered Trust",
+     "g": "Oshima Coast"
+    },
+    {
+     "id": "bo28",
+     "t": "Tadaaki the Terrible",
+     "g": "Oshima Coast"
+    },
+    {
+     "id": "bo29",
+     "t": "The Last Brother",
+     "g": "Oshima Coast"
+    },
+    {
+     "id": "bo30",
+     "t": "The Tooth Breaker",
+     "g": "Oshima Coast"
+    },
+    {
+     "id": "bo31",
+     "t": "Shinpachi the Armor Thief",
+     "g": "Oshima Coast"
+    }
+   ],
+   "icon": "icons/yotei/47.png"
+  },
+  {
+   "id": "altars",
+   "name": "Chwile zadumy",
+   "nameEn": "Moments of Reflection",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Znajdź 30 Ołtarzy Zadumy.",
+   "guide": [
+    "W grze jest 61 ołtarzy, potrzebujesz 30. Przy każdym kupujesz umiejętności. Wiele stoi w obozach Szóstki — dostaniesz je przy okazji."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Znalezione ołtarze",
+     "n": 30
+    }
+   ],
+   "icon": "icons/yotei/48.png"
+  },
+  {
+   "id": "reliquaries",
+   "name": "Dziecię góry",
+   "nameEn": "Child of the Mountain",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Rozwiąż wszystkie zagadki górskich relikwiarzy.",
+   "guide": [
+    "5 relikwiarzy — każdy to zagadka z obracaniem posągów lisów. Zrób ręczny zapis przed dotknięciem posągów."
+   ],
+   "steps": [
+    {
+     "id": "rl1",
+     "t": "Reliquary of Courage",
+     "d": "Obróć wszystkie 4 lisy przodem do góry Yōtei (na zachód).",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "rl2",
+     "t": "Reliquary of Strength",
+     "d": "3 posągi w czerwonych maskach demona tyłem do kapliczki (w stronę ognia), lis bez maski przodem do filaru. Obrót jednego obraca też drugi — zapisz grę przed.",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "rl3",
+     "t": "Reliquary of Resilience",
+     "d": "Wszystkie 4 lisy przodem do środkowego filaru (nie do góry). Znów obracają się parami — zapisz przed.",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "rl4",
+     "t": "Reliquary of Compassion",
+     "d": "Na trasie Chilled Peak Shrine: przy zamarzniętym jeziorze w lewo przez szczelinę. Stopisz śnieg płonącymi strzałami (strzał w węgle pod lisami), potem lisy przodem do filaru. Wymaga ulepszonego Hankyu.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "rl5",
+     "t": "Reliquary of Faith",
+     "d": "Wszystkie 4 lisy przodem do góry Yōtei (na płn.-wsch., w stronę klifu z dalekim posągiem).",
+     "g": "Oshima Coast"
+    }
+   ],
+   "icon": "icons/yotei/49.png"
+  },
+  {
+   "id": "zeni-hajiki",
+   "name": "Z monetami za pan brat",
+   "nameEn": "Good with Coins",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zdobądź talizman w grze zeni hajiki.",
+   "guide": [
+    "Pstrykanie monetami w jaskini hazardu. Pierwsza wygrana zwykle daje pieniądze, druga — talizman. Miejsca: Kuttara Gambling Den (Yotei Grasslands, najpierw mini-zadanie), Huranui's Rest Inn (Tokachi), Red Crane Inn (Teshio), Benten Port (Oshima).",
+    {
+     "tip": "Ustawienia → Dostępność → Zeni Hajiki Power Display: włączone pokazuje tor strzału — wtedy to formalność."
+    }
+   ],
+   "icon": "icons/yotei/50.png"
+  },
+  {
+   "id": "fireside",
+   "name": "Koncert przy ognisku",
+   "nameEn": "Fireside Performance",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zagraj na shamisenie, przebywając w obozie.",
+   "guide": [
+    "Po Prologu przywołaj konia, stań przy nim i przytrzymaj przycisk rozbicia obozu. Przy ognisku wybierz shamisen (prawy dół) i zagraj dowolną pieśń, np. Pieśń Atsu."
+   ],
+   "icon": "icons/yotei/51.png"
+  },
+  {
+   "id": "special-places",
+   "name": "Rozmowy z naturą",
+   "nameEn": "Speaking with the Land",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Złóż pokłon albo zagraj na shamisenie w 10 wyjątkowych miejscach na Ezo.",
+   "guide": [
+    "W grze jest więcej wyjątkowych miejsc, wystarczy 10. Poniżej 10 sprawdzonych lokacji z poradnika PowerPyx."
+   ],
+   "steps": [
+    {
+     "id": "sp1",
+     "t": "Southern Coast",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "sp2",
+     "t": "Sarubetsu River",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "sp3",
+     "t": "Lake Shikotsu",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "sp4",
+     "t": "Hikari River",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "sp5",
+     "t": "Rumoi River",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "sp6",
+     "t": "Amber Respite Shrine",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "sp7",
+     "t": "Huranui's Rest Inn",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "sp8",
+     "t": "Cukpet Hills",
+     "g": "Nayoro Wilds"
+    },
+    {
+     "id": "sp9",
+     "t": "Sakuru Woods",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "sp10",
+     "t": "Seianji Temple",
+     "g": "Oshima Coast"
+    }
+   ],
+   "icon": "icons/yotei/52.png"
+  },
+  {
+   "id": "camps",
+   "name": "Dla żywych",
+   "nameEn": "For the Living",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Pozbądź się wszystkich obozów Szóstki z Yōtei z terenu Ezo.",
+   "guide": [
+    "22 obozy (czerwone na mapie). Song of Revenge prowadzi do nich wiatrem.",
+    {
+     "tip": "NIE liczą się, mimo czerwonego znacznika: Oni's Breath Inn, Jigoku Fortress, zamek Ishikari, Saito Encampment i Hunting Camp Hideout. W Nayoro Wilds nie ma obozów."
+    },
+    "Zostaw sobie 1–2 obozy na koniec — przydają się do trofeów bojowych i ulepszania talizmanów."
+   ],
+   "steps": [
+    {
+     "id": "c1",
+     "t": "Saito Compound",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "c2",
+     "t": "Saito Recruitment Camp",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "c3",
+     "t": "Outcrop Homestead",
+     "g": "Yotei Grasslands"
+    },
+    {
+     "id": "c4",
+     "t": "Nishin Fishery",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "c5",
+     "t": "Broken Horn Garrison",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "c6",
+     "t": "Bold Kaji Forge",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "c7",
+     "t": "Masked Man's Quarry",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "c8",
+     "t": "Higashi Lumberyard",
+     "g": "Ishikari Plain"
+    },
+    {
+     "id": "c9",
+     "t": "Huranui Mill",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "c10",
+     "t": "Marshland Homestead",
+     "g": "Tokachi Range"
+    },
+    {
+     "id": "c11",
+     "t": "Crossroads Trading Post",
+     "d": "Bez bossa — wybij wszystkich.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "c12",
+     "t": "Snow Drift Springs Hideout",
+     "d": "Ukryty — przez Snow Drift Springs Shrine; zapal pochodnią właściwe 3 lisy.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "c13",
+     "t": "Snow's Blight Hideout",
+     "d": "Ukryty — przez Snow's Blight Shrine.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "c14",
+     "t": "Nakajima Ice Cave Hideout",
+     "d": "Ukryty — przez Nakajima Ice Cave.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "c15",
+     "t": "Deserted Village",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "c16",
+     "t": "Soya Port",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "c17",
+     "t": "Cape Inari Hideout",
+     "d": "Ukryty — przez Cape Inari Shrine.",
+     "g": "Teshio Ridge"
+    },
+    {
+     "id": "c18",
+     "t": "Miyama Village",
+     "g": "Oshima Coast"
+    },
+    {
+     "id": "c19",
+     "t": "Saito Artillery Outpost",
+     "g": "Oshima Coast"
+    },
+    {
+     "id": "c20",
+     "t": "Kasuga Village",
+     "g": "Oshima Coast"
+    },
+    {
+     "id": "c21",
+     "t": "Iwasaki Farmstead",
+     "g": "Oshima Coast"
+    },
+    {
+     "id": "c22",
+     "t": "Oiso Fishing Village",
+     "g": "Oshima Coast"
+    }
+   ],
+   "icon": "icons/yotei/53.png"
+  }
+ ]
+}
