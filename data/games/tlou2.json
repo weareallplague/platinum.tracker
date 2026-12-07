@@ -1,0 +1,752 @@
+{
+ "title": "The Last of Us Part II Remastered",
+ "short": "TLOU Part II",
+ "platform": "PS5",
+ "cover": "covers/tlou2.jpg",
+ "theme": {
+  "a": "#7fae8a",
+  "b": "#d98a5f",
+  "c": "#5f8fb0"
+ },
+ "cats": {
+  "story": "Fabuła i sytuacyjne",
+  "collect": "Znajdźki",
+  "misc": "Ulepszenia i rzemiosło"
+ },
+ "meta": [
+  {
+   "k": "Trofea",
+   "v": "26"
+  },
+  {
+   "k": "Czas",
+   "v": "25–30 h"
+  },
+  {
+   "k": "Trudność",
+   "v": "2/10"
+  },
+  {
+   "k": "Przejścia",
+   "v": "1,5"
+  },
+  {
+   "k": "Przegapialne",
+   "v": "0"
+  }
+ ],
+ "note": "Poradnik oparty na PowerPyx (The Last of Us 2 Trophy Guide i poradniki znajdźek). Oficjalne polskie nazwy, opisy i ikony z wersji na PC. Bez trofeów DLC (Brutalna rzeczywistość, permanentna śmierć) — nie liczą się do platyny.",
+ "roadmap": [
+  {
+   "title": "Etap 1 · Fabuła i znajdźki",
+   "body": "Przejdź grę na „Bardzo lekkim”, zbierając wszystko z poradnikiem znajdźek (włącz podświetlanie w Dostępności). Rób trofea sytuacyjne: mapa Seattle i 10 miejsc w rozdz. 9, kapelusz w muzeum, strzelnica, łucznictwo. Ulepszaj najpierw późne bronie. Ręczny zapis w rozdz. 45!"
+  },
+  {
+   "title": "Etap 2 · Nowa Gra+",
+   "body": "Przebiegnij NG+ (pomijając przerywniki), dokańczając ulepszenia postaci i broni — brakujące 20% zdobędziesz dopiero w drugiej połowie."
+  },
+  {
+   "title": "Etap 3 · Sprzątanie",
+   "body": "Wybór rozdziału dla pominiętych znajdźek. Po każdej wizycie wczytaj ręczny zapis z rozdz. 45 i wyjdź do menu."
+  }
+ ],
+ "id": "tlou2",
+ "trophies": [
+  {
+   "id": "platinum",
+   "name": "Dorwij je wszystkie",
+   "nameEn": "Every Last One of Them",
+   "grade": "platinum",
+   "cat": "story",
+   "desc": "Zdobądź wszystkie standardowe trofea fabularne",
+   "icon": "icons/tlou2/0.jpg",
+   "guide": [
+    "Platyna za 25 trofeów gry podstawowej. Trofea za tryb „Brutalna rzeczywistość” (Grounded) i permanentną śmierć NIE są potrzebne.",
+    "Nic nie jest przegapialne, a poziom trudności nie ma znaczenia (może być „Bardzo lekki”). Potrzebne ok. 1,5 przejścia: całość + pół Nowej Gry+ na ulepszenia.",
+    {
+     "warn": "Zrób ręczny zapis w ostatnim rozdziale (45) i nigdy go nie nadpisuj. Wczytanie rozdziału z Wyboru rozdziałów blokuje późniejsze — po każdej wizycie wczytaj ten zapis i wyjdź do menu."
+    },
+    {
+     "tip": "Opcje › Dostępność: „Ulepszony tryb nasłuchiwania” (zasięg 30 m) i „Wysoki kontrast” podświetlają znajdźki, suplementy i części."
+    }
+   ]
+  },
+  {
+   "id": "what-i-had-to-do",
+   "name": "Tak trzeba było",
+   "nameEn": "What I Had to Do",
+   "grade": "gold",
+   "cat": "story",
+   "desc": "Ukończ fabułę.",
+   "icon": "icons/tlou2/1.jpg",
+   "guide": [
+    "Ukończ fabułę na dowolnym poziomie trudności. Opcje dostępności (np. niewidzialność przy czołganiu, auto-celowanie) nie blokują trofeów."
+   ]
+  },
+  {
+   "id": "survival-expert",
+   "name": "Ekspertka przetrwania",
+   "nameEn": "Survival Expert",
+   "grade": "gold",
+   "cat": "misc",
+   "desc": "Zdobądź wszystkie ulepszenia gracza.",
+   "icon": "icons/tlou2/2.jpg",
+   "guide": [
+    "Wykup wszystkie umiejętności we wszystkich 10 drzewkach — łącznie 1900 suplementów. 2 drzewka odblokowuje fabuła, 8 kolejnych podręczniki szkoleniowe.",
+    {
+     "warn": "Ulepszenia trzeba mieć jednocześnie na jednym zapisie — Wybór rozdziału nie pomoże. W jednym przejściu zbierzesz ok. 80%, resztę dopiero w drugiej połowie Nowej Gry+."
+    },
+    {
+     "tip": "Gdy suplementy i części przestają się pojawiać, masz już wszystko ulepszone — to nie błąd."
+    }
+   ],
+   "steps": [
+    {
+     "id": "survival",
+     "t": "Przetrwanie",
+     "d": "220"
+    },
+    {
+     "id": "crafting",
+     "t": "Wytwarzanie",
+     "d": "170"
+    },
+    {
+     "id": "stealth",
+     "t": "Skradanie",
+     "d": "210"
+    },
+    {
+     "id": "explosives",
+     "t": "Materiały wybuchowe",
+     "d": "170"
+    },
+    {
+     "id": "precision",
+     "t": "Precyzja",
+     "d": "180"
+    },
+    {
+     "id": "field",
+     "t": "Taktyka polowa",
+     "d": "190"
+    },
+    {
+     "id": "covert",
+     "t": "Tajne operacje",
+     "d": "200"
+    },
+    {
+     "id": "firearms",
+     "t": "Broń palna",
+     "d": "180"
+    },
+    {
+     "id": "cq",
+     "t": "Walka wręcz (Close Quarters)"
+    },
+    {
+     "id": "ordnance",
+     "t": "Uzbrojenie (Ordnance)"
+    }
+   ]
+  },
+  {
+   "id": "arms-master",
+   "name": "Mistrzyni broni",
+   "nameEn": "Arms Master",
+   "grade": "gold",
+   "cat": "misc",
+   "desc": "Dokonaj pełnego ulepszenia każdej broni.",
+   "icon": "icons/tlou2/3.jpg",
+   "guide": [
+    "Ulepsz do końca wszystkie bronie przy warsztatach — łącznie 1920 części (miotacz ognia i pistolet maszynowy z tłumikiem nie mają ulepszeń).",
+    {
+     "warn": "Ulepszenia trzeba mieć jednocześnie na jednym zapisie — Wybór rozdziału nie pomoże. W jednym przejściu zbierzesz ok. 80%, resztę dopiero w drugiej połowie Nowej Gry+."
+    },
+    {
+     "tip": "W pierwszym przejściu ulepszaj najpierw późne bronie (Abby). W NG+ dokończysz wczesne bronie Ellie, więc mniej rozdziałów do powtórki."
+    }
+   ],
+   "steps": [
+    {
+     "id": "sapistol",
+     "t": "Pistolet półautomatyczny",
+     "d": "170"
+    },
+    {
+     "id": "revolver",
+     "t": "Rewolwer",
+     "d": "200"
+    },
+    {
+     "id": "bow",
+     "t": "Łuk",
+     "d": "190"
+    },
+    {
+     "id": "bolt",
+     "t": "Karabin powtarzalny",
+     "d": "280"
+    },
+    {
+     "id": "pump",
+     "t": "Strzelba pompka",
+     "d": "130"
+    },
+    {
+     "id": "sarifle",
+     "t": "Karabin półautomatyczny",
+     "d": "270"
+    },
+    {
+     "id": "crossbow",
+     "t": "Kusza",
+     "d": "190"
+    },
+    {
+     "id": "dbshot",
+     "t": "Dubeltówka",
+     "d": "130"
+    },
+    {
+     "id": "milpistol",
+     "t": "Pistolet wojskowy",
+     "d": "170"
+    },
+    {
+     "id": "hunting",
+     "t": "Pistolet myśliwski",
+     "d": "190"
+    }
+   ]
+  },
+  {
+   "id": "archivist",
+   "name": "Archiwistka",
+   "nameEn": "Archivist",
+   "grade": "gold",
+   "cat": "collect",
+   "desc": "Znajdź wszystkie artefakty i wpisy do dziennika.",
+   "icon": "icons/tlou2/4.jpg",
+   "guide": [
+    "147 znajdźek: 127 artefaktów (głównie dokumenty) + 20 wpisów do dziennika (pojawiają się po interakcji z miejscami w świecie).",
+    "Lokacje w poradniku PowerPyx „The Last of Us 2 All Collectibles Locations Guide” (rozdział po rozdziale). Postęp sprawdzisz w Wyborze rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Artefakty i wpisy",
+     "n": 147
+    }
+   ]
+  },
+  {
+   "id": "master-set",
+   "name": "Mistrzowska talia",
+   "nameEn": "Master Set",
+   "grade": "gold",
+   "cat": "collect",
+   "desc": "Znajdź wszystkie karty kolekcjonerskie.",
+   "icon": "icons/tlou2/5.jpg",
+   "guide": [
+    "48 kart kolekcjonerskich — większość w pierwszej połowie gry.",
+    "Lokacje w poradniku PowerPyx „The Last of Us 2 All Collectibles Locations Guide” (rozdział po rozdziale). Postęp sprawdzisz w Wyborze rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Karty",
+     "n": 48
+    }
+   ]
+  },
+  {
+   "id": "numismatist",
+   "name": "Numizmatyczka",
+   "nameEn": "Numismatist",
+   "grade": "gold",
+   "cat": "collect",
+   "desc": "Znajdź wszystkie monety.",
+   "icon": "icons/tlou2/6.jpg",
+   "guide": [
+    "32 monety — większość w drugiej połowie gry.",
+    "Lokacje w poradniku PowerPyx „The Last of Us 2 All Collectibles Locations Guide” (rozdział po rozdziale). Postęp sprawdzisz w Wyborze rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Monety",
+     "n": 32
+    }
+   ]
+  },
+  {
+   "id": "prepared-for-the-worst",
+   "name": "Gotowe na najgorsze",
+   "nameEn": "Prepared For the Worst",
+   "grade": "gold",
+   "cat": "collect",
+   "desc": "Znajdź wszystkie warsztaty.",
+   "icon": "icons/tlou2/7.jpg",
+   "guide": [
+    "25 warsztatów — wystarczy z nich skorzystać.",
+    "Lokacje w poradniku PowerPyx „The Last of Us 2 All Collectibles Locations Guide” (rozdział po rozdziale). Postęp sprawdzisz w Wyborze rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Warsztaty",
+     "n": 25
+    }
+   ]
+  },
+  {
+   "id": "mechanist",
+   "name": "Rzemieślniczka",
+   "nameEn": "Mechanist",
+   "grade": "silver",
+   "cat": "misc",
+   "desc": "Dokonaj pełnego ulepszenia jednej broni.",
+   "icon": "icons/tlou2/8.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Mistrzyni broni”. Najtaniej: strzelba pompka lub dubeltówka (130 części)."
+   ]
+  },
+  {
+   "id": "specialist",
+   "name": "Specjalistka",
+   "nameEn": "Specialist",
+   "grade": "silver",
+   "cat": "misc",
+   "desc": "Zdobądź wszystkie ulepszenia gracza jednego rodzaju.",
+   "icon": "icons/tlou2/9.jpg",
+   "guide": [
+    "Wykup całe jedno drzewko umiejętności. Wpadnie przy okazji trofeum „Ekspertka przetrwania”."
+   ]
+  },
+  {
+   "id": "safecracker",
+   "name": "Kasiarka",
+   "nameEn": "Safecracker",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Otwórz wszystkie sejfy.",
+   "icon": "icons/tlou2/10.jpg",
+   "guide": [
+    "14 sejfów — szyfr jest zwykle na notatce lub ścianie w pobliżu. Zabierz zawartość.",
+    "Lokacje w poradniku PowerPyx „The Last of Us 2 All Collectibles Locations Guide” (rozdział po rozdziale). Postęp sprawdzisz w Wyborze rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "s1",
+     "t": "Rozdz. 4 Patrol",
+     "d": "07-20-13"
+    },
+    {
+     "id": "s2",
+     "t": "Rozdz. 9 Śródmieście — skarbiec banku",
+     "d": "60-23-06"
+    },
+    {
+     "id": "s3",
+     "t": "Rozdz. 9 — Madison Street",
+     "d": "04-51"
+    },
+    {
+     "id": "s4",
+     "t": "Rozdz. 9 — biuro w sądzie",
+     "d": "86-07-22"
+    },
+    {
+     "id": "s5",
+     "t": "Rozdz. 11 Capitol Hill",
+     "d": "55-01-33"
+    },
+    {
+     "id": "s6",
+     "t": "Rozdz. 16 Hillcrest",
+     "d": "30-82-65"
+    },
+    {
+     "id": "s7",
+     "t": "Rozdz. 18 Serafici — blok mieszkalny",
+     "d": "08-10-83 lub 10-08-83"
+    },
+    {
+     "id": "s8",
+     "t": "Rozdz. 18 — apteka Westona",
+     "d": "38-55-23"
+    },
+    {
+     "id": "s9",
+     "t": "Rozdz. 21 Zalane miasto",
+     "d": "70-12-64"
+    },
+    {
+     "id": "s10",
+     "t": "Rozdz. 25 Na piechotę — hurtownia napojów",
+     "d": "17-38-07"
+    },
+    {
+     "id": "s11",
+     "t": "Rozdz. 28 Wrogie terytorium — piekarnia Jasmine",
+     "d": "68-96-89"
+    },
+    {
+     "id": "s12",
+     "t": "Rozdz. 31 Wybrzeże — statek",
+     "d": "90-77-01"
+    },
+    {
+     "id": "s13",
+     "t": "Rozdz. 33 Skrót",
+     "d": "30-23-04"
+    },
+    {
+     "id": "s14",
+     "t": "Rozdz. 34 Zejście — siłownia",
+     "d": "12-18-79"
+    }
+   ]
+  },
+  {
+   "id": "sightseer",
+   "name": "Turystka",
+   "nameEn": "Sightseer",
+   "grade": "silver",
+   "cat": "story",
+   "desc": "Odwiedź każdą lokalizację w centrum Seattle.",
+   "icon": "icons/tlou2/11.jpg",
+   "guide": [
+    "Rozdział 9 „Downtown” (otwarta mapa Seattle): odwiedź wszystkie 10 miejsc, które Ellie zakreśla na mapie niebieskim „?”.",
+    {
+     "warn": "Najpierw zdobądź artefakt „Mapa Seattle” — rozdział 8 „The Gate”, szuflada w przyczepie budowlanej na początku (jeśli przegapisz, będzie w przyczepie z generatorem na końcu rozdziału)."
+    },
+    {
+     "warn": "Trofeum bywa zbugowane. Jeśli nie wpadnie — powtórz rozdział 9 z Wyboru rozdziałów i odwiedź miejsca w kolejności z listy."
+    },
+    {
+     "tip": "Kawiarnię Ruston i sklep zoologiczny Barkos trzeba zwiedzić (klucz do Barkos jest w łazience kawiarni). Do sądu wejdź przez okno. Resztę wystarczy zakreślić na mapie."
+    }
+   ],
+   "steps": [
+    {
+     "id": "bank",
+     "t": "Bank Westlake"
+    },
+    {
+     "id": "ruins",
+     "t": "Ruiny"
+    },
+    {
+     "id": "music",
+     "t": "Sklep muzyczny Valiant"
+    },
+    {
+     "id": "dome",
+     "t": "Kopuła"
+    },
+    {
+     "id": "tent",
+     "t": "Namiot wojskowy"
+    },
+    {
+     "id": "gate",
+     "t": "Brama zachodnia 2"
+    },
+    {
+     "id": "coffee",
+     "t": "Kawiarnia Ruston",
+     "d": "Klucz w łazience"
+    },
+    {
+     "id": "pet",
+     "t": "Sklep zoologiczny Barkos"
+    },
+    {
+     "id": "falls",
+     "t": "Wodospady"
+    },
+    {
+     "id": "court",
+     "t": "Sąd",
+     "d": "Wejście przez okno"
+    }
+   ]
+  },
+  {
+   "id": "journeyman",
+   "name": "Czeladniczka",
+   "nameEn": "Journeyman",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Znajdź wszystkie podręczniki szkoleniowe.",
+   "icon": "icons/tlou2/12.jpg",
+   "guide": [
+    "8 podręczników szkoleniowych (każdy odblokowuje drzewko). Podręczniki pojawiają się w kolejnych miejscach, jeśli któryś przegapisz.",
+    {
+     "warn": "Wybór rozdziału nie pomoże — wszystkie muszą być w plecaku w jednym ciągłym przejściu."
+    },
+    "Lokacje w poradniku PowerPyx „The Last of Us 2 All Collectibles Locations Guide” (rozdział po rozdziale). Postęp sprawdzisz w Wyborze rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Podręczniki",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "survival-training",
+   "name": "Szkoła przetrwania",
+   "nameEn": "Survival Training",
+   "grade": "silver",
+   "cat": "misc",
+   "desc": "Zdobądź 25 ulepszeń gracza.",
+   "icon": "icons/tlou2/13.jpg",
+   "guide": [
+    "Wykup 25 umiejętności. Wpadnie przy okazji trofeum „Ekspertka przetrwania”."
+   ]
+  },
+  {
+   "id": "high-caliber",
+   "name": "Duży kaliber",
+   "nameEn": "High Caliber",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Znajdź każdą możliwą broń.",
+   "icon": "icons/tlou2/14.jpg",
+   "guide": [
+    "12 broni — większość dostajesz automatycznie, 4 trzeba znaleźć. Przegapione pojawiają się dalej.",
+    "Lokacje w poradniku PowerPyx „The Last of Us 2 All Collectibles Locations Guide” (rozdział po rozdziale). Postęp sprawdzisz w Wyborze rozdziału."
+   ],
+   "steps": [
+    {
+     "id": "pump",
+     "t": "Strzelba pompka",
+     "d": "Rozdz. 9 — skarbiec banku (60-23-06)"
+    },
+    {
+     "id": "bow",
+     "t": "Łuk",
+     "d": "Rozdz. 16 Hillcrest — z zarażonego w garażu"
+    },
+    {
+     "id": "hunting",
+     "t": "Pistolet myśliwski",
+     "d": "Rozdz. 25 — sejf w hurtowni napojów (17-38-07)"
+    },
+    {
+     "id": "dbshot",
+     "t": "Dubeltówka",
+     "d": "Rozdz. 28 — sklep w Chinatown, za ladą"
+    },
+    {
+     "id": "auto",
+     "t": "Pozostałe 8 broni",
+     "d": "Automatycznie w fabule"
+    }
+   ]
+  },
+  {
+   "id": "in-the-field",
+   "name": "W terenie",
+   "nameEn": "In the Field",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Znajdź 12 warsztatów.",
+   "icon": "icons/tlou2/15.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Gotowe na najgorsze”."
+   ]
+  },
+  {
+   "id": "tools-of-the-trade",
+   "name": "Narzędzia pracy",
+   "nameEn": "Tools of the Trade",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Stwórz wszystkie możliwe przedmioty.",
+   "icon": "icons/tlou2/16.jpg",
+   "guide": [
+    "Wytwórz każdy z 12 przedmiotów. Część receptur daje fabuła, część znalezione bronie, a resztę pierwsze umiejętności w drzewkach."
+   ],
+   "steps": [
+    {
+     "id": "kit",
+     "t": "Apteczka",
+     "d": "Rozdz. 4 Patrol — automatycznie"
+    },
+    {
+     "id": "molotov",
+     "t": "Koktajl Mołotowa",
+     "d": "Rozdz. 4 — automatycznie"
+    },
+    {
+     "id": "stun",
+     "t": "Bomba ogłuszająca / dymna",
+     "d": "Rozdz. 9 — sklep zoologiczny Barkos"
+    },
+    {
+     "id": "mine",
+     "t": "Mina pułapka",
+     "d": "Rozdz. 11 — motel, kontener pod balkon"
+    },
+    {
+     "id": "silencer",
+     "t": "Tłumik",
+     "d": "Drzewko Skradanie lub rozdz. 24"
+    },
+    {
+     "id": "melee",
+     "t": "Ulepszenie broni białej",
+     "d": "Drzewko Wytwarzanie lub rozdz. 24"
+    },
+    {
+     "id": "arrows",
+     "t": "Strzały",
+     "d": "Po zdobyciu łuku (rozdz. 16)"
+    },
+    {
+     "id": "exarrows",
+     "t": "Strzały wybuchowe",
+     "d": "Drzewko Materiały wybuchowe"
+    },
+    {
+     "id": "pipe",
+     "t": "Bomby rurowe",
+     "d": "Rozdz. 25 Na piechotę"
+    },
+    {
+     "id": "incend",
+     "t": "Naboje zapalające",
+     "d": "Drzewko Broń palna"
+    },
+    {
+     "id": "hpammo",
+     "t": "Amunicja do pistoletu myśliwskiego",
+     "d": "Drzewko Broń palna"
+    },
+    {
+     "id": "shiv",
+     "t": "Noże",
+     "d": "Drzewko Tajne operacje"
+    }
+   ]
+  },
+  {
+   "id": "tinkerer",
+   "name": "Majsterka",
+   "nameEn": "Tinkerer",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Dokonaj ulepszenia broni.",
+   "icon": "icons/tlou2/17.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Mistrzyni broni”."
+   ]
+  },
+  {
+   "id": "apprentice",
+   "name": "Adeptka",
+   "nameEn": "Apprentice",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Naucz się jednego ulepszenia gracza.",
+   "icon": "icons/tlou2/18.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Ekspertka przetrwania”."
+   ]
+  },
+  {
+   "id": "starter-set",
+   "name": "Talia początkowa",
+   "nameEn": "Starter Set",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znajdź 5 kart kolekcjonerskich.",
+   "icon": "icons/tlou2/19.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Mistrzowska talia”."
+   ]
+  },
+  {
+   "id": "mint-condition",
+   "name": "Zły szeląg",
+   "nameEn": "Mint Condition",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znajdź 5 monet.",
+   "icon": "icons/tlou2/20.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Numizmatyczka”."
+   ]
+  },
+  {
+   "id": "looks-good-on-you",
+   "name": "Niezła stylówa",
+   "nameEn": "Looks Good On You",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Załóż towarzyszowi kapelusz.",
+   "icon": "icons/tlou2/21.jpg",
+   "hidden": true,
+   "guide": [
+    "Rozdział 15 „The Birthday Gift” (wspomnienie w muzeum): zaraz po wejściu weź kapelusz ze sklepu z pamiątkami po prawej. W sali z dinozaurami załóż go na pierwsze szkielety po lewej i prawej, potem na Joela."
+   ]
+  },
+  {
+   "id": "sharpshooter",
+   "name": "Strzelec wyborowy",
+   "nameEn": "Sharpshooter",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Wygraj wyzwanie strzeleckie.",
+   "icon": "icons/tlou2/22.jpg",
+   "hidden": true,
+   "guide": [
+    "Rozdział 24 „The Stadium”: po odebraniu karabinu półautomatycznego wejdź na strzelnicę po prawej (przed wejściem do ciężarówki). Ponad ~85 punktów wystarczy; włącz auto-celowanie, jeśli trzeba."
+   ]
+  },
+  {
+   "id": "put-my-name-up",
+   "name": "Wpisz mnie na tablicę",
+   "nameEn": "Put My Name Up",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Uzyskaj najlepszy wynik podczas wyzwania łuczniczego.",
+   "icon": "icons/tlou2/23.jpg",
+   "hidden": true,
+   "guide": [
+    "Rozdział 29 „Winter Visit” (akwarium): w pierwszej sali po lewej jest fioletowy łuk z tablicą wyników. Traf więcej niż 10 celów przed końcem czasu — możesz podchodzić blisko."
+   ]
+  },
+  {
+   "id": "relic-of-the-sages",
+   "name": "Relikt przeszłości",
+   "nameEn": "Relic of the Sages",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znajdź dziwny artefakt.",
+   "icon": "icons/tlou2/24.jpg",
+   "guide": [
+    "Artefakt „Dziwny artefakt” — rozdział 28 „Hostile Territory”: w Chinatown wejdź do ostatniego sklepu po lewej na piętro, zabij 2 klikaczy, przeskocz na balkon naprzeciwko, skręć w lewo do pokoju z dziurą w podłodze.",
+    "Lokacje w poradniku PowerPyx „The Last of Us 2 All Collectibles Locations Guide” (rozdział po rozdziale). Postęp sprawdzisz w Wyborze rozdziału."
+   ]
+  },
+  {
+   "id": "so-great-and-small",
+   "name": "Tak piękny, a tak skromny",
+   "nameEn": "So Great and Small",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znajdź pierścionek z grawerunkiem.",
+   "icon": "icons/tlou2/25.jpg",
+   "guide": [
+    "Artefakt „Pierścionek z grawerunkiem” — rozdział 9 „Downtown”: bank w ruinach po lewej (trzeci kwartał od lewej, dolny rząd mapy). Skarbiec 60-23-06, skrytka depozytowa w prawym tylnym rogu."
+   ]
+  }
+ ]
+}
