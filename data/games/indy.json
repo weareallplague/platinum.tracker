@@ -1,0 +1,843 @@
+{
+ "title": "Indiana Jones and the Great Circle",
+ "short": "Indiana Jones",
+ "platform": "PS5",
+ "cover": "covers/indy.jpg",
+ "theme": {
+  "a": "#d9a441",
+  "b": "#b5653a",
+  "c": "#7a9a6a"
+ },
+ "cats": {
+  "story": "Fabuła",
+  "side": "Zlecenia i tajemnice",
+  "collect": "Znajdźki i dziennik",
+  "misc": "Różne i jedzenie"
+ },
+ "meta": [
+  {
+   "k": "Trofea",
+   "v": "46"
+  },
+  {
+   "k": "Czas",
+   "v": "40–50 h"
+  },
+  {
+   "k": "Trudność",
+   "v": "3/10"
+  },
+  {
+   "k": "Przegapialne",
+   "v": "0"
+  },
+  {
+   "k": "Online",
+   "v": "Nie"
+  }
+ ],
+ "note": "Poradnik oparty na PowerPyx (Indiana Jones and the Great Circle Trophy Guide). Polskie nazwy, opisy i ikony z wersji na PC. Wersja PC nie ma platyny, więc polska nazwa platyny jest nieoficjalna (cytat z „Poszukiwaczy zaginionej Arki”). Nazwy tajemnic po angielsku. Bez trofeów dodatku The Order of Giants.",
+ "roadmap": [
+  {
+   "title": "Etap 1 · Fabuła i 100%",
+   "body": "Graj na dowolnym poziomie z poradnikiem znajdźek PowerPyx. W każdym regionie (Watykan, Giza, Sukhothai) rób zlecenia, tajemnice, boks i znajdźki, zanim pójdziesz dalej. Punkty przygody wydawaj na przewodniki."
+  },
+  {
+   "title": "Etap 2 · Drobiazgi",
+   "body": "Po drodze: zdjęcie Ernesta, jedzenie (cornetto, chleb, karambola), gitara, packa, jabłko, zepchnięcie, kontry, unik, rozbrojenie biczem i powrót do lokacji z Dziennika."
+  },
+  {
+   "title": "Etap 3 · Sprzątanie",
+   "body": "Po fabule wróć do regionów przez Dziennik › Podróże, dokończ relikty, Sekretny skarbiec i brakujące notatki do 497."
+  }
+ ],
+ "id": "indy",
+ "trophies": [
+  {
+   "id": "platinum",
+   "name": "Liczy się przebieg",
+   "nameEn": "It's the Mileage",
+   "grade": "platinum",
+   "cat": "story",
+   "desc": "Zdobądź wszystkie pozostałe trofea.",
+   "icon": "icons/indy/0.jpg",
+   "guide": [
+    "Platyna za 45 trofeów gry podstawowej — dodatek „The Order of Giants” nie jest potrzebny.",
+    "Nic nie jest przegapialne, poziom trudności bez znaczenia. Po fabule możesz swobodnie wracać do wszystkich regionów (Dziennik › Podróże). Znajdźki z zamkniętych map (zeppelin, hotel w Sukhothai) przenoszą się do huba regionu.",
+    {
+     "tip": "Najprościej: graj z poradnikiem znajdźek PowerPyx od początku — 100% ukończenia = platyna."
+    }
+   ]
+  },
+  {
+   "id": "the-golden-idol",
+   "name": "Złoty posążek",
+   "nameEn": "The Golden Idol",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ \"Złoty posążek\".",
+   "icon": "icons/indy/1.jpg",
+   "hidden": true,
+   "guide": [
+    "Misja fabularna nr 1 — nie do przegapienia."
+   ]
+  },
+  {
+   "id": "the-break-in",
+   "name": "Włamanie",
+   "nameEn": "The Break-In",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ \"Włamanie\".",
+   "icon": "icons/indy/2.jpg",
+   "hidden": true,
+   "guide": [
+    "Misja fabularna nr 2 — nie do przegapienia."
+   ]
+  },
+  {
+   "id": "the-stolen-cat-mummy",
+   "name": "Skradziona mumia kota",
+   "nameEn": "The Stolen Cat Mummy",
+   "grade": "silver",
+   "cat": "story",
+   "desc": "Ukończ \"Skradzioną mumię kota\".",
+   "icon": "icons/indy/3.jpg",
+   "hidden": true,
+   "guide": [
+    "Misja fabularna nr 3 — nie do przegapienia."
+   ]
+  },
+  {
+   "id": "the-idol-of-ra",
+   "name": "Posążek Ra",
+   "nameEn": "The Idol of Ra",
+   "grade": "silver",
+   "cat": "story",
+   "desc": "Ukończ \"Posążek Ra\".",
+   "icon": "icons/indy/4.jpg",
+   "hidden": true,
+   "guide": [
+    "Misja fabularna nr 5 — nie do przegapienia."
+   ]
+  },
+  {
+   "id": "a-harsh-climb",
+   "name": "Trudna wspinaczka",
+   "nameEn": "A Harsh Climb",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ \"Trudną wspinaczkę\".",
+   "icon": "icons/indy/5.jpg",
+   "hidden": true,
+   "guide": [
+    "Misja fabularna nr 6 — nie do przegapienia."
+   ]
+  },
+  {
+   "id": "into-the-fire",
+   "name": "W ogień",
+   "nameEn": "Into the Fire",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ukończ \"W ogień\".",
+   "icon": "icons/indy/6.jpg",
+   "hidden": true,
+   "guide": [
+    "Misja fabularna nr 7 — nie do przegapienia."
+   ]
+  },
+  {
+   "id": "the-blessed-pearl",
+   "name": "Błogosławiona Perła",
+   "nameEn": "The Blessed Pearl",
+   "grade": "silver",
+   "cat": "story",
+   "desc": "Ukończ \"Błogosławioną Perłę\".",
+   "icon": "icons/indy/7.jpg",
+   "hidden": true,
+   "guide": [
+    "Misja fabularna nr 9 — nie do przegapienia."
+   ]
+  },
+  {
+   "id": "atonements",
+   "name": "Pokuta",
+   "nameEn": "Atonements",
+   "grade": "gold",
+   "cat": "story",
+   "desc": "Ukończ \"Pokutę\".",
+   "icon": "icons/indy/8.jpg",
+   "hidden": true,
+   "guide": [
+    "Ukończ fabułę (10. misja)."
+   ]
+  },
+  {
+   "id": "tuned-in",
+   "name": "Na fali",
+   "nameEn": "Tuned In",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Dostarcz Ginie wszystkie częstotliwości radiowe.",
+   "icon": "icons/indy/9.jpg",
+   "guide": [
+    "Częstotliwości radiowe z nazistowskich i faszystowskich obozów — po 4 w Gizie i Sukhothai. Dostarcz je Ginie.",
+    "Lokacje w poradniku PowerPyx „Indiana Jones and the Great Circle Collectible Walkthrough” (osobne strony dla Watykanu, Gizy i Sukhothai)."
+   ],
+   "steps": [
+    {
+     "id": "giza",
+     "t": "Giza",
+     "n": 4
+    },
+    {
+     "id": "sukh",
+     "t": "Sukhothai",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "repatriation",
+   "name": "Reparacje",
+   "nameEn": "Repatriation",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zwróć wszystkie zaginione artefakty.",
+   "icon": "icons/indy/10.jpg",
+   "guide": [
+    "Zaginione artefakty — po 5 w Watykanie, Gizie i Sukhothai.",
+    "Lokacje w poradniku PowerPyx „Indiana Jones and the Great Circle Collectible Walkthrough” (osobne strony dla Watykanu, Gizy i Sukhothai)."
+   ],
+   "steps": [
+    {
+     "id": "vat",
+     "t": "Watykan",
+     "n": 5
+    },
+    {
+     "id": "giza",
+     "t": "Giza",
+     "n": 5
+    },
+    {
+     "id": "sukh",
+     "t": "Sukhothai",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "ecco",
+   "name": "Ecco!",
+   "nameEn": "Ecco!",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Sfotografuj Ernesta.",
+   "icon": "icons/indy/11.jpg",
+   "guide": [
+    "W misji „Skradziona mumia kota” kupisz aparat od Ernesta na poczcie watykańskiej — od razu zrób mu zdjęcie."
+   ]
+  },
+  {
+   "id": "bookworm",
+   "name": "Mól książkowy",
+   "nameEn": "Bookworm",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Naucz się 10 umiejętności z przewodników łowcy przygód.",
+   "icon": "icons/indy/12.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Od deski do deski”."
+   ]
+  },
+  {
+   "id": "literary-bug",
+   "name": "Wiedza książkowa",
+   "nameEn": "Literary Bug",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Naucz się umiejętności z przewodnika łowcy przygód.",
+   "icon": "icons/indy/13.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Od deski do deski”."
+   ]
+  },
+  {
+   "id": "bookman",
+   "name": "Od deski do deski",
+   "nameEn": "Bookman",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Naucz się wszystkich umiejętności z przewodników łowcy przygód.",
+   "icon": "icons/indy/14.jpg",
+   "guide": [
+    "55 przewodników łowcy przygód z umiejętnościami. Każdą trzeba wykupić za punkty przygody (AP), które zdobywasz za znajdźki, zlecenia i tajemnice.",
+    "Lokacje w poradniku PowerPyx „Indiana Jones and the Great Circle Collectible Walkthrough” (osobne strony dla Watykanu, Gizy i Sukhothai)."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Wyuczone umiejętności",
+     "n": 55
+    }
+   ]
+  },
+  {
+   "id": "path-of-junia",
+   "name": "Ścieżka Junii",
+   "nameEn": "Path of Junia",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Sfotografuj wszystkie inskrypcje w Watykanie i wróć do Antonia.",
+   "icon": "icons/indy/15.jpg",
+   "hidden": true,
+   "guide": [
+    "10 inskrypcji w Watykanie — sfotografuj je i wróć do Antonia. W misji „The Secret of Giants” ich strefy są zaznaczone na mapie."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Inskrypcje",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "when-in-rome",
+   "name": "Rzymskie wakacje",
+   "nameEn": "When in Rome",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Ukończ wszystkie tajemnice w Watykanie.",
+   "icon": "icons/indy/16.jpg",
+   "hidden": true,
+   "guide": [
+    "8 tajemnic (Mysteries) w Watykanie."
+   ],
+   "steps": [
+    {
+     "id": "m0",
+     "t": "The Bulls of Blood"
+    },
+    {
+     "id": "m1",
+     "t": "A Date to Remember"
+    },
+    {
+     "id": "m2",
+     "t": "Secret of Secrets"
+    },
+    {
+     "id": "m3",
+     "t": "House of God"
+    },
+    {
+     "id": "m4",
+     "t": "A Free Spirit"
+    },
+    {
+     "id": "m5",
+     "t": "A Snake in the Garden"
+    },
+    {
+     "id": "m6",
+     "t": "Father and Son"
+    },
+    {
+     "id": "m7",
+     "t": "Signs of Trouble"
+    }
+   ]
+  },
+  {
+   "id": "it-belongs-in-a-museum",
+   "name": "To powinno być w muzeum!",
+   "nameEn": "It Belongs in a Museum!",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zbierz wszystkie brakujące stele.",
+   "icon": "icons/indy/17.jpg",
+   "hidden": true,
+   "guide": [
+    "10 stel do odzyskania w Gizie.",
+    "Lokacje w poradniku PowerPyx „Indiana Jones and the Great Circle Collectible Walkthrough” (osobne strony dla Watykanu, Gizy i Sukhothai)."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Stele",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "secrets-in-the-sand",
+   "name": "Sekrety w piasku",
+   "nameEn": "Secrets in the Sand",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Ukończ wszystkie tajemnice w Gizie.",
+   "icon": "icons/indy/18.jpg",
+   "hidden": true,
+   "guide": [
+    "6 tajemnic w Gizie."
+   ],
+   "steps": [
+    {
+     "id": "m0",
+     "t": "Seat of Eternity"
+    },
+    {
+     "id": "m1",
+     "t": "Fortune's Reach"
+    },
+    {
+     "id": "m2",
+     "t": "Bright Future"
+    },
+    {
+     "id": "m3",
+     "t": "The Haunting"
+    },
+    {
+     "id": "m4",
+     "t": "Cloud Atlas"
+    },
+    {
+     "id": "m5",
+     "t": "A Thief's Promise"
+    }
+   ]
+  },
+  {
+   "id": "gear-head",
+   "name": "Zatrybienie",
+   "nameEn": "Gear Head",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Rozwiąż łamigłówkę z kołami zębatymi w Sukhothai.",
+   "icon": "icons/indy/19.jpg",
+   "hidden": true,
+   "guide": [
+    "6 łamigłówek z kołami zębatymi w Sukhothai — rozwiąż wszystkie i zabierz starożytne relikty ze środka. Szczegóły w poradniku do misji „The Blessed Pearl”."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Łamigłówki",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "id": "beneath-the-surface",
+   "name": "Pod powierzchnią",
+   "nameEn": "Beneath the Surface",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Ukończ wszystkie tajemnice w Sukhothai.",
+   "icon": "icons/indy/20.jpg",
+   "hidden": true,
+   "guide": [
+    "8 tajemnic w Sukhothai."
+   ],
+   "steps": [
+    {
+     "id": "m0",
+     "t": "Path of Tigers"
+    },
+    {
+     "id": "m1",
+     "t": "Monkey Business"
+    },
+    {
+     "id": "m2",
+     "t": "Child's Play"
+    },
+    {
+     "id": "m3",
+     "t": "Elephant in the Room"
+    },
+    {
+     "id": "m4",
+     "t": "A Game of Wits"
+    },
+    {
+     "id": "m5",
+     "t": "Counting Letters"
+    },
+    {
+     "id": "m6",
+     "t": "Timely Arrival"
+    },
+    {
+     "id": "m7",
+     "t": "The Serpent's Chest"
+    }
+   ]
+  },
+  {
+   "id": "tour-de-force",
+   "name": "Z pięścią wśród zwierząt",
+   "nameEn": "Tour de Force",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Pokonaj wszystkich mistrzów bokserskich.",
+   "icon": "icons/indy/21.jpg",
+   "guide": [
+    "9 mistrzów bokserskich — po 3 w każdym regionie. Do każdej areny potrzebujesz przebrania: czarnej koszuli (Watykan), Wehrmachtu (Giza), armii królewskiej (Sukhothai)."
+   ],
+   "steps": [
+    {
+     "id": "vat",
+     "t": "Watykan",
+     "n": 3
+    },
+    {
+     "id": "giza",
+     "t": "Giza",
+     "n": 3
+    },
+    {
+     "id": "sukh",
+     "t": "Sukhothai",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "shadows-out-of-time",
+   "name": "Cienie czasu",
+   "nameEn": "Shadows out of Time",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Zbierz wszystkie starożytne artefakty.",
+   "icon": "icons/indy/22.jpg",
+   "hidden": true,
+   "guide": [
+    "50 starożytnych reliktów. Są potrzebne też do łamigłówki w Sekretnym skarbcu po fabule (a ta do trofeum „Archiwista”).",
+    "Lokacje w poradniku PowerPyx „Indiana Jones and the Great Circle Collectible Walkthrough” (osobne strony dla Watykanu, Gizy i Sukhothai)."
+   ],
+   "steps": [
+    {
+     "id": "vat",
+     "t": "Watykan",
+     "n": 10
+    },
+    {
+     "id": "giza",
+     "t": "Giza",
+     "n": 15
+    },
+    {
+     "id": "sukh",
+     "t": "Sukhothai",
+     "n": 24
+    },
+    {
+     "id": "iraq",
+     "t": "Irak",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "field-survey",
+   "name": "Notatki z podróży",
+   "nameEn": "Field Survey",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zbierz 50 notatek do dziennika.",
+   "icon": "icons/indy/23.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Archiwista”."
+   ]
+  },
+  {
+   "id": "archivist",
+   "name": "Archiwista",
+   "nameEn": "Archivist",
+   "grade": "gold",
+   "cat": "collect",
+   "desc": "Zbierz wszystkie notatki do dziennika dostępne w grze.",
+   "icon": "icons/indy/24.jpg",
+   "guide": [
+    "497 notatek w dzienniku (Przygoda, Zlecenia, Odkrycia, Tajemnice) — w praktyce trofeum za 100%. Na koniec rozwiąż łamigłówkę w Sekretnym skarbcu (wymaga wszystkich 50 reliktów).",
+    {
+     "warn": "Według komentarzy graczy trofeum potrafi się zbugować (pojedyncze notatki się nie liczą). Sprawdzaj licznik dziennika po każdym regionie, zamiast zostawiać wszystko na koniec."
+    },
+    "Lokacje w poradniku PowerPyx „Indiana Jones and the Great Circle Collectible Walkthrough” (osobne strony dla Watykanu, Gizy i Sukhothai)."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Notatki w dzienniku",
+     "n": 497
+    }
+   ]
+  },
+  {
+   "id": "the-right-note",
+   "name": "Właściwy ton",
+   "nameEn": "The Right Note",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zdziel wroga gitarą.",
+   "icon": "icons/indy/25.jpg",
+   "guide": [
+    "Rozbij gitarę na głowie wroga. Gitary leżą zwykle w koszarach albo w nazistowskiej strefie rekreacji w Gizie."
+   ]
+  },
+  {
+   "id": "pest-control",
+   "name": "Robactwo pod kontrolą",
+   "nameEn": "Pest Control",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Uderz wroga packą na muchy.",
+   "icon": "icons/indy/26.jpg",
+   "guide": [
+    "Uderz wroga packą na muchy. Pewne miejsce: Zamek św. Anioła, przy reflektorze obok biura kapitana („Capitano”) leży packa na skrzyni — uderz nią kapitana."
+   ]
+  },
+  {
+   "id": "apple-of-discord",
+   "name": "Jabłko niezgody",
+   "nameEn": "Apple of Discord",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Traf wroga jabłkiem.",
+   "icon": "icons/indy/27.jpg",
+   "guide": [
+    "Rzuć jabłkiem we wroga (wybierz je w ręce i rzuć L2 + R2). Jabłka są w Marshall College i Watykanie. Jeśli masz w ręce inny owoc, zjedz go lub wyrzuć."
+   ]
+  },
+  {
+   "id": "a-little-tumble",
+   "name": "Delikatne pchnięcie",
+   "nameEn": "A Little Tumble",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zepchnij wroga z krawędzi.",
+   "icon": "icons/indy/28.jpg",
+   "guide": [
+    "Zepchnij wroga z krawędzi (R3). Najłatwiej strażników na wieżach."
+   ]
+  },
+  {
+   "id": "your-own-medicine",
+   "name": "Pięknym za nadobne",
+   "nameEn": "Your Own Medicine",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Rozbrój wroga biczem, a następnie użyj jego broni, by go znokautować.",
+   "icon": "icons/indy/29.jpg",
+   "guide": [
+    "Wytrąć wrogowi broń biczem (R1), podnieś ją i znokautuj go nią. Najłatwiej na lekkim przeciwniku, zanim broń się rozpadnie."
+   ]
+  },
+  {
+   "id": "offensive-defense",
+   "name": "Ofensywna defensywa",
+   "nameEn": "Offensive Defense",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Znokautuj wroga, używając wyłącznie kontrataków.",
+   "icon": "icons/indy/30.jpg",
+   "guide": [
+    "Znokautuj wroga samymi kontrami: blok (L1) tuż przed ciosem, potem jeden cios (L2/R2) i znowu blok."
+   ]
+  },
+  {
+   "id": "a-slippery-customer",
+   "name": "Śliski gość",
+   "nameEn": "A Slippery Customer",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zrób unik przed potężnym ciosem pięścią.",
+   "icon": "icons/indy/31.jpg",
+   "guide": [
+    "Gdy ciężki przeciwnik składa obie ręce do potężnego ciosu, zrób unik (lewa gałka w bok + X)."
+   ]
+  },
+  {
+   "id": "the-mad-priest",
+   "name": "Szalony ksiądz",
+   "nameEn": "The Mad Priest",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ zlecenie \"Szalony ksiądz\".",
+   "icon": "icons/indy/32.jpg",
+   "hidden": true,
+   "guide": [
+    "Zlecenie (Fieldwork) w regionie Watykan. Szczegóły w poradniku PowerPyx dla tego zlecenia. Po fabule nadal dostępne."
+   ]
+  },
+  {
+   "id": "a-savage-discovery",
+   "name": "Odkrycie Savage'a",
+   "nameEn": "A Savage Discovery",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ zlecenie \"Odkrycie Savage'a\".",
+   "icon": "icons/indy/33.jpg",
+   "hidden": true,
+   "guide": [
+    "Zlecenie (Fieldwork) w regionie Watykan. Szczegóły w poradniku PowerPyx dla tego zlecenia. Po fabule nadal dostępne."
+   ]
+  },
+  {
+   "id": "a-nun-in-trouble",
+   "name": "Zakonnica w opałach",
+   "nameEn": "A Nun in Trouble",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ zlecenie \"Zakonnica w opałach\".",
+   "icon": "icons/indy/34.jpg",
+   "hidden": true,
+   "guide": [
+    "Zlecenie (Fieldwork) w regionie Watykan. Szczegóły w poradniku PowerPyx dla tego zlecenia. Po fabule nadal dostępne."
+   ]
+  },
+  {
+   "id": "secret-of-the-queen-mother",
+   "name": "Sekret królowej matki",
+   "nameEn": "Secret of the Queen Mother",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ zlecenie \"Sekret królowej matki\".",
+   "icon": "icons/indy/35.jpg",
+   "hidden": true,
+   "guide": [
+    "Zlecenie (Fieldwork) w regionie Giza. Szczegóły w poradniku PowerPyx dla tego zlecenia. Po fabule nadal dostępne."
+   ]
+  },
+  {
+   "id": "sanctuary-of-the-guardians",
+   "name": "Sanktuarium strażników",
+   "nameEn": "Sanctuary of the Guardians",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ zlecenie \"Sanktuarium strażników\".",
+   "icon": "icons/indy/36.jpg",
+   "hidden": true,
+   "guide": [
+    "Zlecenie (Fieldwork) w regionie Giza. Szczegóły w poradniku PowerPyx dla tego zlecenia. Po fabule nadal dostępne."
+   ]
+  },
+  {
+   "id": "savage-predicament",
+   "name": "Kłopoty Savage'a",
+   "nameEn": "Savage Predicament",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ zlecenie \"Kłopoty Savage'a\".",
+   "icon": "icons/indy/37.jpg",
+   "hidden": true,
+   "guide": [
+    "Zlecenie (Fieldwork) w regionie Giza. Szczegóły w poradniku PowerPyx dla tego zlecenia. Po fabule nadal dostępne."
+   ]
+  },
+  {
+   "id": "the-kid-who-vanished",
+   "name": "Chłopak, który zaginął",
+   "nameEn": "The Kid Who Vanished",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ zlecenie \"Chłopak, który zaginął\".",
+   "icon": "icons/indy/38.jpg",
+   "hidden": true,
+   "guide": [
+    "Zlecenie (Fieldwork) w regionie Sukhothai. Szczegóły w poradniku PowerPyx dla tego zlecenia. Po fabule nadal dostępne."
+   ]
+  },
+  {
+   "id": "a-study-in-fear",
+   "name": "Studium strachu",
+   "nameEn": "A Study in Fear",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ zlecenie \"Studium strachu\".",
+   "icon": "icons/indy/39.jpg",
+   "hidden": true,
+   "guide": [
+    "Zlecenie (Fieldwork) w regionie Sukhothai. Szczegóły w poradniku PowerPyx dla tego zlecenia. Po fabule nadal dostępne."
+   ]
+  },
+  {
+   "id": "lost-in-the-past",
+   "name": "Zagubiony w przeszłości",
+   "nameEn": "Lost in the Past",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ zlecenie \"Zagubiony w przeszłości\".",
+   "icon": "icons/indy/40.jpg",
+   "hidden": true,
+   "guide": [
+    "Zlecenie (Fieldwork) w regionie Sukhothai. Szczegóły w poradniku PowerPyx dla tego zlecenia. Po fabule nadal dostępne."
+   ]
+  },
+  {
+   "id": "little-horn",
+   "name": "Rożek",
+   "nameEn": "Little Horn",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zjedz cornetto.",
+   "icon": "icons/indy/41.jpg",
+   "guide": [
+    "Zjedz cornetto — przy pierwszej wizycie w biurze Antonia w Watykanie, w koszyku na stole przy oknie. Często się odradza."
+   ]
+  },
+  {
+   "id": "bread-is-life",
+   "name": "Chleb to życie",
+   "nameEn": "Bread is Life",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zjedz chleb aish baladi.",
+   "icon": "icons/indy/42.jpg",
+   "guide": [
+    "Zjedz chleb aish baladi — Giza: obóz robotników, wioska, koszary."
+   ]
+  },
+  {
+   "id": "celestial-delight",
+   "name": "Niebiańska rozkosz",
+   "nameEn": "Celestial Delight",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zjedz karambolę.",
+   "icon": "icons/indy/43.jpg",
+   "guide": [
+    "Zjedz karambolę — Sukhothai: wioska Khaimuk Saksit, obozy i namioty z jedzeniem (też obóz Vossa)."
+   ]
+  },
+  {
+   "id": "filling-in-the-blanks",
+   "name": "Lubię wracać tam",
+   "nameEn": "Filling in the Blanks",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Odwiedź ponownie lokację.",
+   "icon": "icons/indy/44.jpg",
+   "guide": [
+    "Dziennik › Podróże: wybierz odwiedzoną lokację i naciśnij kwadrat. Dostępne od dotarcia do Watykanu."
+   ]
+  },
+  {
+   "id": "shutterbug",
+   "name": "Fotomaniak",
+   "nameEn": "Shutterbug",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Wykonaj 50 fotografii do dziennika.",
+   "icon": "icons/indy/45.jpg",
+   "guide": [
+    "Wpadnie przy okazji trofeum „Archiwista”."
+   ]
+  }
+ ]
+}
