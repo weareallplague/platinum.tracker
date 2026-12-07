@@ -1,0 +1,1170 @@
+{
+ "title": "Ghost of Tsushima",
+ "short": "Tsushima",
+ "platform": "PS5",
+ "cover": "covers/got.jpg",
+ "theme": {
+  "a": "#e8473c",
+  "b": "#f2c14e",
+  "c": "#f4efe6"
+ },
+ "cats": {
+  "side": "Opowieści i wyzwalanie",
+  "activity": "Walka",
+  "collect": "Znajdźki"
+ },
+ "meta": [
+  {
+   "k": "Trofea",
+   "v": "52"
+  },
+  {
+   "k": "Czas",
+   "v": "40–60 h"
+  },
+  {
+   "k": "Trudność",
+   "v": "3/10"
+  },
+  {
+   "k": "Przegapialne",
+   "v": "0"
+  },
+  {
+   "k": "Online",
+   "v": "Nie"
+  }
+ ],
+ "note": "Poradnik oparty na PowerPyx (Ghost of Tsushima Trophy Guide & Roadmap). Oficjalne polskie nazwy i opisy trofeów oraz ikony z wersji gry na PC (Director's Cut). Nazwy opowieści po angielsku, jak w poradnikach. Lista podstawowej gry — Wyspa Iki i Legendy mają osobne listy.",
+ "roadmap": [
+  {
+   "title": "Etap 1 · Fabuła",
+   "body": "Przejdź fabułę (możesz na łatwym). Po drodze rób, co chcesz. Załóż talizman Inari (więcej zapasów) i zbroję podróżnika (wykrywa artefakty). Zbieraj zapasy na katanę i zbroję Sakai. Zrób „Miłego spadania” póki masz posterunki. Rób ręczne zapisy co godzinę!"
+  },
+  {
+   "title": "Etap 2 · Wyzwalanie",
+   "body": "Po fabule wszystkie obozy są na mapie. Wyzwól 56 obszarów — odsłonisz mapę i wszystkie znajdźki jako „?”."
+  },
+  {
+   "title": "Etap 3 · Opowieści i znajdźki",
+   "body": "61 opowieści pobocznych, 7 mitycznych, 25 pojedynków, gorące źródła, bambusy, kapliczki shinto i Inari, latarnie, haiku, handlarze barwników, 20 zapisków, 20 artefaktów, 5 świerszczy i 10 ukrytych ołtarzy."
+  },
+  {
+   "title": "Etap 4 · Sprzątanie",
+   "body": "Cosplayer klanu Cooper, lament przy grobie Taki, 5 zabójstw w prowokacji, ulepszenia katany i zbroi, tryb fotograficzny. Wrogów po wyzwoleniu mapy znajdziesz w patrolach na drogach."
+  }
+ ],
+ "id": "got",
+ "trophies": [
+  {
+   "id": "platinum",
+   "name": "Żywa legenda",
+   "nameEn": "Living Legend",
+   "grade": "platinum",
+   "cat": "story",
+   "desc": "Zdobądź wszystkie osiągnięcia z podstawowej wersji gry.",
+   "icon": "icons/got/0.jpg",
+   "guide": [
+    "Platyna za wszystkie pozostałe 51 trofea podstawowej gry. Wyspa Iki i tryb Legendy nie są potrzebne.",
+    "Nic nie jest przegapialne — po fabule zostaje swobodna eksploracja. Poziom trudności nie ma znaczenia.",
+    {
+     "warn": "Gra potrafi zablokować postęp zadania (znacznik znika, zadanie nie da się ukończyć). Rób ręczny zapis co godzinę albo po każdej opowieści — jedynym ratunkiem jest wczytanie starszego zapisu."
+    }
+   ]
+  },
+  {
+   "id": "gathering-storm",
+   "name": "Nadciągająca burza",
+   "nameEn": "Gathering Storm",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Odzyskaj katanę klanu Sakaiów.",
+   "icon": "icons/got/1.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Wpada w Prologu, po wyborze konia."
+   ]
+  },
+  {
+   "id": "point-of-no-return",
+   "name": "Bez odwrotu",
+   "nameEn": "Point of No Return",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Złam swoje zasady, aby pomóc nowej przyjaciółce.",
+   "icon": "icons/got/2.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Akt 1, po opowieści „The Warrior's Code”."
+   ]
+  },
+  {
+   "id": "company-of-wolves",
+   "name": "W towarzystwie wilków",
+   "nameEn": "Company of Wolves",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Zwerbuj roninów ze Słomianych Kapeluszy.",
+   "icon": "icons/got/3.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Akt 1, po opowieści „The Tale of Ryuzo”."
+   ]
+  },
+  {
+   "id": "stoking-the-flame",
+   "name": "Wzniecanie ognia",
+   "nameEn": "Stoking the Flame",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Ocal Takę z niewoli Mongołów.",
+   "icon": "icons/got/4.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Akt 1, po opowieści „The Broken Blacksmith”."
+   ]
+  },
+  {
+   "id": "family-reunion",
+   "name": "Rodzinne spotkanie",
+   "nameEn": "Family Reunion",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Uwolnij pana Shimurę z niewoli chana.",
+   "icon": "icons/got/5.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Akt 1, po opowieści „Shadow of the Samurai”."
+   ]
+  },
+  {
+   "id": "leader-of-the-people",
+   "name": "Przywódca ludu",
+   "nameEn": "Leader of the People",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Zagrzej do walki wieśniaków z Yarikawy.",
+   "icon": "icons/got/6.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Akt 2, po opowieści „The Ghost of Yarikawa”."
+   ]
+  },
+  {
+   "id": "birthright",
+   "name": "Pierworództwo",
+   "nameEn": "Birthright",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Odzyskaj zbroję swojego ojca.",
+   "icon": "icons/got/7.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Akt 2, po opowieści „Ghosts from the Past” (dopiero po jej ukończeniu, nie przy założeniu zbroi)."
+   ]
+  },
+  {
+   "id": "dying-embers",
+   "name": "Gasnący żar",
+   "nameEn": "Dying Embers",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Pozbądź się zdrajców w imieniu poległego przyjaciela.",
+   "icon": "icons/got/8.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Akt 2, po opowieści „A Reckoning in Blood”."
+   ]
+  },
+  {
+   "id": "the-ghost",
+   "name": "Duch",
+   "nameEn": "The Ghost",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Zaakceptuj swoją nową tożsamość.",
+   "icon": "icons/got/9.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Akt 2, po opowieści „From the Darkness”."
+   ]
+  },
+  {
+   "id": "the-exiled-alliance",
+   "name": "Przymierze wygnanych",
+   "nameEn": "The Exiled Alliance",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Spotkaj się z sojusznikami na mroźnej północy.",
+   "icon": "icons/got/10.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Akt 3, po opowieści „Wolves at the Gates”."
+   ]
+  },
+  {
+   "id": "sovereign-end",
+   "name": "Koniec imperium",
+   "nameEn": "Sovereign End",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Skonfrontuj się z chanem.",
+   "icon": "icons/got/11.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Akt 3, po opowieści „Eternal Blue Sky”."
+   ]
+  },
+  {
+   "id": "mono-no-aware",
+   "name": "Mono no aware",
+   "nameEn": "Mono No Aware",
+   "grade": "gold",
+   "cat": "story",
+   "desc": "Odrzuć przeszłość i zaakceptuj brzemię nowego życia.",
+   "icon": "icons/got/12.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Po ukończeniu fabuły (po „The Tale of Lord Shimura”)."
+   ]
+  },
+  {
+   "id": "the-warrior-monk",
+   "name": "Wojowniczy mnich",
+   "nameEn": "The Warrior Monk",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ wszystkie opowieści Noria.",
+   "icon": "icons/got/13.jpg",
+   "hidden": true,
+   "guide": [
+    "9 opowieści Noria — wpadną przy okazji „Pomocnej broni”."
+   ],
+   "steps": [
+    {
+     "id": "n1",
+     "t": "The Last Warrior Monk"
+    },
+    {
+     "id": "n2",
+     "t": "Three Actions, Three Illusions"
+    },
+    {
+     "id": "n3",
+     "t": "Ghosts in the Fog"
+    },
+    {
+     "id": "n4",
+     "t": "The Birth of Suffering"
+    },
+    {
+     "id": "n5",
+     "t": "The Blood Sutra"
+    },
+    {
+     "id": "n6",
+     "t": "The Cause of Suffering"
+    },
+    {
+     "id": "n7",
+     "t": "The End of Suffering"
+    },
+    {
+     "id": "n8",
+     "t": "The Guardian of Tsushima"
+    },
+    {
+     "id": "n9",
+     "t": "This Threefold World"
+    }
+   ]
+  },
+  {
+   "id": "the-vengeful-warrior",
+   "name": "Mściwa wojowniczka",
+   "nameEn": "The Vengeful Warrior",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ wszystkie opowieści Masako.",
+   "icon": "icons/got/14.jpg",
+   "hidden": true,
+   "guide": [
+    "9 opowieści pani Masako. Zadanie „A Mother's Peace” nie jest wymagane."
+   ],
+   "steps": [
+    {
+     "id": "m1",
+     "t": "The Tale of Lady Masako"
+    },
+    {
+     "id": "m2",
+     "t": "The Headman"
+    },
+    {
+     "id": "m3",
+     "t": "The Husband"
+    },
+    {
+     "id": "m4",
+     "t": "The Traitor"
+    },
+    {
+     "id": "m5",
+     "t": "The Fool"
+    },
+    {
+     "id": "m6",
+     "t": "The Family Man"
+    },
+    {
+     "id": "m7",
+     "t": "The Thief"
+    },
+    {
+     "id": "m8",
+     "t": "The Conspirator"
+    },
+    {
+     "id": "m9",
+     "t": "The Sister Betrayed"
+    }
+   ]
+  },
+  {
+   "id": "the-unbending-archer",
+   "name": "Nieugięty łucznik",
+   "nameEn": "The Unbending Archer",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ wszystkie opowieści Ishikawy.",
+   "icon": "icons/got/15.jpg",
+   "hidden": true,
+   "guide": [
+    "9 opowieści senseia Ishikawy."
+   ],
+   "steps": [
+    {
+     "id": "i1",
+     "t": "The Tale of Sensei Ishikawa"
+    },
+    {
+     "id": "i2",
+     "t": "The Sensei and the Student"
+    },
+    {
+     "id": "i3",
+     "t": "The Past Never Passes"
+    },
+    {
+     "id": "i4",
+     "t": "The Way of the Bow"
+    },
+    {
+     "id": "i5",
+     "t": "Dreams of Conquest"
+    },
+    {
+     "id": "i6",
+     "t": "The Ghost and the Demon Sensei"
+    },
+    {
+     "id": "i7",
+     "t": "The Terror of Otsuna"
+    },
+    {
+     "id": "i8",
+     "t": "Friends in Passing"
+    },
+    {
+     "id": "i9",
+     "t": "Laid to Rest"
+    }
+   ]
+  },
+  {
+   "id": "the-headstrong-thief",
+   "name": "Uparta złodziejka",
+   "nameEn": "The Headstrong Thief",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ wszystkie opowieści Yuny.",
+   "icon": "icons/got/16.jpg",
+   "hidden": true,
+   "guide": [
+    "4 opowieści Yuny."
+   ],
+   "steps": [
+    {
+     "id": "y1",
+     "t": "The Tale of Yuna"
+    },
+    {
+     "id": "y2",
+     "t": "Silent Death"
+    },
+    {
+     "id": "y3",
+     "t": "The Black Wolf"
+    },
+    {
+     "id": "y4",
+     "t": "Message in Blood"
+    }
+   ]
+  },
+  {
+   "id": "teller-of-tales",
+   "name": "Mistrz opowieści",
+   "nameEn": "Teller of Tales",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Ukończ wszystkie mityczne opowieści.",
+   "icon": "icons/got/17.jpg",
+   "guide": [
+    "7 opowieści mitycznych. Dają mityczne techniki i zbroje. Zaczynasz je, rozmawiając z muzykami (ikona opowieści na mapie)."
+   ],
+   "steps": [
+    {
+     "id": "t1",
+     "t": "The Heavenly Strike"
+    },
+    {
+     "id": "t2",
+     "t": "The Curse of Uchitsune"
+    },
+    {
+     "id": "t3",
+     "t": "The Legend of Tadayori"
+    },
+    {
+     "id": "t4",
+     "t": "The Six Blades of Kojiro"
+    },
+    {
+     "id": "t5",
+     "t": "The Unbreakable Gosaku"
+    },
+    {
+     "id": "t6",
+     "t": "The Spirit of Yarikawa's Vengeance"
+    },
+    {
+     "id": "t7",
+     "t": "The Undying Flame"
+    }
+   ]
+  },
+  {
+   "id": "helping-sword-hand",
+   "name": "Pomocna broń",
+   "nameEn": "Helping Sword Hand",
+   "grade": "gold",
+   "cat": "side",
+   "desc": "Ukończ wszystkie opowieści Cuszimy.",
+   "icon": "icons/got/18.jpg",
+   "guide": [
+    "Wszystkie 61 opowieści pobocznych („Opowieści Cuszimy”) — srebrna ikona twarzy albo 4 srebrne kropki na mapie. Przy okazji wpadną trofea za Noria, Masako, Ishikawę i Yunę.",
+    "Po wyzwoleniu regionu wszystkie zadania pokażą się na mapie jako „?”. Nie zostawiaj opowieści w połowie — bywają z tym błędy."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Ukończone opowieści poboczne",
+     "n": 61
+    }
+   ]
+  },
+  {
+   "id": "flash-of-steel",
+   "name": "Błysk stali",
+   "nameEn": "Flash of Steel",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Pokonaj 20 wrogów kontratakami po wykonaniu perfekcyjnego parowania.",
+   "icon": "icons/got/19.jpg",
+   "guide": [
+    "Kup umiejętność „Perfect Parry” (Techniki → Samuraj → Odbijanie). Sparuj tuż przed ciosem i od razu kontruj — kontratak musi ZABIĆ wroga. Najłatwiej pod koniec gry z w pełni ulepszoną kataną albo na osłabionych wrogach."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Zabici kontratakiem po idealnym parowaniu",
+     "n": 20
+    }
+   ]
+  },
+  {
+   "id": "witness-protection",
+   "name": "No to strzała",
+   "nameEn": "Witness Protection",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zastrzel przerażonego wroga strzałą, gdy ucieka.",
+   "icon": "icons/got/20.jpg",
+   "hidden": true,
+   "guide": [
+    "Przestrasz wroga (upada i ucieka): Postawa Ducha, zatrute strzałki z dmuchawki na dwóch wrogach, umiejętność „Terrifying Parry”, mityczne techniki albo prowokacja w ulepszonej zbroi Sakai.",
+    "Gdy ucieka, trafi go strzałą w plecy — nie musi zginąć. Po wyzwoleniu mapy wrogów znajdziesz w patrolach na głównych drogach."
+   ]
+  },
+  {
+   "id": "all-in-the-wrist",
+   "name": "To kwestia nadgarstka",
+   "nameEn": "All in the Wrist",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Pokonaj maksymalną liczbę wrogów podczas jednej prowokacji.",
+   "icon": "icons/got/21.jpg",
+   "guide": [
+    "Potrzebujesz 5 zabójstw w jednej prowokacji (Standoff):",
+    "Prowokację zaczynasz strzałką w górę, gdy pojawi się podpowiedź. Przytrzymaj trójkąt i puść, gdy wróg rusza; przy kolejnych wrogach tylko krótko stukaj trójkąt, gdy szarżują.",
+    {
+     "tip": "Rób to na wolnych bandytach w białych szatach z 1. regionu (Izuhara) — późni wrogowie markują ataki."
+    }
+   ],
+   "steps": [
+    {
+     "id": "armor",
+     "t": "W pełni ulepszona zbroja klanu Sakai",
+     "d": "+2 do serii prowokacji. Dostajesz ją w akcie 2.",
+     "x": true
+    },
+    {
+     "id": "skill",
+     "t": "Umiejętności Standoff Streak + Improved Standoff Streak",
+     "d": "Techniki → Duch → Evolving Tactics. Kolejne +2.",
+     "x": true
+    },
+    {
+     "id": "do",
+     "t": "5 zabójstw w jednej prowokacji"
+    }
+   ]
+  },
+  {
+   "id": "open-for-business",
+   "name": "Zapraszamy klientów",
+   "nameEn": "Open for Business",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Pomyślnie oszołom wrogów 50 razy.",
+   "icon": "icons/got/22.jpg",
+   "guide": [
+    "Ogłuszenie = opróżnienie białego paska nad głową wroga (jego garda). Używaj właściwej postawy: Kamień na miecze, Woda na tarcze, Wiatr na włócznie, Księżyc na brutali. Wpadnie przy okazji."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Ogłuszenia",
+     "n": 50
+    }
+   ]
+  },
+  {
+   "id": "there-can-be-only-one",
+   "name": "Może zostać tylko jeden",
+   "nameEn": "There Can Be Only One",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Pomyślnie ukończ każdy pojedynek.",
+   "icon": "icons/got/23.jpg",
+   "guide": [
+    "Wszystkie 25 pojedynków (walki z nazwanym przeciwnikiem z paskiem zdrowia u góry). Są w fabule, opowieściach i wyzwalanych obszarach — wpadną przy okazji."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Wygrane pojedynki",
+     "n": 25
+    }
+   ]
+  },
+  {
+   "id": "have-a-nice-fall",
+   "name": "Miłego spadania",
+   "nameEn": "Have a Nice Fall",
+   "grade": "silver",
+   "cat": "activity",
+   "desc": "Zabij wroga, zrzucając go z dużej wysokości.",
+   "icon": "icons/got/24.jpg",
+   "hidden": true,
+   "guide": [
+    "Kup Shoulder Charge (Techniki → Samuraj → Unik; kółko w biegu) albo Strengthened Typhoon Kick (Postawa Wiatru, przytrzymaj trójkąt — łatwiejszy). Zepchnij wroga z min. 5 m — musi zginąć od upadku.",
+    {
+     "warn": "Zrób to wcześnie, póki masz niewyzwolone posterunki — wrogowie stoją tam w stałych miejscach przy krawędziach (np. Derelict Mine w Izuharze). Później zostaną tylko losowe patrole."
+    }
+   ]
+  },
+  {
+   "id": "haunting-precision",
+   "name": "Upiorna precyzja",
+   "nameEn": "Haunting Precision",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zabij 20 wrogów atakami z Postawy Ducha.",
+   "icon": "icons/got/25.jpg",
+   "guide": [
+    "Postawę Ducha dostajesz w akcie 2 („The Ghost of Yarikawa”). Ładujesz ją, zabijając 7 wrogów z rzędu bez obrywania albo skrytobójstwem przywódcy; włączasz L3+R3.",
+    "Jedno użycie to maks. 3 zabójstwa — powtarzaj. Najłatwiej z ulepszonym sprzętem na bandytach na południu Izuhary."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Zabici w Postawie Ducha",
+     "n": 20
+    }
+   ]
+  },
+  {
+   "id": "the-ghost-of-legend",
+   "name": "Duch z legend",
+   "nameEn": "The Ghost of Legend",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zostań legendą, aby zdobyć tytuł Ducha Cuszimy.",
+   "icon": "icons/got/26.jpg",
+   "guide": [
+    "Ranga Legendy (prawy górny róg mapy) rośnie za opowieści i wyzwolone obszary. Wpadnie na pewno przy reszcie trofeów."
+   ]
+  },
+  {
+   "id": "quick-study",
+   "name": "Pojętny uczeń",
+   "nameEn": "Quick Study",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Naucz się Postawy Kamienia, Wody, Wiatru i Księżyca.",
+   "icon": "icons/got/27.jpg",
+   "guide": [
+    "Postawy odblokowujesz, zabijając przywódców wrogów (lepsza zbroja). Wpadnie samo przy fabule i wyzwalaniu obszarów."
+   ],
+   "steps": [
+    {
+     "id": "stone",
+     "t": "Postawa Kamienia"
+    },
+    {
+     "id": "water",
+     "t": "Postawa Wody"
+    },
+    {
+     "id": "wind",
+     "t": "Postawa Wiatru"
+    },
+    {
+     "id": "moon",
+     "t": "Postawa Księżyca"
+    }
+   ]
+  },
+  {
+   "id": "every-trick-in-the-book",
+   "name": "Każda sztuka i sztuczka",
+   "nameEn": "Every Trick in the Book",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Poznaj wszystkie techniki rzucania bronią Ducha.",
+   "icon": "icons/got/28.jpg",
+   "guide": [
+    "Kup w Techniki → Duch → Bronie Ducha sześć umiejętności. Kolejne kategorie odblokowują się wraz z rangą Legendy."
+   ],
+   "steps": [
+    {
+     "id": "kunai",
+     "t": "Kunai"
+    },
+    {
+     "id": "bomb",
+     "t": "Bomba prochowa (Black Powder Bomb)"
+    },
+    {
+     "id": "smoke",
+     "t": "Bomba dymna"
+    },
+    {
+     "id": "sticky",
+     "t": "Bomba lepka"
+    },
+    {
+     "id": "chime",
+     "t": "Dzwonek wietrzny (Wind Chime)"
+    },
+    {
+     "id": "fire",
+     "t": "Petarda (Firecracker)"
+    }
+   ]
+  },
+  {
+   "id": "the-perfect-storm",
+   "name": "Mistrz miecza",
+   "nameEn": "The Perfect Storm",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "W pełni ulepsz swój miecz.",
+   "icon": "icons/got/29.jpg",
+   "guide": [
+    "Ulepszasz katanę Sakai u płatnerzy (np. Golden Temple w Izuharze). Potrzeba zapasów, żelaza, stali i złota — głównie z mongolskich posterunków.",
+    {
+     "tip": "Talizman Inari (kapliczka shinto Arrow Peak w Izuharze) zwiększa ilość zapasów. Nie wydawaj zapasów na zbędne zbroje — potrzebujesz ich na katanę i zbroję Sakai."
+    }
+   ]
+  },
+  {
+   "id": "a-charming-man",
+   "name": "Mistrz talizmanów",
+   "nameEn": "A Charming Man",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Umieść talizman w każdym z 6 dostępnych miejsc.",
+   "icon": "icons/got/30.jpg",
+   "guide": [
+    "6 miejsc na talizmany odblokowujesz w kapliczkach Inari (lisie nory). Potem załóż 6 dowolnych talizmanów."
+   ]
+  },
+  {
+   "id": "gifted",
+   "name": "Obdarowanie",
+   "nameEn": "Gifted",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zbierz 10 darów.",
+   "icon": "icons/got/31.jpg",
+   "guide": [
+    "Dary odbierasz przy ołtarzach darów (np. Golden Temple). Nowe pojawiają się z postępem fabuły — po fabule masz ich więcej niż 10."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Odebrane dary",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "slay",
+   "name": "Zabójczy wygląd",
+   "nameEn": "Slay",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zdobądź 30 elementów rynsztunku kosmetycznego.",
+   "icon": "icons/got/32.jpg",
+   "guide": [
+    "Najszybciej przez haiku i filary honoru — każde (poza fabularnymi) daje element kosmetyczny. Umiejętność „Wind of Vanity” prowadzi do nich wiatrem. Jest ich 59, potrzeba 30."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Elementy kosmetyczne",
+     "n": 30
+    }
+   ]
+  },
+  {
+   "id": "light-the-way",
+   "name": "Światełko w tunelu",
+   "nameEn": "Light the Way",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Rozpal płomień w każdej z latarni morskich na Cuszimie.",
+   "icon": "icons/got/33.jpg",
+   "guide": [
+    "8 latarni morskich — wejdź i rozpal ogień. Pojawiają się na mapie jako „?” po wyzwoleniu regionu."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Rozpalone latarnie",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "den-of-thieves",
+   "name": "Kryjówka złodziei",
+   "nameEn": "Den of Thieves",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Odkryj zatokę Umugi.",
+   "icon": "icons/got/34.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Akt 2, na początku opowieści „A Message in Fire” — pierwszej misji w Toyotamie."
+   ]
+  },
+  {
+   "id": "favor-of-the-kami",
+   "name": "Łaska kami",
+   "nameEn": "Favor of the Kami",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Odszukaj wszystkie kapliczki shinto na Cuszimie i pomódl się przy nich.",
+   "icon": "icons/got/35.jpg",
+   "guide": [
+    "16 kapliczek shinto — każda to wspinaczka na końcu której modlisz się przy ołtarzu. Dają talizmany."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Kapliczki shinto",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "id": "honor-the-unseen",
+   "name": "Pomódl się do kami",
+   "nameEn": "Honor the Unseen",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Pokłoń się przed 10 ukrytymi ołtarzami w Cuszimie.",
+   "icon": "icons/got/36.jpg",
+   "hidden": true,
+   "guide": [
+    "Ukryte ołtarze NIE są zaznaczone na mapie. To małe kapliczki, przy których klękasz (przesuń w dół na touchpadzie). Potrzebujesz 10 — szukaj na poradniku „Hidden Altar Locations”."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Ukryte ołtarze",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "lost-and-found",
+   "name": "Zgubione i znalezione",
+   "nameEn": "Lost and Found",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Odkryj filar honoru i weź zestaw do ozdabiania miecza.",
+   "icon": "icons/got/37.jpg",
+   "hidden": true,
+   "guide": [
+    "Znajdź jeden dowolny filar honoru (jest ich 23) i weź zestaw do miecza."
+   ]
+  },
+  {
+   "id": "monochrome-masters",
+   "name": "Mistrzowie czerni i bieli",
+   "nameEn": "Monochrome Masters",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Kup przedmiot od handlarzy czarnymi i białymi barwnikami.",
+   "icon": "icons/got/38.jpg",
+   "hidden": true,
+   "guide": [
+    "Są 2 handlarze barwników: czarnego i białego. Kup przedmiot u obu (ikony handlarzy na mapie w Toyotamie i Kamiagacie)."
+   ],
+   "steps": [
+    {
+     "id": "black",
+     "t": "Handlarz czarnym barwnikiem"
+    },
+    {
+     "id": "white",
+     "t": "Handlarz białym barwnikiem"
+    }
+   ]
+  },
+  {
+   "id": "cooper-clan-cosplayer",
+   "name": "Cosplayer klanu Cooper",
+   "nameEn": "Cooper Clan Cosplayer",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Przebierz się za legendarnego złodzieja.",
+   "icon": "icons/got/39.jpg",
+   "hidden": true,
+   "guide": [
+    "Strój legendarnego złodzieja (nawiązanie do Sly Coopera). Załóż jednocześnie wszystkie części — trofeum wpada od razu. Część jest dostępna dopiero w akcie 3.",
+    {
+     "tip": "Źródła różnią się co do pełnej listy — w praktyce: zbroja Gosaku, niebieski barwnik Ocean's Guardian, opaska Crooked Kama, maska Thief's Wrap i zestaw do miecza Sly Tanuki."
+    }
+   ],
+   "steps": [
+    {
+     "id": "armor",
+     "t": "Zbroja Gosaku",
+     "d": "Opowieść mityczna „The Unbreakable Gosaku”."
+    },
+    {
+     "id": "dye",
+     "t": "Barwnik Ocean's Guardian",
+     "d": "Kupisz u kupców po zdobyciu zbroi Gosaku."
+    },
+    {
+     "id": "head",
+     "t": "Opaska Crooked Kama Headband"
+    },
+    {
+     "id": "mask",
+     "t": "Maska Thief's Wrap"
+    },
+    {
+     "id": "kit",
+     "t": "Zestaw do miecza Sly Tanuki"
+    },
+    {
+     "id": "wear",
+     "t": "Załóż wszystko naraz"
+    }
+   ]
+  },
+  {
+   "id": "dirge-of-the-fallen-forge",
+   "name": "Lament upadłej kuźni",
+   "nameEn": "Dirge of the Fallen Forge",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zagraj „Lament burzy” na grobie przyjaciela.",
+   "icon": "icons/got/40.jpg",
+   "hidden": true,
+   "guide": [
+    "Zbierz 5 śpiewających świerszczy (cmentarze) — odblokujesz pieśń „Lament of the Storm” na flet.",
+    "Po opowieści „A Reckoning in Blood” (akt 2) idź do grobu Taki w prefekturze Yarikawa (Toyotama, ma szybką podróż). Wybierz pieśń w Ekwipunek → Akcesoria → Flet i zagraj (przesuń w lewo na touchpadzie)."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Śpiewające świerszcze",
+     "n": 5
+    },
+    {
+     "id": "play",
+     "t": "Zagraj „Lament of the Storm” przy grobie Taki"
+    }
+   ]
+  },
+  {
+   "id": "a-moment-in-time",
+   "name": "Zawieszony w czasie",
+   "nameEn": "A Moment in Time",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Dostosuj wygląd zdjęcia w trybie fotograficznym.",
+   "icon": "icons/got/41.jpg",
+   "guide": [
+    "Włącz tryb fotograficzny (strzałka w prawo) i dodaj cokolwiek strzałką w górę, np. efekt. Wpada od razu."
+   ]
+  },
+  {
+   "id": "avid-reader",
+   "name": "Zapalony czytelnik",
+   "nameEn": "Avid Reader",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zbierz 20 zapisków.",
+   "icon": "icons/got/42.jpg",
+   "guide": [
+    "Zapiski znajdziesz przy okazji — 40 w grze, potrzeba 20. Zbroja podróżnika wibruje pad w pobliżu znajdziek."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Zapiski",
+     "n": 20
+    }
+   ]
+  },
+  {
+   "id": "know-your-enemy",
+   "name": "Znaj swojego wroga",
+   "nameEn": "Know Your Enemy",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zbierz 20 mongolskich artefaktów.",
+   "icon": "icons/got/43.jpg",
+   "guide": [
+    "50 artefaktów mongolskich w grze, potrzeba 20 — głównie w obozach. Zbroja podróżnika pomaga je wykryć."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Artefakty mongolskie",
+     "n": 20
+    }
+   ]
+  },
+  {
+   "id": "body-mind-and-spirit",
+   "name": "Ciało, umysł i dusza",
+   "nameEn": "Body, Mind, and Spirit",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Odwiedź wszystkie gorące źródła i kapliczki Inari, skomponuj wszystkie haiku i wykonaj wszystkie ćwiczenia przy bambusowych stojakach.",
+   "icon": "icons/got/44.jpg",
+   "guide": [
+    "Komplet czterech typów znajdziek. Wszystkie pokażą się jako „?” po wyzwoleniu regionów. Lisie nory przy okazji odblokują 6 miejsc na talizmany."
+   ],
+   "steps": [
+    {
+     "id": "hs",
+     "t": "Gorące źródła",
+     "n": 18
+    },
+    {
+     "id": "inari",
+     "t": "Kapliczki Inari (lisie nory)",
+     "n": 49
+    },
+    {
+     "id": "haiku",
+     "t": "Haiku",
+     "n": 19
+    },
+    {
+     "id": "bamboo",
+     "t": "Bambusowe stojaki",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "id": "hero-of-the-people",
+   "name": "Bohater ludu",
+   "nameEn": "Hero of the People",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wyzwól 12 okupowanych obszarów w Izuharze.",
+   "icon": "icons/got/45.jpg",
+   "guide": [
+    "Wyzwalaj okupowane obszary w regionie Izuhara — obozy (czerwone kropki: wybij wrogów), farmy (wybij wrogów i uwolnij rolników) i twierdze (znajdź sztandary, wybij wszystkich, wysadź beczki prochu). Po fabule wszystkie pozostałe obozy są zaznaczone na mapie."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Wyzwolone obszary",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "id": "a-fight-for-the-isle",
+   "name": "Walka o wyspę",
+   "nameEn": "A Fight For The Isle….",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wyzwól wszystkie okupowane obszary w Izuharze.",
+   "icon": "icons/got/46.jpg",
+   "guide": [
+    "Wyzwalaj okupowane obszary w regionie Izuhara — obozy (czerwone kropki: wybij wrogów), farmy (wybij wrogów i uwolnij rolników) i twierdze (znajdź sztandary, wybij wszystkich, wysadź beczki prochu). Po fabule wszystkie pozostałe obozy są zaznaczone na mapie."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Wyzwolone obszary",
+     "n": 24
+    }
+   ]
+  },
+  {
+   "id": "good-riddance",
+   "name": "Krzyżyk na drogę",
+   "nameEn": "Good Riddance",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wyzwól 8 okupowanych obszarów w Toyotamie.",
+   "icon": "icons/got/47.jpg",
+   "guide": [
+    "Wyzwalaj okupowane obszary w regionie Toyotama — obozy (czerwone kropki: wybij wrogów), farmy (wybij wrogów i uwolnij rolników) i twierdze (znajdź sztandary, wybij wszystkich, wysadź beczki prochu). Po fabule wszystkie pozostałe obozy są zaznaczone na mapie."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Wyzwolone obszary",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "securing-sanctuary",
+   "name": "Sanktuarium spokoju",
+   "nameEn": "Securing Sanctuary….",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wyzwól wszystkie okupowane obszary w Toyotamie.",
+   "icon": "icons/got/48.jpg",
+   "guide": [
+    "Wyzwalaj okupowane obszary w regionie Toyotama — obozy (czerwone kropki: wybij wrogów), farmy (wybij wrogów i uwolnij rolników) i twierdze (znajdź sztandary, wybij wszystkich, wysadź beczki prochu). Po fabule wszystkie pozostałe obozy są zaznaczone na mapie."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Wyzwolone obszary",
+     "n": 17
+    }
+   ]
+  },
+  {
+   "id": "mass-eviction",
+   "name": "Zbiorowa eksmisja",
+   "nameEn": "Mass Eviction",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wyzwól 7 okupowanych obszarów w Kamiagacie.",
+   "icon": "icons/got/49.jpg",
+   "guide": [
+    "Wyzwalaj okupowane obszary w regionie Kamiagata — obozy (czerwone kropki: wybij wrogów), farmy (wybij wrogów i uwolnij rolników) i twierdze (znajdź sztandary, wybij wszystkich, wysadź beczki prochu). Po fabule wszystkie pozostałe obozy są zaznaczone na mapie."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Wyzwolone obszary",
+     "n": 7
+    }
+   ]
+  },
+  {
+   "id": "a-new-safe-haven",
+   "name": "Nowa bezpieczna przystań",
+   "nameEn": "A New Safe Haven",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wyzwól wszystkie okupowane obszary w Kamiagacie.",
+   "icon": "icons/got/50.jpg",
+   "guide": [
+    "Wyzwalaj okupowane obszary w regionie Kamiagata — obozy (czerwone kropki: wybij wrogów), farmy (wybij wrogów i uwolnij rolników) i twierdze (znajdź sztandary, wybij wszystkich, wysadź beczki prochu). Po fabule wszystkie pozostałe obozy są zaznaczone na mapie."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Wyzwolone obszary",
+     "n": 15
+    }
+   ]
+  },
+  {
+   "id": "master-liberator",
+   "name": "Wielki wybawca",
+   "nameEn": "Master Liberator",
+   "grade": "silver",
+   "cat": "side",
+   "desc": "Wyzwól całą Cuszimę.",
+   "icon": "icons/got/51.jpg",
+   "guide": [
+    "Wszystkie 56 okupowanych obszarów: 24 w Izuharze, 17 w Toyotamie, 15 w Kamiagacie. Wyzwolenie regionu odsłania mapę i wszystkie znajdźki.",
+    {
+     "tip": "Przeszukuj obozy — zapasy i materiały są potrzebne na pełne ulepszenie katany i zbroi Sakai."
+    }
+   ],
+   "steps": [
+    {
+     "id": "iz",
+     "t": "Izuhara",
+     "n": 24
+    },
+    {
+     "id": "to",
+     "t": "Toyotama",
+     "n": 17
+    },
+    {
+     "id": "ka",
+     "t": "Kamiagata",
+     "n": 15
+    }
+   ]
+  }
+ ]
+}
