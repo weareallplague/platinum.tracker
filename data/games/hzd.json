@@ -1,0 +1,1007 @@
+{
+ "title": "Horizon Zero Dawn Remastered",
+ "short": "HZD Remastered",
+ "platform": "PS5",
+ "cover": "covers/hzd.jpg",
+ "theme": {
+  "a": "#3fb6e8",
+  "b": "#f08a3c",
+  "c": "#9be3c0"
+ },
+ "cats": {
+  "side": "Zadania",
+  "activity": "Walka i próby",
+  "collect": "Znajdźki i aktywności"
+ },
+ "meta": [
+  {
+   "k": "Trofea",
+   "v": "56"
+  },
+  {
+   "k": "Czas",
+   "v": "40–50 h"
+  },
+  {
+   "k": "Trudność",
+   "v": "2/10"
+  },
+  {
+   "k": "Przegapialne",
+   "v": "0"
+  },
+  {
+   "k": "Online",
+   "v": "Nie"
+  }
+ ],
+ "note": "Poradnik oparty na PowerPyx (Horizon Zero Dawn Trophy Guide & Roadmap — lista Remastered jest taka sama). Oficjalne polskie nazwy, opisy i ikony z wersji Remastered na PC. The Frozen Wilds ma osobne trofea, niepotrzebne do platyny.",
+ "roadmap": [
+  {
+   "title": "Etap 1 · Fabuła do „The Looming Shadow”",
+   "body": "Graj aż do ostatniej misji (#21), ale jej NIE zaczynaj. Po drodze zbieraj 5 ogniw energetycznych (strój ze splotem osłony = nieśmiertelność), wspinaj się na żyrafy i rób, co napotkasz."
+  },
+  {
+   "title": "Etap 2 · Sojusznicy i aktywności",
+   "body": "11 zadań pobocznych dla „Wszyscy sprzymierzeńcy przybyli”, Loża Łowców, 15 prób na terenach łowieckich, 4 Kotły, 6 obozów bandytów, 11 skażonych stref, znajdźki (kup mapy u kupców), 23 manekiny w Norze, katalog maszyn."
+  },
+  {
+   "title": "Etap 3 · Finał",
+   "body": "Zagraj „The Looming Shadow”. Brakujące trofea zrobisz potem w swobodnej grze — finał można powtarzać."
+  }
+ ],
+ "id": "hzd",
+ "trophies": [
+  {
+   "id": "platinum",
+   "name": "Wszystkie trofea zdobyte",
+   "nameEn": "All trophies obtained",
+   "grade": "platinum",
+   "cat": "story",
+   "desc": "Zdobyto wszystkie trofea Horizon Zero Dawn™ Remastered.",
+   "icon": "icons/hzd/0.jpg",
+   "guide": [
+    "Platyna za pozostałe 55 trofeów podstawowej gry. The Frozen Wilds nie jest potrzebne.",
+    "Nic nie jest przegapialne, poziom trudności nie ma znaczenia. Po fabule wracasz do swobodnej gry (przed ostatnią misją), a finał można powtarzać.",
+    {
+     "warn": "Jeśli wczytasz zapis z PS4 z platyną albo grasz w Nowej Grze+, część trofeów (strój ze splotem, walka, poziomy) nie wpadnie. Zacznij nową grę od zera."
+    }
+   ]
+  },
+  {
+   "id": "stealth-killed-10-machines",
+   "name": "Zabito z ukrycia 10 maszyn",
+   "nameEn": "Stealth killed 10 machines",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Wykonano zabicie z ukrycia 10 maszyn.",
+   "icon": "icons/hzd/1.jpg",
+   "guide": [
+    "Kup „Cichy cios” (drzewko Łowcy, 1 pkt). Podkradaj się od tyłu albo czaj w wysokiej trawie i zwabiaj maszyny (kamień, gwizd) — najłatwiej na Obserwatorach i Żuwaczach."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Maszyny zabite z ukrycia",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "3-strikes-from-above",
+   "name": "3 ciosy z góry",
+   "nameEn": "3 Strikes From Above",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zabito 3 wrogów z użyciem umiejętności ciosu z góry.",
+   "icon": "icons/hzd/2.jpg",
+   "guide": [
+    "Kup „Cios z góry” (Łowca, 2 pkt, wymaga Cichego ciosu). Gdy wróg stoi pod tobą, pojawi się R1. Najłatwiej na słabych maszynach z półki skalnej."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Ciosy z góry",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "tore-off-10-components",
+   "name": "Oderwano 10 elementów",
+   "nameEn": "Tore off 10 components",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Odłączono 10 elementów od maszyn w trakcie walki.",
+   "icon": "icons/hzd/3.jpg",
+   "guide": [
+    "Większe maszyny mają elementy, które odpadają po zadaniu im obrażeń (R3 = skan). Najszybciej strzałami rozrywającymi (Tearblast) z łuku snajperskiego."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Oderwane elementy",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "10-vulnerable-machine-kills",
+   "name": "10 maszyn zabitych przez podatność",
+   "nameEn": "10 Vulnerable machine kills",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zabito 10 maszyn podatnych na ogień, gdy płonęły, lub podatnych na zimno, gdy były zamrożone.",
+   "icon": "icons/hzd/4.jpg",
+   "guide": [
+    "Praktycznie samo — w finale strzelasz do maszyn z działa ogniowego. Albo zabijaj podpalone maszyny podatne na ogień (lub zamrożone podatne na zimno)."
+   ]
+  },
+  {
+   "id": "tore-off-5-heavy-weapons",
+   "name": "Oderwano 5 sztuk ciężkiej broni",
+   "nameEn": "Tore off 5 heavy weapons",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Odłączono od maszyn 5 sztuk ciężkiej broni podczas walki.",
+   "icon": "icons/hzd/5.jpg",
+   "guide": [
+    "Ciężka broń jest na grzbiecie np. Gromoszczęka. Odstrzel ją strzałami rozrywającymi i podnieś. Gromoszczęk odradza się na terenie łowieckim Furrows przy każdej próbie."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Oderwana ciężka broń",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "7-types-of-machine-overridden",
+   "name": "Zdominowano 7 typów maszyn",
+   "nameEn": "7 types of machine overridden",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Odblokowano i wykorzystano dominację 7 różnych typów maszyn.",
+   "icon": "icons/hzd/6.jpg",
+   "hidden": true,
+   "guide": [
+    "Nowe dominacje odblokowujesz w Kotłach (4 lochy). Potem podkradnij się i dominuj (przytrzymaj R1) 7 różnych typów maszyn."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Zdominowane typy maszyn",
+     "n": 7
+    }
+   ]
+  },
+  {
+   "id": "headshot-30-human-enemies",
+   "name": "30 wrogich ludzi trafionych w głowę",
+   "nameEn": "Headshot 30 human enemies",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zabito 30. wrogich ludzi trafieniami w głowę.",
+   "icon": "icons/hzd/7.jpg",
+   "guide": [
+    "Umiejętność „Koncentracja” (Odważny, 1 pkt) spowalnia czas przy celowaniu. Zabij 30 ludzi strzałem w głowę — najwięcej w obozach bandytów.",
+    {
+     "tip": "Licznik bywa zbugowany i trofeum potrafi wpaść później — po prostu graj dalej."
+    }
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Zabici strzałem w głowę",
+     "n": 30
+    }
+   ]
+  },
+  {
+   "id": "downed-23-grazer-dummies",
+   "name": "Przewrócono 23 manekiny żuwaczy",
+   "nameEn": "Downed 23 Grazer dummies",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znaleziono i przewrócono wszystkie manekiny żuwaczy w regionie Nora.",
+   "icon": "icons/hzd/8.jpg",
+   "guide": [
+    "23 manekiny Żuwaczy w regionie Nora (dolina na początku gry). Przewróć je strzałą lub włócznią. Szukaj z poradnikiem „Grazer Training Dummy Locations”."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Przewrócone manekiny",
+     "n": 23
+    }
+   ]
+  },
+  {
+   "id": "first-modification",
+   "name": "Pierwsza modyfikacja",
+   "nameEn": "First Modification",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Użyto zwoju lub splotu na broni lub stroju z możliwością modyfikacji.",
+   "icon": "icons/hzd/9.jpg",
+   "guide": [
+    "Zwoje i sploty wypadają z maszyn i są u kupców. Touchpad → rzemiosło → wybierz broń/strój → włóż modyfikację."
+   ]
+  },
+  {
+   "id": "all-acquisition-machines-killed",
+   "name": "Zabito wszystkie maszyny zaopatrzeniowe",
+   "nameEn": "All Acquisition machines killed",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zabito co najmniej jeden egzemplarz każdego typu maszyny zaopatrzeniowej.",
+   "icon": "icons/hzd/10.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Wszystkie maszyny skatalogowane”."
+   ]
+  },
+  {
+   "id": "all-recon-machines-killed",
+   "name": "Zabito wszystkie maszyny zwiadowcze",
+   "nameEn": "All Recon machines killed",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zabito co najmniej jeden egzemplarz każdego typu maszyny zwiadowczej.",
+   "icon": "icons/hzd/11.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Wszystkie maszyny skatalogowane”."
+   ]
+  },
+  {
+   "id": "all-combat-machines-killed",
+   "name": "Zabito wszystkie maszyny bojowe",
+   "nameEn": "All Combat machines killed",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zabito co najmniej jeden egzemplarz każdego typu maszyny bojowej.",
+   "icon": "icons/hzd/12.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Wszystkie maszyny skatalogowane”."
+   ]
+  },
+  {
+   "id": "all-transport-machines-killed",
+   "name": "Zabito wszystkie maszyny transportowe",
+   "nameEn": "All Transport machines killed",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zabito co najmniej jeden egzemplarz każdego typu maszyny transportowej.",
+   "icon": "icons/hzd/13.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Wszystkie maszyny skatalogowane”."
+   ]
+  },
+  {
+   "id": "reached-level-10",
+   "name": "Osiągnięto poziom 10",
+   "nameEn": "Reached level 10",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Osiągnięto 10. poziom gracza.",
+   "icon": "icons/hzd/14.jpg",
+   "guide": [
+    "Wpadnie przy okazji — patrz „Osiągnięto poziom 50”."
+   ]
+  },
+  {
+   "id": "reached-level-25",
+   "name": "Osiągnięto poziom 25",
+   "nameEn": "Reached level 25",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Osiągnięto 25. poziom gracza.",
+   "icon": "icons/hzd/15.jpg",
+   "guide": [
+    "Wpadnie przy okazji — patrz „Osiągnięto poziom 50”."
+   ]
+  },
+  {
+   "id": "reached-level-40",
+   "name": "Osiągnięto poziom 40",
+   "nameEn": "Reached level 40",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Osiągnięto 40. poziom gracza.",
+   "icon": "icons/hzd/16.jpg",
+   "guide": [
+    "Wpadnie przy okazji — patrz „Osiągnięto poziom 50”."
+   ]
+  },
+  {
+   "id": "reached-level-50",
+   "name": "Osiągnięto poziom 50",
+   "nameEn": "Reached level 50",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Osiągnięto 50. poziom gracza.",
+   "icon": "icons/hzd/17.jpg",
+   "guide": [
+    "Fabuła daje ok. poziom 30, próby na terenach łowieckich szybko pchają powyżej 40 (17 500 PD za każde żarsłońce). Wpadnie naturalnie."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Poziom",
+     "n": 50
+    }
+   ]
+  },
+  {
+   "id": "all-skills-learned",
+   "name": "Wszystkie umiejętności opanowane",
+   "nameEn": "All Skills learned",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Opanowano wszystkie dostępne umiejętności.",
+   "icon": "icons/hzd/18.jpg",
+   "guide": [
+    "36 umiejętności. Punkty za awanse i aktywności (np. żyrafy). Starczy ich mniej więcej na poziomie 40–50."
+   ]
+  },
+  {
+   "id": "first-tallneck-overridden",
+   "name": "Zdominowano pierwszego żyrafa",
+   "nameEn": "First Tallneck Overridden",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Wspięto się na żyrafa i uzyskano dostęp do jego informacji.",
+   "icon": "icons/hzd/19.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Zdominowano wszystkie żyrafy”."
+   ]
+  },
+  {
+   "id": "first-bandit-camp-cleared",
+   "name": "Oczyszczono pierwszy obóz bandytów",
+   "nameEn": "First Bandit Camp cleared",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Wyzwolono osadę opanowaną przez klan bandytów.",
+   "icon": "icons/hzd/20.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Oczyszczono wszystkie obozy bandytów”."
+   ]
+  },
+  {
+   "id": "first-core-overridden",
+   "name": "Zdominowano pierwszy rdzeń",
+   "nameEn": "First Core Overridden",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Dotarto do rdzenia Kotła i uzyskano z niego informacje.",
+   "icon": "icons/hzd/21.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Zdominowano wszystkie rdzenie”."
+   ]
+  },
+  {
+   "id": "all-suns-at-one-ground",
+   "name": "Wszystkie półsłońca na jednym z terenów",
+   "nameEn": "All Suns at one Ground",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zdobyto co najmniej znak półsłońca we wszystkich trzech próbach na jednym z terenów łowieckich.",
+   "icon": "icons/hzd/22.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Wszystkie żarsłońca na wszystkich terenach”."
+   ]
+  },
+  {
+   "id": "blazing-suns-at-one-ground",
+   "name": "Żarsłońca na jednym z terenów",
+   "nameEn": "Blazing Suns at one Ground",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zdobyto znak żarsłońca we wszystkich trzech próbach na jednym z terenów łowieckich.",
+   "icon": "icons/hzd/23.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Wszystkie żarsłońca na wszystkich terenach”."
+   ]
+  },
+  {
+   "id": "first-corrupted-zone-cleared",
+   "name": "Oczyszczono pierwszą skażoną strefę",
+   "nameEn": "First Corrupted Zone cleared",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Zabito wszystkie skażone maszyny w danej skażonej strefie.",
+   "icon": "icons/hzd/24.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Oczyszczono wszystkie skażone strefy”."
+   ]
+  },
+  {
+   "id": "all-tallnecks-overridden",
+   "name": "Zdominowano wszystkie żyrafy",
+   "nameEn": "All Tallnecks Overridden",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Wspięto się na wszystkie żyrafy i uzyskano dostęp do ich informacji.",
+   "icon": "icons/hzd/25.jpg",
+   "hidden": true,
+   "guide": [
+    "6 Żyraf (niebieska ikona dinozaura) chodzi po stałych trasach. Wskocz z wysoka, wespnij się na głowę i zdominuj. Odsłaniają mapę — rób je wcześnie."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Żyrafy",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "id": "cleared-all-the-bandit-camps",
+   "name": "Oczyszczono wszystkie obozy bandytów",
+   "nameEn": "Cleared all the Bandit Camps",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Wyzwolono wszystkie osady opanowane przez klany bandytów.",
+   "icon": "icons/hzd/26.jpg",
+   "hidden": true,
+   "guide": [
+    "6 obozów bandytów (niebieska czaszka). Wybij wszystkich w obozie — strzały w głowę."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Obozy bandytów",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "id": "all-cores-overridden",
+   "name": "Zdominowano wszystkie rdzenie",
+   "nameEn": "All Cores Overridden",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Dotarto do rdzeni wszystkich Kotłów i uzyskano z nich informacje.",
+   "icon": "icons/hzd/27.jpg",
+   "hidden": true,
+   "guide": [
+    "4 Kotły (trójkątna ikona) — lochy z bossem na końcu. Każdy odblokowuje nowe dominacje."
+   ],
+   "steps": [
+    {
+     "id": "sigma",
+     "t": "Kocioł SIGMA"
+    },
+    {
+     "id": "rho",
+     "t": "Kocioł RHO",
+     "d": "Potrzebny do próby „Ravager Control”."
+    },
+    {
+     "id": "xi",
+     "t": "Kocioł XI"
+    },
+    {
+     "id": "zeta",
+     "t": "Kocioł ZETA"
+    }
+   ]
+  },
+  {
+   "id": "all-suns-at-all-grounds",
+   "name": "Wszystkie półsłońca na wszystkich terenach",
+   "nameEn": "All Suns at all Grounds",
+   "grade": "silver",
+   "cat": "activity",
+   "desc": "Zdobyto co najmniej znak półsłońca we wszystkich próbach na wszystkich terenach łowieckich.",
+   "icon": "icons/hzd/28.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Wszystkie żarsłońca na wszystkich terenach”."
+   ]
+  },
+  {
+   "id": "blazing-suns-at-all-grounds",
+   "name": "Wszystkie żarsłońca na wszystkich terenach",
+   "nameEn": "Blazing Suns at all Grounds",
+   "grade": "gold",
+   "cat": "activity",
+   "desc": "Zdobyto znak żarsłońca we wszystkich próbach na wszystkich terenach łowieckich.",
+   "icon": "icons/hzd/29.jpg",
+   "hidden": true,
+   "guide": [
+    "5 terenów łowieckich × 3 próby = 15 prób na czas. Żarsłońce to najlepszy wynik.",
+    {
+     "tip": "Najpierw zdobądź strój ze splotem osłony (nieśmiertelność) i fioletowe łuki (Shadow Hunter, Shadow Sharpshot). Do „Ravager Control” potrzebna dominacja Ravagera z Kotła RHO. Wróć z wyższym poziomem, jeśli próba idzie ciężko."
+    }
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Próby z żarsłońcem",
+     "n": 15
+    }
+   ]
+  },
+  {
+   "id": "all-corrupted-zones-cleared",
+   "name": "Oczyszczono wszystkie skażone strefy",
+   "nameEn": "All Corrupted Zones cleared",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Zabito wszystkie skażone maszyny we wszystkich skażonych strefach.",
+   "icon": "icons/hzd/30.jpg",
+   "hidden": true,
+   "guide": [
+    "11 skażonych stref (biały okrąg na mapie po żyrafach). Wybij wszystkie skażone maszyny w strefie."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Skażone strefy",
+     "n": 11
+    }
+   ]
+  },
+  {
+   "id": "all-machines-catalogued",
+   "name": "Wszystkie maszyny skatalogowane",
+   "nameEn": "All machines catalogued",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Napotkano i przeskanowano fokusem wszystkie typy maszyn.",
+   "icon": "icons/hzd/31.jpg",
+   "hidden": true,
+   "guide": [
+    "26 typów maszyn — każdą zeskanuj fokusem (R3) i zabij przynajmniej raz. Postęp w notatniku (touchpad). Daje też 4 trofea za typy maszyn. Część maszyn (np. Korumpator) pojawia się w finale."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Zeskanowane i zabite typy",
+     "n": 26
+    }
+   ]
+  },
+  {
+   "id": "first-vantage-found",
+   "name": "Pierwsza Widokówka",
+   "nameEn": "First Vantage found",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znaleziono zapis z punktu obserwacyjnego i uzyskano do niego dostęp.",
+   "icon": "icons/hzd/32.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Wszystkie punkty Widokówki”."
+   ]
+  },
+  {
+   "id": "first-metal-flower-found",
+   "name": "Znaleziono pierwszy metalowy kwiat",
+   "nameEn": "First Metal Flower found",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Odkryto dziwny metalowy kwiat.",
+   "icon": "icons/hzd/33.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Wszystkie metalowe kwiaty znalezione”."
+   ]
+  },
+  {
+   "id": "first-banuk-figure-found",
+   "name": "Znaleziono pierwszą banucką figurkę",
+   "nameEn": "First Banuk Figure found",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znaleziono drewnianą figurkę pozostawioną przez banuckiego podróżnika.",
+   "icon": "icons/hzd/34.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Wszystkie banuckie figurki znalezione”."
+   ]
+  },
+  {
+   "id": "first-ancient-vessel-found",
+   "name": "Znaleziono pierwsze starożytne naczynie",
+   "nameEn": "First Ancient Vessel found",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znaleziono starożytne naczynie używane kiedyś przez Przedwiecznych.",
+   "icon": "icons/hzd/35.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Wszystkie starożytne naczynia znalezione”."
+   ]
+  },
+  {
+   "id": "all-vantages-found",
+   "name": "Wszystkie punkty Widokówki",
+   "nameEn": "All Vantages found",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znaleziono wszystkie zapisy z punktów obserwacyjnych i uzyskano do nich dostęp.",
+   "icon": "icons/hzd/36.jpg",
+   "hidden": true,
+   "guide": [
+    "12 punktów widokowych. Kup u kupców mapy znajdziek — oznaczą wszystko na mapie."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Punkty Widokówki",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "id": "all-metal-flowers-found",
+   "name": "Wszystkie metalowe kwiaty znalezione",
+   "nameEn": "All Metal Flowers found",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znaleziono wszystkie metalowe kwiaty.",
+   "icon": "icons/hzd/37.jpg",
+   "hidden": true,
+   "guide": [
+    "30 metalowych kwiatów. Kup mapę u kupca."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Metalowe kwiaty",
+     "n": 30
+    }
+   ]
+  },
+  {
+   "id": "all-banuk-figures-found",
+   "name": "Wszystkie banuckie figurki znalezione",
+   "nameEn": "All Banuk Figures found",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znaleziono wszystkie figurki Arnaka.",
+   "icon": "icons/hzd/38.jpg",
+   "hidden": true,
+   "guide": [
+    "6 figurek banuckich. Kup mapę u kupca."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Figurki banuckie",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "id": "all-ancient-vessels-found",
+   "name": "Wszystkie starożytne naczynia znalezione",
+   "nameEn": "All Ancient Vessels found",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znaleziono wszystkie starożytne naczynia.",
+   "icon": "icons/hzd/39.jpg",
+   "hidden": true,
+   "guide": [
+    "12 starożytnych naczyń. Kup mapę u kupca."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Starożytne naczynia",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "id": "got-the-shield-weaver-outfit",
+   "name": "Zdobyto ubiór ze splotem osłony",
+   "nameEn": "Got the Shield-Weaver outfit",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Odzyskano i wykorzystano starożytną technologię.",
+   "icon": "icons/hzd/40.jpg",
+   "hidden": true,
+   "guide": [
+    "Zbierz 5 ogniw energetycznych — 4 są w lokacjach misji głównych (możesz wrócić później). Potem otwórz zbroję w Starożytnej Zbrojowni (Ancient Armory) w dolinie Nora. Strój daje tarczę — praktycznie nieśmiertelność. Zrób go jak najwcześniej."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Ogniwa energetyczne",
+     "n": 5
+    },
+    {
+     "id": "open",
+     "t": "Otwórz zbroję w Ancient Armory"
+    }
+   ]
+  },
+  {
+   "id": "followed-rost-s-teachings",
+   "name": "Nauki Rosta wysłuchane",
+   "nameEn": "Followed Rost's teachings",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Nauczono się polować i walczyć u boku Rosta.",
+   "icon": "icons/hzd/41.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia (misja główna)."
+   ]
+  },
+  {
+   "id": "defeated-the-sawtooth",
+   "name": "Pokonano piłozęba",
+   "nameEn": "Defeated the Sawtooth",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Pokonano piłozęba, który zagrażał Nora.",
+   "icon": "icons/hzd/42.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia (misja główna)."
+   ]
+  },
+  {
+   "id": "triumphed-in-the-proving",
+   "name": "Triumf podczas Próby",
+   "nameEn": "Triumphed in the Proving",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Pokonano przeciwności i zajęto pierwsze miejsce podczas Próby.",
+   "icon": "icons/hzd/43.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia (misja główna)."
+   ]
+  },
+  {
+   "id": "fought-back-the-corruption",
+   "name": "Skażenie zwalczone",
+   "nameEn": "Fought back the corruption",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Zniszczono skażenie w dolinie Nora.",
+   "icon": "icons/hzd/44.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia (misja główna)."
+   ]
+  },
+  {
+   "id": "learned-of-the-ancient-past",
+   "name": "Starożytne dzieje poznane",
+   "nameEn": "Learned of the ancient past",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Poznano starożytne dzieje w Ustroniu Stwórcy.",
+   "icon": "icons/hzd/45.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia (misja główna)."
+   ]
+  },
+  {
+   "id": "crashed-the-eclipse-network",
+   "name": "Sieć Zaćmienia wyłączona",
+   "nameEn": "Crashed the Eclipse network",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Przeniknięto do obozu wojennego Zaćmienia i wyłączono jego sieć.",
+   "icon": "icons/hzd/46.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia (misja główna)."
+   ]
+  },
+  {
+   "id": "discovered-the-truth",
+   "name": "Prawda odkryta",
+   "nameEn": "Discovered the truth",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Odkryto prawdę o Nowym Świcie.",
+   "icon": "icons/hzd/47.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia (misja główna)."
+   ]
+  },
+  {
+   "id": "broke-the-siege-of-all-mother",
+   "name": "Oblężenie Wszechmatki przełamane",
+   "nameEn": "Broke the siege of All-Mother",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Pokonano najeźdźców i przedostano się do wnętrza świętej góry.",
+   "icon": "icons/hzd/48.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia (misja główna)."
+   ]
+  },
+  {
+   "id": "recovered-a-powerful-weapon",
+   "name": "Potężna broń zdobyta",
+   "nameEn": "Recovered a powerful weapon",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Zbadano górę, która upadła, i zdobyto potężną broń.",
+   "icon": "icons/hzd/49.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia (misja główna)."
+   ]
+  },
+  {
+   "id": "all-allies-joined",
+   "name": "Wszyscy sprzymierzeńcy przybyli",
+   "nameEn": "All allies joined",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Dzięki staraniom Aloy wszyscy możliwi sprzymierzeńcy przyłączyli się do obrony.",
+   "icon": "icons/hzd/50.jpg",
+   "hidden": true,
+   "guide": [
+    "Dojdź do ostatniej misji „The Looming Shadow” (#21) i ZANIM ją zaczniesz, zrób 11 zadań pobocznych poniżej. Potem w misji idź spać przed bitwą — trofeum wpada w scence.",
+    {
+     "tip": "Wybory w dialogach nie mają znaczenia. Zabicie Nila („Cause for Concern”) też nie. Pominąłeś coś? Finał da się powtarzać — dokończ zadania i zagraj go ponownie."
+    }
+   ],
+   "steps": [
+    {
+     "id": "a1",
+     "t": "Traitor's Bounty"
+    },
+    {
+     "id": "a2",
+     "t": "Queen's Gambit"
+    },
+    {
+     "id": "a3",
+     "t": "A Moment's Peace"
+    },
+    {
+     "id": "a4",
+     "t": "A Daughter's Vengeance"
+    },
+    {
+     "id": "a5",
+     "t": "Sun and Shadow"
+    },
+    {
+     "id": "a6",
+     "t": "Honor the Fallen"
+    },
+    {
+     "id": "a7",
+     "t": "Sunstone Rock"
+    },
+    {
+     "id": "a8",
+     "t": "Hunting for the Lodge"
+    },
+    {
+     "id": "a9",
+     "t": "Hunter's Blind"
+    },
+    {
+     "id": "a10",
+     "t": "Deadliest Game"
+    },
+    {
+     "id": "a11",
+     "t": "Redmaw"
+    }
+   ]
+  },
+  {
+   "id": "ended-the-war-machine-threat",
+   "name": "Kres starożytnych maszyn bojowych",
+   "nameEn": "Ended the war machine threat",
+   "grade": "gold",
+   "cat": "story",
+   "desc": "Położono kres zagrożeniu ze strony starożytnych maszyn bojowych.",
+   "icon": "icons/hzd/51.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia (misja główna)."
+   ]
+  },
+  {
+   "id": "victorious-with-the-war-chief",
+   "name": "Zwycięstwo wspólnie z dowódczynią",
+   "nameEn": "Victorious with the War-Chief",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Znaleziono dowódczynię Nora i pokonano zabójców w Pierścieniu Metalu.",
+   "icon": "icons/hzd/52.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia (misja główna)."
+   ]
+  },
+  {
+   "id": "saved-meridian-from-its-foe",
+   "name": "Uratowano Południk przed wrogiem",
+   "nameEn": "Saved Meridian from its foe",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Udzielono Erendowi pomocy w badaniu losów Ersy i udaremniono spisek przeciwko Południkowi.",
+   "icon": "icons/hzd/53.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia (misja główna)."
+   ]
+  },
+  {
+   "id": "aided-the-defectors",
+   "name": "Udzielono pomocy zbiegom",
+   "nameEn": "Aided the defectors",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Udzielono pomocy Uthidowi i królowi-dziecku Itamenowi w ucieczce przed Carja Cienia.",
+   "icon": "icons/hzd/54.jpg",
+   "hidden": true,
+   "guide": [
+    "Zadania poboczne „Traitor's Bounty” (pojawia się samo w fabule) i od razu potem „Queen's Gambit”. Trofeum po ukończeniu drugiego."
+   ],
+   "steps": [
+    {
+     "id": "q1",
+     "t": "Traitor's Bounty"
+    },
+    {
+     "id": "q2",
+     "t": "Queen's Gambit"
+    }
+   ]
+  },
+  {
+   "id": "hunted-redmaw-with-talanah",
+   "name": "Upolowano Czarnogona z Talaną",
+   "nameEn": "Hunted Redmaw with Talanah",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Awansowano w szeregach Loży Łowców i udzielono Talanie pomocy w pokonaniu Czarnogona.",
+   "icon": "icons/hzd/55.jpg",
+   "hidden": true,
+   "guide": [
+    "Linia zadań Loży Łowców. Zacznij od rozmowy z opiekunem dowolnego terenu łowieckiego (zakładka Sprawunki). Po zabiciu Czarnogona wróć do Loży."
+   ],
+   "steps": [
+    {
+     "id": "h1",
+     "t": "Hunting for the Lodge",
+     "d": "Zbierz materiały z maszyn — są zaznaczone."
+    },
+    {
+     "id": "h2",
+     "t": "Hunter's Blind"
+    },
+    {
+     "id": "h3",
+     "t": "Deadliest Game"
+    },
+    {
+     "id": "h4",
+     "t": "Redmaw"
+    }
+   ]
+  }
+ ]
+}
