@@ -1,0 +1,1158 @@
+{
+ "title": "Horizon Forbidden West",
+ "short": "HFW",
+ "platform": "PS5",
+ "cover": "covers/hfw.jpg",
+ "theme": {
+  "a": "#2fd1d6",
+  "b": "#ff7a45",
+  "c": "#ffd27a"
+ },
+ "cats": {
+  "side": "Zadania",
+  "activity": "Walka i aktywności",
+  "collect": "Znajdźki i miejsca"
+ },
+ "meta": [
+  {
+   "k": "Trofea",
+   "v": "59"
+  },
+  {
+   "k": "Czas",
+   "v": "30–40 h"
+  },
+  {
+   "k": "Trudność",
+   "v": "3/10"
+  },
+  {
+   "k": "Przegapialne",
+   "v": "1"
+  },
+  {
+   "k": "Online",
+   "v": "Nie"
+  }
+ ],
+ "note": "Poradnik oparty na PowerPyx (Horizon Forbidden West Trophy Guide & Roadmap). Oficjalne polskie nazwy, opisy i ikony z wersji gry na PC. Nazwy zadań po angielsku, jak w poradnikach. Burning Shores oraz NG+/Ultra Hard mają osobne listy.",
+ "roadmap": [
+  {
+   "title": "Etap 1 · Fabuła",
+   "body": "Przejdź fabułę. Punkty umiejętności najpierw w drzewko Wojownika (kombinacje są potrzebne w dołach walki). W ostatniej misji „Singularity” ZESKANUJ Widmo — to jedyny przegapialny element."
+  },
+  {
+   "title": "Etap 2 · Punkty zainteresowania",
+   "body": "Z latającym wierzchowcem: 6 Żyraf, Arena (zestaw łatwy + legendarny łuk), 12 prób łowieckich (ćwierćbelka), 6 Kotłów, 4 doły walki wręcz, 6 obozów buntowników, 4 z 17 posterunków, 2 z 4 wyścigów."
+  },
+  {
+   "title": "Etap 3 · Znajdźki",
+   "body": "3 ruiny z reliktem i po jednej: wieża sygnałowa, czarna skrzynka, Vista Point, dron badawczy."
+  },
+  {
+   "title": "Etap 4 · Zadania i sprzątanie",
+   "body": "Zadania poboczne potrzebne do trofeów (checklisty), 2 zadania z latającym wierzchowcem, kontrakty na złom, katalog 43 maszyn, ulepszenia sprzętu i toreb, barwnik, napad maszyn."
+  }
+ ],
+ "id": "hfw",
+ "trophies": [
+  {
+   "id": "platinum",
+   "name": "Zdobyto wszystkie trofea",
+   "nameEn": "All Trophies Obtained",
+   "grade": "platinum",
+   "cat": "story",
+   "desc": "Zdobyto wszystkie trofea w Horizon Forbidden West.",
+   "icon": "icons/hfw/0.jpg",
+   "guide": [
+    "Platyna za pozostałe 58 trofeów. Burning Shores i trofea NG+/Ultra Hard to osobne listy — niepotrzebne.",
+    "Wystarczy ok. 50% ukończenia gry. Poziom trudności nie ma znaczenia (można grać na Fabularnym).",
+    {
+     "warn": "Jedyny przegapialny element: zeskanuj Widmo (Specter) w ostatniej misji „Singularity” — inaczej trofeum za skanowanie maszyn będzie wymagało Nowej Gry+."
+    }
+   ]
+  },
+  {
+   "id": "reached-level-20",
+   "name": "Osiągnięto poziom 20.",
+   "nameEn": "Reached Level 20",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Osiągnięto 20. poziom gracza.",
+   "icon": "icons/hfw/1.jpg",
+   "guide": [
+    "Wpadnie samo — patrz „Osiągnięto poziom 50”."
+   ]
+  },
+  {
+   "id": "reached-level-30",
+   "name": "Osiągnięto poziom 30.",
+   "nameEn": "Reached Level 30",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Osiągnięto 30. poziom gracza.",
+   "icon": "icons/hfw/2.jpg",
+   "guide": [
+    "Wpadnie samo — patrz „Osiągnięto poziom 50”."
+   ]
+  },
+  {
+   "id": "reached-level-50",
+   "name": "Osiągnięto poziom 50.",
+   "nameEn": "Reached Level 50",
+   "grade": "silver",
+   "cat": "misc",
+   "desc": "Osiągnięto 50. poziom gracza.",
+   "icon": "icons/hfw/3.jpg",
+   "guide": [
+    "Fabuła daje ok. poziom 25–30, resztę dobijesz aktywnościami potrzebnymi do trofeów. Gdyby brakowało: przenoś się między dużymi maszynami bojowymi (np. Tremortusk), najlepiej w nocy (warianty Apex)."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Poziom",
+     "n": 50
+    }
+   ]
+  },
+  {
+   "id": "reached-the-daunt",
+   "name": "Dotarto do Beznadziei",
+   "nameEn": "Reached the Daunt",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Dotarto do Beznadziei w poszukiwaniu drogi na Zakazany Zachód.",
+   "icon": "icons/hfw/4.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Po 2. misji głównej „The Point of the Lance”."
+   ]
+  },
+  {
+   "id": "secured-passage-to-the-embassy",
+   "name": "Zabezpieczono ambasadę",
+   "nameEn": "Secured Passage to the Embassy",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Oczyszczono drogę do ambasady i otwarto ponownie Beznadzieję.",
+   "icon": "icons/hfw/5.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Po 3. misji „To The Brink”."
+   ]
+  },
+  {
+   "id": "attended-the-embassy",
+   "name": "Uczestniczono w ambasadzie",
+   "nameEn": "Attended the Embassy",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Przetrwano zasadzkę podczas ambasady i uzyskano prawo wstępu na Zakazany Zachód.",
+   "icon": "icons/hfw/6.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Po 4. misji „The Embassy”."
+   ]
+  },
+  {
+   "id": "established-the-base",
+   "name": "Założono bazę",
+   "nameEn": "Established the Base",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Zabezpieczono bazę wypadową i uruchomiono ponownie GAJĘ.",
+   "icon": "icons/hfw/7.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. W 7. misji „The Eye of the Earth”, po rozmowie z GAJĄ."
+   ]
+  },
+  {
+   "id": "recovered-aether",
+   "name": "Zdobyto ETERA",
+   "nameEn": "Recovered AETHER",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Obroniono Kulrut i zdobyto ETERA.",
+   "icon": "icons/hfw/8.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Po misji „The Kulrut” (kolejność ETER/POSEJDON/DEMETER dowolna)."
+   ]
+  },
+  {
+   "id": "recovered-poseidon",
+   "name": "Zdobyto POSEJDONA",
+   "nameEn": "Recovered POSEIDON",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Osuszono Las Vegas i zdobyto POSEJDONA.",
+   "icon": "icons/hfw/9.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Po misji „The Sea of Sands”."
+   ]
+  },
+  {
+   "id": "recovered-demeter",
+   "name": "Zdobyto DEMETER",
+   "nameEn": "Recovered DEMETER",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Spotkano Quen i zdobyto DEMETER.",
+   "icon": "icons/hfw/10.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Po misji „Seeds of the Past”."
+   ]
+  },
+  {
+   "id": "recovered-beta",
+   "name": "Odnaleziono Betę",
+   "nameEn": "Recovered Beta",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Podążono za wezwaniem pomocy od Bety i sprowadzono ją do bazy.",
+   "icon": "icons/hfw/11.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Po misji „Cradle of Echoes”."
+   ]
+  },
+  {
+   "id": "discovered-faro-s-fate",
+   "name": "Poznano los Faro",
+   "nameEn": "Discovered Faro's Fate",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Przetrwano Teby i zaprzyjaźniono się z Quen.",
+   "icon": "icons/hfw/12.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Po 13. misji „Faro's Tomb”."
+   ]
+  },
+  {
+   "id": "flew-on-the-wings-of-the-ten",
+   "name": "Lot na Skrzydłach Dziesiątki",
+   "nameEn": "Flew on the Wings of the Ten",
+   "grade": "bronze",
+   "cat": "story",
+   "desc": "Rzucono się z lotu do walki i pokonano Regallę.",
+   "icon": "icons/hfw/13.jpg",
+   "hidden": true,
+   "guide": [
+    "Fabularne, nie do przegapienia. Po 16. misji „The Wings of the Ten” — dostajesz latającego wierzchowca."
+   ]
+  },
+  {
+   "id": "discovered-nemesis",
+   "name": "Odkryto Nemezis",
+   "nameEn": "Discovered Nemesis",
+   "grade": "gold",
+   "cat": "story",
+   "desc": "Wyeliminowano zagrożenie ze strony Zenitów i odkryto Nemezis.",
+   "icon": "icons/hfw/14.jpg",
+   "hidden": true,
+   "guide": [
+    "Za ukończenie fabuły (17. misja „Singularity”).",
+    {
+     "warn": "W tej misji zeskanuj fokusem Widmo (Specter) i Widmo Prime — nie występują w otwartym świecie. Jeśli zginiesz w walce z bossem, zeskanuj go ponownie."
+    }
+   ]
+  },
+  {
+   "id": "chose-a-desert-commander",
+   "name": "Wybrano dowódcę klanu pustyni",
+   "nameEn": "Chose a Desert Commander",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Udzielono pomocy Drakce i Yarze, po czym wybrano lepszego kandydata.",
+   "icon": "icons/hfw/15.jpg",
+   "hidden": true,
+   "guide": [
+    "Trzy zadania poboczne z osady Arrowhand."
+   ],
+   "steps": [
+    {
+     "id": "q1",
+     "t": "Thirst for the Hunt"
+    },
+    {
+     "id": "q2",
+     "t": "The Wound in the Sand"
+    },
+    {
+     "id": "q3",
+     "t": "The Gate of the Vanquished"
+    }
+   ]
+  },
+  {
+   "id": "saved-the-daunt",
+   "name": "Uratowano Beznadzieję",
+   "nameEn": "Saved the Daunt",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Rozwiązano wszystkie problemy trapiące Beznadzieję.",
+   "icon": "icons/hfw/16.jpg",
+   "hidden": true,
+   "guide": [
+    "Cztery zadania poboczne z Chainscrape i Barren Light (Beznadzieja, płn.-wsch. mapy). Inne zadania z tego regionu nie są potrzebne."
+   ],
+   "steps": [
+    {
+     "id": "q1",
+     "t": "Shadow from the Past"
+    },
+    {
+     "id": "q2",
+     "t": "Shadow in the West"
+    },
+    {
+     "id": "q3",
+     "t": "The Twilight Path"
+    },
+    {
+     "id": "q4",
+     "t": "The Bristlebacks"
+    }
+   ]
+  },
+  {
+   "id": "aided-kotallo",
+   "name": "Udzielono pomocy Kotallo",
+   "nameEn": "Aided Kotallo",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Wsparto Kotallo w budowie i testowaniu mechanicznego ramienia.",
+   "icon": "icons/hfw/17.jpg",
+   "hidden": true,
+   "guide": [
+    "Zadanie poboczne Kotallo „What Was Lost”."
+   ]
+  },
+  {
+   "id": "healed-the-land-gods",
+   "name": "Uzdrowiono boginie ziemi",
+   "nameEn": "Healed the Land-gods",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Udzielono Zo pomocy w restartowaniu bogiń ziemi, by ocalić Pieśń Ziemi.",
+   "icon": "icons/hfw/18.jpg",
+   "hidden": true,
+   "guide": [
+    "Zadanie poboczne Zo „The Second Verse”."
+   ]
+  },
+  {
+   "id": "recovered-alva-s-data",
+   "name": "Odzyskano dane dla Alvy",
+   "nameEn": "Recovered Alva's Data",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Udzielono Alvie pomocy w odzyskaniu danych potrzebnych Quen.",
+   "icon": "icons/hfw/19.jpg",
+   "hidden": true,
+   "guide": [
+    "Zadanie poboczne Alvy „Forbidden Legacy”."
+   ]
+  },
+  {
+   "id": "first-tallneck-overridden",
+   "name": "Zdominowano pierwszego żyrafa",
+   "nameEn": "First Tallneck Overridden",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Dotarto na szczyt żyrafa i wydobyto z niego informacje.",
+   "icon": "icons/hfw/20.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Zdominowano wszystkie żyrafy”."
+   ]
+  },
+  {
+   "id": "all-tallnecks-overridden",
+   "name": "Zdominowano wszystkie żyrafy",
+   "nameEn": "All Tallnecks Overridden",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Zdobyto szczyt każdego żyrafa i wydobyto z nich informacje.",
+   "icon": "icons/hfw/21.jpg",
+   "hidden": true,
+   "guide": [
+    "6 Żyraf — każda to mała zagadka, jak się na nią dostać. Rób je najpierw, bo odsłaniają mapę."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Żyrafy",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "id": "first-rebel-camp-completed",
+   "name": "Ukończono pierwszy obóz buntowników",
+   "nameEn": "First Rebel Camp Completed",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Ukończono kluczowe cele w pierwszym obozie buntowników.",
+   "icon": "icons/hfw/22.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Pokonano Aserę”."
+   ]
+  },
+  {
+   "id": "defeated-asera",
+   "name": "Pokonano Aserę",
+   "nameEn": "Defeated Asera",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Zbadano wszystkie obozy buntowników i udzielono Erendowi pomocy w pokonaniu Asery.",
+   "icon": "icons/hfw/23.jpg",
+   "hidden": true,
+   "guide": [
+    "Ukończ wszystkie 6 obozów buntowników — po nich pojawi się walka z Aserą razem z Erendem."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Obozy buntowników",
+     "n": 6
+    },
+    {
+     "id": "asera",
+     "t": "Pokonaj Aserę"
+    }
+   ]
+  },
+  {
+   "id": "first-core-overridden",
+   "name": "Zdominowano pierwszy rdzeń",
+   "nameEn": "First Core Overridden",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Dotarto do rdzenia Kotła i wydobyto z niego informacje.",
+   "icon": "icons/hfw/24.jpg",
+   "hidden": true,
+   "guide": [
+    "Kotły z fabuły się nie liczą — zrób pierwszy opcjonalny Kocioł w otwartym świecie."
+   ]
+  },
+  {
+   "id": "all-cores-overridden",
+   "name": "Zdominowano wszystkie rdzenie",
+   "nameEn": "All Cores Overridden",
+   "grade": "silver",
+   "cat": "collect",
+   "desc": "Dotarto do rdzeni wszystkich Kotłów i wydobyto z nich informacje.",
+   "icon": "icons/hfw/25.jpg",
+   "hidden": true,
+   "guide": [
+    "Wszystkie Kotły (6). Każdy odblokowuje nowe dominacje maszyn."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Kotły",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "id": "obtained-3-stripes-at-a-hunting-ground",
+   "name": "Zdobyto trzy belki na terenach łowieckich",
+   "nameEn": "Obtained 3 Stripes at a Hunting Ground",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zdobyto przynajmniej ćwierćbelkę we wszystkich trzech próbach na jednym terenie łowieckim.",
+   "icon": "icons/hfw/26.jpg",
+   "hidden": true,
+   "guide": [
+    "Wpadnie przy okazji trofeum „Zdobyto trzy belki na wszystkich terenach łowieckich”."
+   ]
+  },
+  {
+   "id": "obtained-3-stripes-at-all-hunting-ground",
+   "name": "Zdobyto trzy belki na wszystkich terenach łowieckich",
+   "nameEn": "Obtained 3 Stripes at All Hunting Grounds",
+   "grade": "silver",
+   "cat": "activity",
+   "desc": "Zdobyto przynajmniej ćwierćbelkę we wszystkich trzech próbach na wszystkich terenach łowieckich.",
+   "icon": "icons/hfw/27.jpg",
+   "hidden": true,
+   "guide": [
+    "4 tereny łowieckie × 3 próby = 12 prób. Wystarczy najniższy wynik — ćwierćbelka (brąz). Pełne belki niepotrzebne."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Próby z min. ćwierćbelką",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "id": "all-acquisition-machines-killed",
+   "name": "Zabito wszystkie maszyny zaopatrzeniowe",
+   "nameEn": "All Acquisition Machines Killed",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zabito przynajmniej po jednej maszynie zaopatrzeniowej każdego typu.",
+   "icon": "icons/hfw/28.jpg",
+   "guide": [
+    "Zabij po jednej maszynie każdego typu zaopatrzeniowego — wystarczy dowolny wariant. Postęp: Notatnik → Statystyki → Zabite maszyny. Wpadnie przy okazji katalogu maszyn."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Typy maszyn zabite",
+     "n": 18
+    }
+   ]
+  },
+  {
+   "id": "all-recon-machines-killed",
+   "name": "Zabito wszystkie maszyny zwiadowcze",
+   "nameEn": "All Recon Machines Killed",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zabito przynajmniej po jednej maszynie zwiadowczej każdego typu.",
+   "icon": "icons/hfw/29.jpg",
+   "guide": [
+    "Zabij po jednej maszynie każdego typu zwiadowczego (bez Żyrafy, której nie da się zabić) — wystarczy dowolny wariant. Postęp: Notatnik → Statystyki → Zabite maszyny. Wpadnie przy okazji katalogu maszyn."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Typy maszyn zabite",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "all-combat-machines-killed",
+   "name": "Zabito wszystkie maszyny bojowe",
+   "nameEn": "All Combat Machines Killed",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zabito przynajmniej po jednej maszynie bojowej każdego typu.",
+   "icon": "icons/hfw/30.jpg",
+   "guide": [
+    "Zabij po jednej maszynie każdego typu bojowego — wystarczy dowolny wariant. Postęp: Notatnik → Statystyki → Zabite maszyny. Wpadnie przy okazji katalogu maszyn."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Typy maszyn zabite",
+     "n": 15
+    }
+   ]
+  },
+  {
+   "id": "all-transport-machines-killed",
+   "name": "Zabito wszystkie maszyny transportowe",
+   "nameEn": "All Transport Machines Killed",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zabito przynajmniej po jednej maszynie transportowej każdego typu.",
+   "icon": "icons/hfw/31.jpg",
+   "guide": [
+    "Zabij po jednej maszynie każdego typu transportowego — wystarczy dowolny wariant. Postęp: Notatnik → Statystyki → Zabite maszyny. Wpadnie przy okazji katalogu maszyn."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Typy maszyn zabite",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "rode-all-regular-mounts",
+   "name": "Ujeżdżono wszystkie zwykłe wierzchowce",
+   "nameEn": "Rode All Regular Mounts",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Ujeżdżono śmigacza, kolcogrzbieta i chyżoszpona.",
+   "icon": "icons/hfw/32.jpg",
+   "hidden": true,
+   "guide": [
+    "Odblokuj dominację (Kotły), zdominuj (trójkąt) i dosiądź na chwilę (kwadrat) trzech maszyn. Latający wierzchowiec nie jest potrzebny."
+   ],
+   "steps": [
+    {
+     "id": "charger",
+     "t": "Śmigacz (Charger)"
+    },
+    {
+     "id": "bristle",
+     "t": "Kolcogrzbiet (Bristleback)"
+    },
+    {
+     "id": "claw",
+     "t": "Chyżoszpon (Clawstrider)"
+    }
+   ]
+  },
+  {
+   "id": "all-machine-types-scanned",
+   "name": "Zeskanowano wszystkie typy maszyn",
+   "nameEn": "All Machine Types Scanned",
+   "grade": "silver",
+   "cat": "activity",
+   "desc": "Napotkano i zeskanowano fokusem każdy typ maszyny.",
+   "icon": "icons/hfw/33.jpg",
+   "guide": [
+    "Zeskanuj fokusem wszystkie 43 maszyny (po jednym dowolnym wariancie). Postęp: Notatnik → Katalog maszyn — każda musi mieć ikonę.",
+    {
+     "warn": "PRZEGAPIALNE: Widmo (Specter) pojawia się tylko w ostatniej misji „Singularity”. Widmo Prime od patcha 1.08 dopisuje się samo, a Widmo od 1.16 można dopiero zeskanować w Nowej Grze+."
+    }
+   ],
+   "steps": [
+    {
+     "id": "specter",
+     "t": "Widmo (Specter) — ostatnia misja"
+    },
+    {
+     "id": "n",
+     "t": "Zeskanowane typy maszyn",
+     "n": 43
+    }
+   ]
+  },
+  {
+   "id": "completed-a-long-glide",
+   "name": "Ukończono długie szybowanie",
+   "nameEn": "Completed a Long Glide",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Szybowano nieprzerwanie przez 60 sekund.",
+   "icon": "icons/hfw/34.jpg",
+   "hidden": true,
+   "guide": [
+    "Po zdobyciu latającego wierzchowca wzbij się jak najwyżej, zeskocz (kwadrat) i od razu przytrzymaj kwadrat, żeby rozłożyć lotnię. Szybuj 60 sekund bez przerwy."
+   ]
+  },
+  {
+   "id": "completed-2-flying-mount-quests",
+   "name": "Ukończono dwa zadania z latającym wierzchowcem",
+   "nameEn": "Completed 2 Flying Mount Quests",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Ukończono dwa zadania wymagające latającego wierzchowca.",
+   "icon": "icons/hfw/35.jpg",
+   "hidden": true,
+   "guide": [
+    "4 zadania z latającym wierzchowcem (po 16. misji fabularnej), wystarczą 2 dowolne."
+   ],
+   "steps": [
+    {
+     "id": "q1",
+     "t": "Shining Example",
+     "o": true
+    },
+    {
+     "id": "q2",
+     "t": "First to Fly",
+     "o": true
+    },
+    {
+     "id": "q3",
+     "t": "The Way Home",
+     "o": true
+    },
+    {
+     "id": "q4",
+     "t": "Tides of Justice",
+     "o": true
+    }
+   ],
+   "need": 2
+  },
+  {
+   "id": "won-2-gauntlet-runs",
+   "name": "Wygrano dwa wyścigi",
+   "nameEn": "Won 2 Gauntlet Runs",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Zdobyto pierwsze miejsce w dwóch różnych wyścigach.",
+   "icon": "icons/hfw/36.jpg",
+   "hidden": true,
+   "guide": [
+    "Wyścigi wierzchowców — 4 w grze, potrzeba 2. Kolejne odblokowują się po pierwszym, który zaczyna się w dolinie na płd.-zach. od Bazy."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Wygrane wyścigi",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "completed-a-set-of-salvage-contracts",
+   "name": "Ukończono zestaw kontraktów na złom",
+   "nameEn": "Completed a Set of Salvage Contracts",
+   "grade": "bronze",
+   "cat": "side",
+   "desc": "Ukończono wszystkie kontrakty jednego z handlarzy złomem.",
+   "icon": "icons/hfw/37.jpg",
+   "hidden": true,
+   "guide": [
+    "Ukończ wszystkie zlecenia jednego handlarza złomem (niebieskie kartki na mapie). Pierwszy jest 300 m na płd.-zach. od Barren Light."
+   ]
+  },
+  {
+   "id": "completed-4-rebel-outposts",
+   "name": "Oczyszczono 4 posterunki buntowników",
+   "nameEn": "Completed 4 Rebel Outposts",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Pokonano dowódcę posterunku i odzyskano plakietki z czterech posterunków buntowników.",
+   "icon": "icons/hfw/38.jpg",
+   "hidden": true,
+   "guide": [
+    "Posterunki buntowników to małe obozy — zabij dowódcę, przeszukaj ciało i wyjdź z terenu. 17 w grze, potrzeba 4."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Posterunki",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "completed-3-relic-ruins",
+   "name": "Ukończono trzy ruiny z reliktem",
+   "nameEn": "Completed 3 Relic Ruins",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Znaleziono i ukończono trzy ruiny z reliktem.",
+   "icon": "icons/hfw/39.jpg",
+   "hidden": true,
+   "guide": [
+    "Ruiny z reliktem to zagadki środowiskowe — 9 w grze, potrzeba 3. Rozwiązania: PowerPyx „All Relic Ruins Locations & Solutions”."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Ruiny z reliktem",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "completed-arena-challenge-set",
+   "name": "Ukończono zestaw wyzwań areny",
+   "nameEn": "Completed Arena Challenge Set",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Ukończono jeden zestaw wyzwań areny.",
+   "icon": "icons/hfw/40.jpg",
+   "hidden": true,
+   "guide": [
+    "Arena (The Maw of the Arena, na płn. od Memorial Grove) po misji „The Kulrut”. Zrób zadanie „Opening the Arena”, potem 4 walki z zestawu „łatwego”.",
+    {
+     "tip": "Warto zagrać więcej i kupić za medale legendarny łuk Death-Seeker's Shadow — bardzo przyspiesza resztę gry."
+    }
+   ]
+  },
+  {
+   "id": "defeated-machine-strike-challengers",
+   "name": "Pokonano przeciwników w napadzie maszyn",
+   "nameEn": "Defeated Machine Strike Challengers",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Pokonano dwóch różnych przeciwników w napadzie maszyn.",
+   "icon": "icons/hfw/41.jpg",
+   "hidden": true,
+   "guide": [
+    "Napad maszyn to gra planszowa (niebieska kostka na mapie, w dużych osadach). Pokonaj 2 różnych przeciwników."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Pokonani przeciwnicy",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "obtained-all-weapon-classes",
+   "name": "Zdobyto wszystkie klasy broni",
+   "nameEn": "Obtained All Weapon Classes",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Zdobyto po jednej broni każdej klasy.",
+   "icon": "icons/hfw/42.jpg",
+   "guide": [
+    "Kup po jednej broni każdej klasy u kupców myśliwskich."
+   ],
+   "steps": [
+    {
+     "id": "w1",
+     "t": "Łuk myśliwski (Hunter Bow)"
+    },
+    {
+     "id": "w2",
+     "t": "Łuk wojownika (Warrior Bow)"
+    },
+    {
+     "id": "w3",
+     "t": "Łuk snajperski (Sharpshot Bow)"
+    },
+    {
+     "id": "w4",
+     "t": "Proca (Blastsling)"
+    },
+    {
+     "id": "w5",
+     "t": "Linkostrzał (Tripcaster)"
+    },
+    {
+     "id": "w6",
+     "t": "Wyrzutnia lin (Ropecaster)"
+    },
+    {
+     "id": "w7",
+     "t": "Rękawica-szatkownica (Shredder Gauntlet)"
+    },
+    {
+     "id": "w8",
+     "t": "Miotacz kolców (Spike Thrower)"
+    },
+    {
+     "id": "w9",
+     "t": "Boltblaster"
+    }
+   ]
+  },
+  {
+   "id": "used-all-elemental-states",
+   "name": "Wywołano każdy stan żywiołu",
+   "nameEn": "Used all Elemental States",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Co najmniej raz nałożono na wrogów stan każdego żywiołu.",
+   "icon": "icons/hfw/43.jpg",
+   "guide": [
+    "Nałóż każdy stan żywiołu (strzelając elementarną amunicją aż pasek się zapełni albo w wybuchowe zbiorniki). Postęp: Notatnik → Statystyki → Walka. Szybko: ostatnie wyzwanie w zestawie areny daje bronie wszystkich żywiołów."
+   ],
+   "steps": [
+    {
+     "id": "frost",
+     "t": "Mróz"
+    },
+    {
+     "id": "acid",
+     "t": "Kwas"
+    },
+    {
+     "id": "shock",
+     "t": "Wstrząs"
+    },
+    {
+     "id": "fire",
+     "t": "Ogień"
+    },
+    {
+     "id": "purge",
+     "t": "Woda oczyszczająca"
+    },
+    {
+     "id": "plasma",
+     "t": "Plazma"
+    }
+   ]
+  },
+  {
+   "id": "performed-3-melee-combos",
+   "name": "Wykonano 3 kombinacje w walce wręcz",
+   "nameEn": "Performed 3 Melee Combos",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Wykonano trzy różne odblokowywane kombinacje w walce wręcz.",
+   "icon": "icons/hfw/44.jpg",
+   "guide": [
+    "Kup 3 kombinacje w drzewku Wojownika (np. Block Breaker, Nora Warrior, Spinning Scythe) i trafi nimi wrogów."
+   ]
+  },
+  {
+   "id": "stealth-killed-10-machines",
+   "name": "Zabito z ukrycia 10 maszyn",
+   "nameEn": "Stealth Killed 10 Machines",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "10 maszyn zostało zabitych z ukrycia.",
+   "icon": "icons/hfw/45.jpg",
+   "guide": [
+    "Podkradnij się kucając i R1 (cichy cios). Na raz zabija tylko małe maszyny — np. Śmigacze na południe od Chainscrape."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Maszyny zabite z ukrycia",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "tore-off-100-components",
+   "name": "Oderwano 100 elementów",
+   "nameEn": "Tore off 100 Components",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Odłączono 100 elementów maszyn.",
+   "icon": "icons/hfw/46.jpg",
+   "guide": [
+    "Odstrzeliwuj elementy maszyn (np. baterie na grzbietach). Wpadnie samo."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Oderwane elementy",
+     "n": 100
+    }
+   ]
+  },
+  {
+   "id": "picked-up-5-heavy-weapons",
+   "name": "Podniesiono pięć ciężkich broni",
+   "nameEn": "Picked up 5 Heavy Weapons",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Podniesiono pięć różnych ciężkich broni.",
+   "icon": "icons/hfw/47.jpg",
+   "guide": [
+    "Liczą się tylko ciężkie bronie odstrzelone przez ciebie z dużych maszyn bojowych i podniesione — nie te leżące na ziemi."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Ciężkie bronie",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": "10-types-of-machine-overridden",
+   "name": "Zdominowano 10 typów maszyn",
+   "nameEn": "10 Types of Machine Overridden",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Odblokowano i zdominowano 10 różnych typów maszyn.",
+   "icon": "icons/hfw/48.jpg",
+   "guide": [
+    "Najpierw zrób Kotły (odblokowują dominacje), potem podkradaj się i przytrzymaj trójkąt. Niektóre dominacje wymagają wytworzenia modułu."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Zdominowane typy",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "defeated-the-enduring",
+   "name": "Pokonano Wytrwałą",
+   "nameEn": "Defeated the Enduring",
+   "grade": "bronze",
+   "cat": "activity",
+   "desc": "Pokonano mistrzynię Tenakthów znaną jako Wytrwała.",
+   "icon": "icons/hfw/49.jpg",
+   "hidden": true,
+   "guide": [
+    "Ukończ wszystkie wyzwania w 4 dołach walki wręcz, potem zadanie „The Enduring”.",
+    {
+     "tip": "Wyzwania wymagają kombinacji z drzewka Wojownika — od początku gry wydawaj punkty właśnie tam."
+    }
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "Doły walki wręcz",
+     "n": 4
+    },
+    {
+     "id": "boss",
+     "t": "Zadanie „The Enduring”"
+    }
+   ]
+  },
+  {
+   "id": "fully-upgraded-a-valor-surge",
+   "name": "W pełni ulepszono przypływ odwagi",
+   "nameEn": "Fully Upgraded a Valor Surge",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Maksymalnie ulepszono przypływ odwagi.",
+   "icon": "icons/hfw/50.jpg",
+   "hidden": true,
+   "guide": [
+    "Przypływy odwagi to okrągłe ikony w środku drzewek. Kup połączone z nimi umiejętności, wybierz przypływ (kwadrat) i ulepsz (przytrzymaj X) do końca."
+   ]
+  },
+  {
+   "id": "upgraded-3-weapons",
+   "name": "Ulepszono trzy sztuki broni",
+   "nameEn": "Upgraded 3 Weapons",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "W pełni ulepszono trzy sztuki broni.",
+   "icon": "icons/hfw/51.jpg",
+   "guide": [
+    "Najtaniej: 3 zielone bronie (mają tylko 3 ulepszenia i tanie materiały), np. od kupca w Chainscrape. Ulepszasz przy warsztacie."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "W pełni ulepszone bronie",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "upgraded-3-outfits",
+   "name": "Ulepszono trzy ubiory",
+   "nameEn": "Upgraded 3 Outfits",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "W pełni ulepszono trzy różne ubiory.",
+   "icon": "icons/hfw/52.jpg",
+   "guide": [
+    "Najtaniej: 3 zielone stroje od krawca w Chainscrape, każdy ulepszony do końca."
+   ],
+   "steps": [
+    {
+     "id": "n",
+     "t": "W pełni ulepszone stroje",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "upgraded-every-pouch-type",
+   "name": "Ulepszono każdy typ torby",
+   "nameEn": "Upgraded Every Pouch Type",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Przynajmniej raz ulepszono torbę na żywność, na wywary, na surowce, na pułapki i na amunicję.",
+   "icon": "icons/hfw/53.jpg",
+   "guide": [
+    "Ulepsz raz każdą torbę przy warsztacie. Brakuje materiałów? Trójkąt „Utwórz zadanie” zaznaczy, skąd je wziąć."
+   ],
+   "steps": [
+    {
+     "id": "food",
+     "t": "Torba na żywność"
+    },
+    {
+     "id": "potion",
+     "t": "Torba na wywary"
+    },
+    {
+     "id": "res",
+     "t": "Torba na surowce"
+    },
+    {
+     "id": "trap",
+     "t": "Torba na pułapki"
+    },
+    {
+     "id": "ammo",
+     "t": "Torba na amunicję"
+    }
+   ]
+  },
+  {
+   "id": "enhanced-weapon-with-coils",
+   "name": "Wzmocniono broń zwojami",
+   "nameEn": "Enhanced Weapon with Coils",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Ulepszono broń dowolnego poziomu dwoma zwojami.",
+   "icon": "icons/hfw/54.jpg",
+   "guide": [
+    "Potrzebujesz broni niebieskiej lub lepszej z 2 slotami na zwoje (ulepsz niebieską/fioletową przy warsztacie). Włóż 2 zwoje."
+   ]
+  },
+  {
+   "id": "unlocked-3-weapon-techniques",
+   "name": "Odblokowano 3 techniki broni",
+   "nameEn": "Unlocked 3 Weapon Techniques",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Odblokowano techniki broni trzech różnych klas.",
+   "icon": "icons/hfw/55.jpg",
+   "hidden": true,
+   "guide": [
+    "Techniki broni to średnie ikony z boku drzewek. Kup techniki dla 3 różnych klas broni."
+   ]
+  },
+  {
+   "id": "skill-tree-learned",
+   "name": "Poznano drzewko umiejętności",
+   "nameEn": "Skill Tree Learned",
+   "grade": "silver",
+   "cat": "misc",
+   "desc": "Poznano wszystkie dostępne umiejętności z jednego drzewka.",
+   "icon": "icons/hfw/56.jpg",
+   "guide": [
+    "Wykup całe jedno drzewko. Najlepiej Wojownika (i tak potrzebne do dołów walki wręcz)."
+   ]
+  },
+  {
+   "id": "recovered-5-different-collectables",
+   "name": "Zdobyto pięć znajdziek różnego rodzaju",
+   "nameEn": "Recovered 5 Different Collectables",
+   "grade": "bronze",
+   "cat": "collect",
+   "desc": "Ukończono po jednym zadaniu z dronem badawczym, czarną skrzynką, ruiną z reliktem, Vista Point i wieżą sygnałową.",
+   "icon": "icons/hfw/57.jpg",
+   "hidden": true,
+   "guide": [
+    "Po jednej znajdźce każdego typu."
+   ],
+   "steps": [
+    {
+     "id": "relic",
+     "t": "Ruiny z reliktem"
+    },
+    {
+     "id": "tower",
+     "t": "Wieża sygnałowa"
+    },
+    {
+     "id": "box",
+     "t": "Czarna skrzynka"
+    },
+    {
+     "id": "vista",
+     "t": "Vista Point"
+    },
+    {
+     "id": "drone",
+     "t": "Dron badawczy"
+    }
+   ]
+  },
+  {
+   "id": "used-dye-flowers",
+   "name": "Użyto nowego barwnika",
+   "nameEn": "Used Dye Flowers",
+   "grade": "bronze",
+   "cat": "misc",
+   "desc": "Użyto kwiatów do odblokowania nowego barwnika i zastosowano go.",
+   "icon": "icons/hfw/58.jpg",
+   "hidden": true,
+   "guide": [
+    "Są 3 farbiarze. Zbierz kwiaty barwników (rosną na ścianach skalnych), odblokuj u farbiarza barwnik i nałóż go na strój."
+   ]
+  }
+ ]
+}
